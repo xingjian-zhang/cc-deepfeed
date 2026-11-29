@@ -9,675 +9,10 @@
     </image>
     <description>产品设计、健康生活、每日新闻与冷知识</description>
     <link>https://xingjianz.com/rss-research/rachel-briefings.xml</link>
-    <lastBuildDate>Sat, 28 Nov 2026 18:27:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:42:26 +0000</lastBuildDate>
     <generator>rss-research via Claude Code</generator>
     <ns0:image href="https://xingjianz.com/rss-research/icon-rachel.png" />
     <ns1:icon>https://xingjianz.com/rss-research/icon-rachel.png</ns1:icon>
-    <item>
-      <title>🎨 Safari 27.3's Vertical Tabs Default to Icons Only, Which Makes Your Favicon the Tab's Name / Safari 27.3 竖排标签默认只显示图标，favicon 成了标签页的名字</title>
-      <description>&lt;p&gt;Apple's surprise addition to the iOS, iPadOS and macOS 27.3 betas (Nov 3) is a vertical tab bar for Safari. Chrome shipped native vertical tabs on desktop in April, and Edge has had them for years, so the feature isn't news on its own. What matters for anyone who ships a website is one default: &lt;strong&gt;Safari's vertical tabs show only the site icon&lt;/strong&gt;. Titles appear only if the user widens the column or, on the Mac, hovers. For many Safari users, your favicon is about to become the only label your tab has.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://media.idownloadblog.com/wp-content/uploads/2026/11/Vertical-tab-in-Safari.jpg" alt="Safari beta with a narrow vertical tab column on the left and apple.com open; several tabs from the same site show identical icons" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Icon-only vertical tabs in the Safari beta. Several tabs from the same site show identical icons and can't be told apart. Source: iDownloadBlog.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;What ships, and where&lt;/h3&gt;
-
-&lt;p&gt;From &lt;a href="https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/"&gt;Six Colors&lt;/a&gt; (Jason Snell), &lt;a href="https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/"&gt;9to5Mac&lt;/a&gt; and &lt;a href="https://www.idownloadblog.com/?p=1063811"&gt;iDownloadBlog&lt;/a&gt;:&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;Opt-in. On Mac it lives under View &amp;gt; Tab Layout &amp;gt; Vertical. On iPad and iPhone Duo it's in Settings &amp;gt; Apps &amp;gt; Safari. 9to5Mac's screenshot shows it as a choice between the Separate and Vertical layouts.&lt;/li&gt;
-&lt;li&gt;Devices. Mac, iPad (portrait and landscape) and the foldable iPhone Duo. iDownloadBlog says regular iPhones don't get it, even in landscape. 9to5Mac only says "iOS 27.3", which may just mean the Duo. Treat device coverage as unsettled until release.&lt;/li&gt;
-&lt;li&gt;Icon-only by default. On Mac, hovering shows the title Dock-style and then a page preview. On iPad, a button at the bottom expands the column to show titles, and you can drag the edge to set a width.&lt;/li&gt;
-&lt;li&gt;Organisation. Drag to the top to pin a tab. Tab Groups and the Apple Intelligence-sorted Topics still work.&lt;/li&gt;
-&lt;li&gt;Timing. It's a beta. Macworld expects a public release in early December.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/IMG_0336.jpg?quality=82&amp;amp;strip=all&amp;amp;w=800" alt="Safari beta with the vertical tab column expanded to show page titles beside a MacStories article" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Expanded, the column shows titles, at the cost of a sizeable slice of the page's width. Source: 9to5Mac.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;Three design consequences&lt;/h3&gt;
-
-&lt;p&gt;&lt;strong&gt;1. Same-site tabs collapse into one identity.&lt;/strong&gt; iDownloadBlog's main complaint is that tabs from the same website share an identical icon and are hard to tell apart without hovering. Think of five docs, three tickets or four product pages from one retailer. Products used in many tabs at once have handled this before. Google gives Docs, Sheets and Slides distinct favicons, and Gmail-style badges change the icon with state. Those patterns move from nice-to-have to the main way users find their tab. Apple hasn't said which icon source, at which size, the column uses, so test your real favicon set in the beta rather than guessing.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;2. Your viewport gets narrower without the user resizing anything.&lt;/strong&gt; The column sits beside the page. On a tablet in particular, expanding it to show titles can push a layout below a breakpoint it used to clear. Layouts that respond to the width they actually get, whether through media or container queries, cope with that. Layouts that assume a landscape iPad is a desktop do not. This lands in the same release as Adaptive Dark Mode, which we covered on Nov 19. In one update, Safari takes over both your page's colours, unless you declare them, and part of its width.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;3. The tab strip is becoming something an agent operates.&lt;/strong&gt; The same betas add Siri actions that move, sort, group and close tabs. One example is sorting Amazon product tabs by price. According to Six Colors, Siri can also read the full content of every open tab, not just what's on screen. That is the same shift we tracked with Safari on HomeView (Nov 23). Page titles, structured data and clear prices are becoming inputs to a system assistant as well as text for people. A product page whose price an assistant can't read will probably sort badly.&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/IMG_0334.png?w=800" alt="Safari settings in the 27.3 beta showing a Tabs section with Separate and Vertical layout options and an Allow Website Tinting toggle" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Safari's tab settings in the beta: Separate vs Vertical, next to Allow Website Tinting. The Outer/Inner switch hints this was shot on a two-screen device. Source: 9to5Mac.&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;Takeaway&lt;/h3&gt;
-
-&lt;p&gt;Before 27.3 ships, open your product in the beta with vertical tabs on and five of your own pages in a row. If you can't tell which tab is which, neither can your users. The cheapest fixes are distinct favicons per product area or document type, and titles that put the specific thing before the brand. The open question is whether Apple gives sites a way to say what the icon should be in this context, or whether that tiny favicon has just become the most important piece of identity design on the platform.&lt;/p&gt;
-
-&lt;p&gt;Sources: &lt;a href="https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/"&gt;Six Colors&lt;/a&gt;, &lt;a href="https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/"&gt;9to5Mac&lt;/a&gt;, &lt;a href="https://www.idownloadblog.com/?p=1063811"&gt;iDownloadBlog&lt;/a&gt;, &lt;a href="https://macworld.com/article/3273418/apple-finally-brings-vertical-tabs-to-safari-in-surprise-27-3-feature-drop.html"&gt;Macworld&lt;/a&gt;, &lt;a href="https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/"&gt;Google (Chrome vertical tabs, Apr 2026)&lt;/a&gt;.&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
-
-&lt;p&gt;苹果在 iOS、iPadOS、macOS 27.3 测试版（11 月 3 日）里塞进了一个意外功能：Safari 竖排标签栏。Chrome 桌面版 4 月就上线了原生竖排标签，Edge 更是早就有了，功能本身算不上新闻。对做网站的人来说，真正要紧的是一个默认设置：&lt;strong&gt;Safari 竖排标签默认只显示网站图标&lt;/strong&gt;。用户得把栏拉宽，或者在 Mac 上悬停，才看得到标题。对不少 Safari 用户来说，favicon 马上就是你这个标签页唯一的名字了。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://media.idownloadblog.com/wp-content/uploads/2026/11/Vertical-tab-in-Safari.jpg" alt="Safari 测试版，左侧窄竖排标签栏，打开的是 apple.com，同一网站的多个标签图标完全一样" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Safari 测试版里只显示图标的竖排标签，同站点的几个标签长得一模一样。来源：iDownloadBlog。&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;功能细节与适用设备&lt;/h3&gt;
-
-&lt;p&gt;综合 &lt;a href="https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/"&gt;Six Colors&lt;/a&gt;（Jason Snell）、&lt;a href="https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/"&gt;9to5Mac&lt;/a&gt; 和 &lt;a href="https://www.idownloadblog.com/?p=1063811"&gt;iDownloadBlog&lt;/a&gt;：&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;需要手动开启。Mac 在"显示 &amp;gt; 标签页布局 &amp;gt; 竖排"，iPad 和 iPhone Duo 在"设置 &amp;gt; App &amp;gt; Safari"，9to5Mac 的截图里是"分离"和"竖排"二选一。&lt;/li&gt;
-&lt;li&gt;设备：Mac、iPad（横竖屏）和折叠屏 iPhone Duo。iDownloadBlog 说普通直板 iPhone 横屏也没有；9to5Mac 只写了"iOS 27.3"，可能指的就是 Duo。正式版出来前先当作未定。&lt;/li&gt;
-&lt;li&gt;默认只有图标。Mac 上悬停会像程序坞一样显示标题，停久一点出页面预览；iPad 底部有按钮可展开显示标题，也能拖边缘调宽度。&lt;/li&gt;
-&lt;li&gt;拖到顶部即可固定标签；标签页组和 Apple Intelligence 自动整理的"主题"照常可用。&lt;/li&gt;
-&lt;li&gt;目前是测试版，Macworld 预计 12 月初正式推送。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/IMG_0336.jpg?quality=82&amp;amp;strip=all&amp;amp;w=800" alt="Safari 测试版竖排标签栏展开显示页面标题，旁边是 MacStories 文章" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;展开后能看到标题，但页面宽度被吃掉一大块。来源：9to5Mac。&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;三个设计后果&lt;/h3&gt;
-
-&lt;p&gt;第一，同站点标签全挤成一个身份。iDownloadBlog 最大的抱怨是同一网站的标签图标完全相同，不悬停根本分不清：五份文档、三张工单、同一家店的四个商品页。经常被多开的产品其实早有对策，Google 给 Docs、Sheets、Slides 各配了不同的 favicon，Gmail 式角标会随状态变化。这些做法以前是加分项，现在成了用户找标签的主要途径。苹果没说这一栏用哪个图标来源、多大尺寸，别猜，拿你真实的 favicon 去测试版里看。&lt;/p&gt;
-
-&lt;p&gt;第二，视口在用户没动窗口的情况下变窄了。竖排栏在页面旁边占位，平板上展开标题后，原本能跨过的断点可能就掉下去了。按实际拿到的宽度来布局的页面，不管用媒体查询还是容器查询（container queries），都扛得住；默认"iPad 横屏=桌面"的就要出问题。这和 11 月 19 日写过的自适应深色模式（Adaptive Dark Mode）在同一版本上线：一次更新，Safari 既接管你没声明的配色，又拿走一截宽度。&lt;/p&gt;
-
-&lt;p&gt;第三，标签栏开始由智能体来操作。同批测试版给 Siri 加了移动、排序、分组、关闭标签的能力，比如把亚马逊商品标签按价格排序。据 Six Colors，Siri 还能读取所有打开标签的完整内容，不只是屏幕上那部分。这和 11 月 23 日聊 HomeView 上的 Safari 是同一个走向：页面标题、结构化数据、清晰的价格，不仅给人看，也成了系统助手的输入。助手读不出价格的商品页，大概率会被排错位置。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/IMG_0334.png?w=800" alt="27.3 测试版的 Safari 设置，标签页区域有分离和竖排两种布局，下方是允许网站着色开关" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;测试版 Safari 的标签页设置：分离与竖排两种布局，旁边是"允许网站着色"开关。顶部的"外屏/内屏"切换说明截图可能来自双屏设备。来源：9to5Mac。&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;落到手上&lt;/h3&gt;
-
-&lt;p&gt;27.3 正式版之前，用测试版打开竖排标签，连开五个你自己产品的页面。你分不清哪个是哪个，用户也分不清。成本最低的改法：按产品区域或文档类型配不同的 favicon，标题把具体内容放在品牌名前面。悬而未决的是，苹果会不会让网站声明"这种场景下用哪个图标"，还是说，那枚小小的 favicon 就此成了这个平台上最要紧的身份设计？&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/"&gt;https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/"&gt;https://9to5mac.com/2026/11/03/ios-27-3-and-macos-27-3-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.idownloadblog.com/?p=1063811"&gt;https://www.idownloadblog.com/?p=1063811&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://macworld.com/article/3273418/apple-finally-brings-vertical-tabs-to-safari-in-surprise-27-3-feature-drop.html"&gt;https://macworld.com/article/3273418/apple-finally-brings-vertical-tabs-to-safari-in-surprise-27-3-feature-drop.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/"&gt;https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">a0b43c87-461a-59cd-9154-ca343655f655</guid>
-      <pubDate>Thu, 26 Nov 2026 12:17:22 +0000</pubDate>
-      <category>product-design</category>
-      <link>https://sixcolors.com/post/2026/11/safari-update-brings-vertical-tabs-adaptive-dark-mode-ai-integration/</link>
-      <enclosure url="https://media.idownloadblog.com/wp-content/uploads/2026/11/Vertical-tab-in-Safari.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 不回消息的人，往往比你以为的更难受：伯克利与剑桥三项研究发现，被晾着的一方系统性低估对方的内疚，一句简短回复就能缩小误判</title>
-      <description>&lt;p&gt;你给一个刚认识不久的人发了消息，对方一直没回。脑子里最常见的剧本是：他根本不在乎，或者我是不是说错话了。伯克利 Haas 商学院的 Sophia Li、剑桥 Judge 商学院的 Coral Zheng 和伯克利的 Juliana Schroeder 在 &lt;em&gt;Personality and Social Psychology Bulletin&lt;/em&gt; 发表的三项研究（DOI 10.1177/01461672261478732，PsyPost 10/13 首发报道，11/25 又转发了一遍）给出了一个不太一样的画面：&lt;strong&gt;沉默的那一方，往往比等待的一方以为的更难受。&lt;/strong&gt;&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.psypost.org/wp-content/uploads/2024/06/ghosted-ghosting-on-phone.jpg" alt="一个人盯着手机屏幕等待回复" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;被晾着的人以为对方无所谓，真实情况常常相反（图：PsyPost / Adobe Stock）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;三项研究分别测了什么&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;研究 1（N=195，回忆）：一半人回忆自己对不太熟的人「已读不回」的经历，另一半回忆被这样对待的经历，用 1-5 分评自己的感受并预测对方的感受。沉默者自评难受 2.27，被晾者预测对方只有 1.56；反过来，沉默者对被晾者的估计（2.11）和对方实际（2.11）完全吻合。误判只朝一个方向走。如果沉默是无意的（比如忘了回），差距更大。&lt;/li&gt;
-&lt;li&gt;研究 2（N=601，想象情境）：设想和一个不太熟的朋友发消息，对方突然不回。想象中的沉默者预计自己难受 3.23，等待者以为对方只有 1.94。如果沉默者只回一句「抱歉，现在没法聊」，自己的难受降到 2.33，等待者的预测（1.82）也更接近真实。另一个数字更扎心：没有回复时，约三分之一的人认为是自己太烦人了；有一句简短回复后，降到约五分之一。&lt;/li&gt;
-&lt;li&gt;研究 3（229 对陌生人实时聊天）：先聊 8 分钟，然后一方可以选择跳过第二轮 5 分钟的聊天、不解释就离开。175 对有人跳过。整体上，跳过者的实际感受（3.26）和等待者的预测（3.35）几乎一样，主效应没出现。只有在事后、非预先计划的分析中，把行为认定为「ghosting」的那部分人里，沉默者才比预测的更难受（3.93 vs 3.51）。等待者还高估了对方对自己的负面看法（预测 3.41，实际 2.29），并低估了对方想交朋友的程度。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;所以证据强度要分开看：前两项研究方向一致，但一个是回忆、一个是假设情境；唯一的真实互动实验没有复现整体效应。报道里也没有给出检验统计量。样本全部在美国，场景都是浅关系，跟恋人或老朋友之间的断联不是一回事。&lt;/p&gt;
-
-&lt;h3&gt;为什么我们会猜错&lt;/h3&gt;
-&lt;p&gt;沉默者在内部经历的是内疚、难过，也夹杂着解脱（IFLScience 报道中作者的原话）。这些情绪等待者看不到。他手里只有一个空白，而空白最容易被填成「他不在乎」。这和 11 月 9 日写过的 Davison 等人研究正好接上：真正让焦虑型依恋者变得有攻击性的，不是对方拒绝道歉，而是对方毫无回应，因为沉默被解读成「对方不可得」。也和 Mata 等人那条线相通：我们习惯把对方想得比实际更封闭、更冷淡。&lt;/p&gt;
-
-&lt;h3&gt;可以带走的做法&lt;/h3&gt;
-&lt;p&gt;作为等待的人：在给对方的沉默下结论之前，先把「他可能也挺难受的」放进候选解释，至少别第一时间归咎于自己。研究 3 提示，你对「对方怎么看我」的担心大概率偏高。&lt;/p&gt;
-&lt;p&gt;作为想抽身的人：一句不承诺任何事的短回复，比彻底消失对双方都便宜得多。「收到，这周有点忙」就够了。研究 2 里这一句话同时降低了你自己的难受和对方的自责。&lt;/p&gt;
-&lt;p&gt;还有一个更难的问题作者没有回答：如果双方都在不舒服，为什么沉默还这么普遍？可能是因为每一次不回都像是在推迟一个小麻烦，而成本是悄悄分摊到两个人身上的。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://doi.org/10.1177/01461672261478732"&gt;Li, Zheng &amp; Schroeder, PSPB (2026)&lt;/a&gt;；&lt;a href="https://www.psypost.org/people-who-ghost-tend-to-feel-worse-about-it-than-the-people-they-ghost-realize/"&gt;PsyPost 10/13 报道&lt;/a&gt;；&lt;a href="https://www.iflscience.com/think-people-who-ghost-you-dont-feel-guilty-think-again-84926"&gt;IFLScience&lt;/a&gt;；&lt;a href="https://www.psypost.org/psychology-says-going-silent-on-a-text-isnt-proof-someone-doesnt-care-people-who-stop-replying-tend-to-feel-worse-than-you-realize/"&gt;PsyPost 11/25 转述&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1177/01461672261478732"&gt;https://doi.org/10.1177/01461672261478732&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.psypost.org/people-who-ghost-tend-to-feel-worse-about-it-than-the-people-they-ghost-realize/"&gt;https://www.psypost.org/people-who-ghost-tend-to-feel-worse-about-it-than-the-people-they-ghost-realize/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.iflscience.com/think-people-who-ghost-you-dont-feel-guilty-think-again-84926"&gt;https://www.iflscience.com/think-people-who-ghost-you-dont-feel-guilty-think-again-84926&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">fd5f699d-0e86-5af0-b667-a0fa0b6aa90b</guid>
-      <pubDate>Thu, 26 Nov 2026 12:17:38 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://doi.org/10.1177/01461672261478732</link>
-      <enclosure url="https://www.psypost.org/wp-content/uploads/2026/11/ghosted.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 感恩节怎么道谢更有用？UC Riverside 916 人预注册实验：私下写信、私信本人、公开发帖都有效，一对一只在连接感和支持感上略胜</title>
-      <description>&lt;p&gt;今天是美国感恩节。PsyPost 应景地把一篇旧论文翻了出来，标题叫「让你最有被支持感的，不是公开的大声感谢，而是更安静、更日常的东西」。这篇论文其实发表于 2022 年 10 月（&lt;em&gt;Affective Science&lt;/em&gt; 4(1)，2023 年 3 月正式出刊，DOI 10.1007/s42761-022-00150-5），作者是 UC Riverside 的 Lisa Walsh、Annie Regan、Sonja Lyubomirsky 和圣地亚哥州立大学的 Jean Twenge。之前没写过，正好借这个日子把它读细，因为标题和论文本身说的并不完全一样。&lt;/p&gt;
-
-&lt;h3&gt;实验怎么做的&lt;/h3&gt;
-&lt;p&gt;研究在 OSF 预注册，2020 年 2 月到 12 月收集数据。招募 1,105 名本科生，按预注册标准剔除没做任务、敷衍作答等情况后剩 916 人（平均 19.4 岁，67.7% 女性，42.4% 亚裔、33.6% 拉丁裔），每组超过 210 人。大家被随机分到四组，约一周内做四次：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;私下写感谢信，不给任何人看；&lt;/li&gt;
-&lt;li&gt;用手机给某个帮过自己的人发短信道谢（一对一）；&lt;/li&gt;
-&lt;li&gt;在社交媒体上公开感谢某个人；&lt;/li&gt;
-&lt;li&gt;对照组：只记录当天做了什么。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;每次要换一个感谢对象，以减缓新鲜感衰退。&lt;/p&gt;
-
-&lt;h3&gt;结果：三种方式都有用，差别比标题小&lt;/h3&gt;
-&lt;p&gt;和对照组比，三个感恩组在感恩感（partial d=.36）、连接感（.33）、支持感（.32）、正面情绪（.29）、升华感（elevation，.35）、生活满意度（.17）上都更好，孤独感也下降得更多（d=-.13）。效应量都在小到中等之间。&lt;/p&gt;
-&lt;p&gt;作者原本押注一对一短信会全面胜出，这个假设&lt;strong&gt;大部分没被支持&lt;/strong&gt;。一对一组只在两项上明显更高：社会连接感（partial d=.18）和被支持感（d=.16）。而且这个比较是「短信组 vs 其余三组合并（含对照）」。从论文图 2 看，私下写信在连接感上的提升（约 0.29）和发短信（约 0.34）其实相差不大，公开发帖（约 0.23）略低。所以说「发给本人比私下写好得多」是读过头了。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.psypost.org/wp-content/uploads/2026/11/texting-connection.jpg" alt="一个人在手机上发送消息" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;一对一的感谢短信在连接感和支持感上略占优势（图：PsyPost）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;还有一个容易忽略的细节：正面情绪和支持感的「提升」，很大程度是缓冲。感恩组基本持平，对照组在下降。数据采集正好碰上 2020 年疫情转网课，学生整体在变得更不开心。感恩练习在这里的作用更像是止跌，而不是拉升。&lt;/p&gt;
-
-&lt;h3&gt;为什么一对一多出那一点&lt;/h3&gt;
-&lt;p&gt;作者的解释很朴素：三种方式里只有发短信必然产生一次真实的社交互动。Algoe 的「发现—提醒—绑定」（find-remind-and-bind）理论认为，感激的核心功能是把你和一个靠谱的人绑得更紧；只在自己心里感激，绑定这一步就少了。公开发帖则多了一个观众，人会开始自我审查，想着怎么写好看。&lt;/p&gt;
-&lt;p&gt;这和前几周写过的「正向表达的真实性」线索接得上。Shimshock 等人发现，表达的感激多于实际感受时，表达者自己会觉得不真实；Le 等人发现，接收者是否相信你是真心的，比旁观者判断的诚实度更重要。公开帖天然带表演成分，一对一短信更容易写成具体、真诚的一句话。&lt;/p&gt;
-
-&lt;h3&gt;局限&lt;/h3&gt;
-&lt;p&gt;只有一周、没有追踪；对象是美国大学生，作者自己提到感恩干预在集体主义文化中可能效果更弱甚至适得其反；三种方式在投入程度、媒介、感谢对象上同时不同（发朋友圈的人可能不会去感谢不用社交媒体的祖父母），无法拆开。&lt;/p&gt;
-
-&lt;h3&gt;今晚可以做的&lt;/h3&gt;
-&lt;p&gt;与其发一条「感恩有你们」的群发动态，不如挑一个具体的人，私信一句具体的事：「谢谢你三月份帮我改简历那晚，那次面试过了。」如果这样做太尴尬，私下写下来也几乎一样有效。三种方式都比什么都不做强，选你最可能真的去做的那一种就行。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://doi.org/10.1007/s42761-022-00150-5"&gt;Walsh, Regan, Twenge &amp; Lyubomirsky, Affective Science (2023)&lt;/a&gt;；&lt;a href="https://escholarship.org/uc/item/5rf9f6sr"&gt;eScholarship 全文&lt;/a&gt;；&lt;a href="https://www.psypost.org/psychology-says-its-not-the-big-public-shout-out-that-makes-you-feel-most-supported-its-something-far-quieter-and-ordinary/"&gt;PsyPost 11/26 报道&lt;/a&gt;；&lt;a href="https://www.psypost.org/what-is-the-best-way-to-give-thanks-study-provides-key-insights/"&gt;PsyPost 2023 报道&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1007/s42761-022-00150-5"&gt;https://doi.org/10.1007/s42761-022-00150-5&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://escholarship.org/uc/item/5rf9f6sr"&gt;https://escholarship.org/uc/item/5rf9f6sr&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.psypost.org/psychology-says-its-not-the-big-public-shout-out-that-makes-you-feel-most-supported-its-something-far-quieter-and-ordinary/"&gt;https://www.psypost.org/psychology-says-its-not-the-big-public-shout-out-that-makes-you-feel-most-supported-its-something-far-quieter-and-ordinary/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9cf13eb4-b8ad-5cb7-bc0e-c113218dfb5c</guid>
-      <pubDate>Thu, 26 Nov 2026 12:17:38 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://doi.org/10.1007/s42761-022-00150-5</link>
-      <enclosure url="https://www.psypost.org/wp-content/uploads/2026/11/texting-connection.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 给 AI 设奖惩不管用，照一面镜子管用：LMU 704 人预注册实验发现，告诉学习者「你刚才是怎么用 AI 的」能减少直接要答案、守住独立解题能力</title>
-      <description>&lt;p&gt;「AI 辅助与技能形成」这条线从 11 月 10 日追到现在，大多数研究回答的是「用 AI 会不会让人学得更差」：Autor 等人的专利律师实验里，初级律师没从 AI 那里长出本事；Barcaui 的巴西本科生实验里，自由用 ChatGPT 的一组 45 天后概念测验低了 11 个百分点。慕尼黑大学（LMU）Sebastian Maier、Kai Schwabe、Manuel Schneider 和 Stefan Feuerriegel 9 月 17 日挂上 arXiv 的预印本（arXiv:2609.20143，未经同行评审）换了个问题：如果 AI 一定会在身边，能不能设计点什么，让人用它的同时不把练习也一起交出去？&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://arxiv.org/html/2609.20143v1/fig-abstract.png" alt="研究设计概览：分数练习阶段使用 LLM 助手，随后独立测验" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;研究概览：先在 AI 助手陪同下练习，再独立做测验（图：Maier et al., arXiv:2609.20143）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;实验设计&lt;/h3&gt;
-&lt;p&gt;在 AsPredicted 预注册，704 名英国 Prolific 用户（平均 39 岁）练习分数四则运算：9 道计分练习题，然后 6 道换了数字的独立测验题。助手是 GPT-OSS-120B，默认只给提示，不主动给完整答案，你得明确要求才给。研究把「直接要完整答案」定义为答案卸载（answer offloading），要提示或中间步骤不算。&lt;/p&gt;
-&lt;p&gt;五个组：不用 AI（146 人）、只用 AI（137）、AI + 元认知反馈（144）、AI + 努力积分（138）、两者兼有（139）。元认知反馈在每题揭晓答案后出现，由模型根据你的聊天记录生成，分三段：一面镜子（「你没写任何东西就直接要了答案」）、一句后果（「你读了解法，而不是自己算出来」）、一个提醒（「下一题你能自己做多少？」），外加一条从「全靠你」到「主要靠助手」的四格进度条。它不告诉你该怎么做。努力积分则是：不用 AI 或只要提示做对得 10 分，要了中间结果 5 分，要了完整答案只得 1 分。&lt;/p&gt;
-
-&lt;h3&gt;结果&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;只用 AI 没有显著拉低独立测验成绩：0.62 vs 不用 AI 的 0.65（OR=0.80，不显著）。作者认为这部分是因为助手默认不给答案，只用 AI 组里不到四成的人曾经要过完整答案。&lt;/li&gt;
-&lt;li&gt;元认知反馈让答案卸载减少（OR=0.47），独立测验提高（OR=1.51，正确率 0.67）。不过 p 值是预注册的单侧检验（.026/.030），双侧 95% 置信区间刚好碰到或跨过 1（[0.22, 1.00]、[0.98, 2.33]）。效应方向清楚，强度只能算勉强过线。&lt;/li&gt;
-&lt;li&gt;积分没用：AI 用得少了（任何帮助的几率 OR=0.39），但卸载没显著减少，测验成绩反而最低（0.58）。人们是整体少用了，并没有学会分辨哪种帮助有益。&lt;/li&gt;
-&lt;li&gt;探索性分析：卸载比例每高 10 个百分点，测验答对几率低 32%（相关性）。卸载会滚雪球，上一题直接要了答案，下一题再要的概率是 69.7%；有反馈时降到 55.9%。反馈的作用主要就是打断这个连锁。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;还要看清楚一点：反馈组的 0.67 只是回到了不用 AI 的水平（0.65），并没有超过它。作者也承认，「比完全不用 AI 学得更好」目前还没有证据。&lt;/p&gt;
-
-&lt;h3&gt;为什么镜子比奖惩管用&lt;/h3&gt;
-&lt;p&gt;这和 11 月 16 日写过的 Zonca 等人的研究可以对照着看：人们在采纳建议上的问题，往往不是不知道顾问多准，而是看不清自己逐题的状态。积分改变的是 AI 整体的吸引力，镜子改变的是你对「这一题我刚才到底练没练」的觉察。作者的原话是，真正的分界线不在用不用 AI，而在怎么用。认知需求（need for cognition）低和信心低的人卸载更多、成绩更差，但两种干预都没有扩大这道差距。&lt;/p&gt;
-
-&lt;h3&gt;局限&lt;/h3&gt;
-&lt;p&gt;只有一个领域（分数）、一次练习、立刻测验，没测持久技能；助手默认不给答案，结论不一定能推广到会主动吐答案的通用聊天机器人；反馈是镜子、后果、提醒三件打包，不知道哪个部件起作用。&lt;/p&gt;
-
-&lt;h3&gt;自己可以照着做&lt;/h3&gt;
-&lt;p&gt;没有这样的工具，也可以给自己装一面镜子：学新东西时每次向 AI 求助后，花五秒问一句「这一步是我做的，还是它做的？」；如果刚刚直接要了答案，下一题强制自己先写出第一步再开口。给自己设奖惩规则（「用 AI 就扣分」）看起来更严格，这个实验里却是输的那一边。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://arxiv.org/abs/2609.20143"&gt;Maier, Schwabe, Schneider &amp; Feuerriegel, arXiv:2609.20143 (2026)&lt;/a&gt;；&lt;a href="https://aspredicted.org/gx2fa8.pdf"&gt;AsPredicted 预注册&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2609.20143"&gt;https://arxiv.org/abs/2609.20143&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://aspredicted.org/gx2fa8.pdf"&gt;https://aspredicted.org/gx2fa8.pdf&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">af60685a-f92a-5d19-ab76-2ff58825d2b8</guid>
-      <pubDate>Thu, 26 Nov 2026 12:17:38 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://arxiv.org/abs/2609.20143</link>
-      <enclosure url="https://arxiv.org/html/2609.20143v1/fig-abstract.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 富兰克林放风筝那天，闪电根本没劈中风筝；更麻烦的是，他本人从没写过“我放了”：一个美国人从小听到大的实验，证据只有 15 年后的一段转述</title>
-      <description>&lt;p&gt;先把最流行的画面拆掉：雷雨里，富兰克林举着风筝，一道闪电劈下来，顺着线打在钥匙上，他“发现了电”。这里面几乎每一处都不对。电早在他之前被研究了一百多年；风筝要是真被闪电直接击中，拿线的人大概率当场死亡。更让人坐不住的是另一件事——&lt;strong&gt;富兰克林本人从来没有白纸黑字写过“我做了这个实验”&lt;/strong&gt;。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg/500px-Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg" alt="Benjamin West 约 1816 年的油画，富兰克林在云中引电，身边环绕小天使" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Benjamin West 约 1816 年画的《富兰克林从天空引电》。画里有天使、有闪电，唯独没有那间据说用来避雨的小棚子。（Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;法国人先做成了&lt;/h3&gt;
-&lt;p&gt;时间线是这样的。1750 年，富兰克林在给伦敦友人 Peter Collinson 的信里提出一个“岗亭实验”：在高处竖一根尖头铁杆，人站在绝缘的小亭子里，看能不能从雷雨云里引出电火花。这些信 1751 年在伦敦结集出版，很快被 Thomas-François Dalibard 译成法文。1752 年 5 月 10 日，在巴黎北边的 Marly-la-Ville，Dalibard 安排的一名退伍龙骑兵 Coiffier 照着方案竖起 40 英尺铁杆，真的引出了火花。消息很快传遍欧洲。&lt;/p&gt;
-&lt;p&gt;也就是说，“闪电是电”这件事，第一次被实验证实是在法国，用的是富兰克林的设计，但富兰克林本人不在场。费城当时没有够高的尖塔，他据说正等着基督教堂的钟楼盖好。&lt;/p&gt;
-
-&lt;h3&gt;那封只讲“怎么做”的信&lt;/h3&gt;
-&lt;p&gt;1752 年 10 月 19 日，富兰克林在自己办的《宾夕法尼亚公报》（Pennsylvania Gazette）上登了一封信，开头说欧洲报纸常提“费城实验”的成功，读者或许想知道“同样的实验在费城也成功了，只是用了一种更简便的办法”。接下来是一份制作说明：两根轻雪松木条扎成十字，绷上丝手帕，顶端装一根尖铁丝；风筝线末端系丝带，交接处挂一把钥匙；人要站在门内或窗下，让丝带保持干燥。&lt;/p&gt;
-&lt;p&gt;这封信后来在 12 月 21 日被宣读于伦敦皇家学会，并刊入《哲学汇刊》（Philosophical Transactions）。可它没有日期、没有地点、没有说谁在场。最关键的段落写成了将来式：“雷雨云一到风筝上方，尖铁丝就会从云中引出电火……”读起来像菜谱，不像实验报告。&lt;/p&gt;
-
-&lt;h3&gt;唯一的细节来源：Priestley，1767&lt;/h3&gt;
-&lt;p&gt;我们今天熟悉的版本——1752 年 6 月、儿子 William 帮忙、两人躲在一间敞开的棚子里、松散的麻线纤维一根根竖起来、他用指节靠近钥匙感到火花、还给莱顿瓶（Leyden jar）充了电——几乎全部出自 Joseph Priestley 1767 年的《电学的历史与现状》（The History and Present State of Electricity）。那时距事件已经 15 年，Priestley 在伦敦，消息大概率直接来自当时也在伦敦的富兰克林。富兰克林在自传里也提到过这件事，但同样没留下当天的记录。&lt;/p&gt;
-&lt;p&gt;疑点于是累积起来。1924 年，气象学家 Alexander McAdie 在美国古物学会发文，引用了一句很刺耳的评价：这“与其说是实际完成的实验，不如说是一个设想好、结果也预先写好的实验”。普利策奖传记作者 Carl Van Doren 的说法更含蓄：风筝故事“在传说里稳如磐石，在事实上模糊难辨”。&lt;/p&gt;
-
-&lt;h3&gt;“骗局”说与反驳&lt;/h3&gt;
-&lt;p&gt;2003 年，Tom Tucker 出版《Bolt of Fate》，副标题直接叫“富兰克林和他的电风筝骗局”。他的论证有三条：一是那封信的将来式和缺失细节；二是动机——皇家学会的 William Watson 曾压过富兰克林的文章、嘲笑过他的实验，法国人又刚抢了风头，富兰克林需要一个“我也做成了”的故事；三是这么关键的实验，记录却比富兰克林平时的写作简略得多，不像他的风格。&lt;/p&gt;
-&lt;p&gt;反驳也不弱。亚利桑那大学的 Michael Schiffer 认为，18 世纪电学圈子很小，伪造实验的代价是名誉扫地，富兰克林犯不着冒这个险。Walter Isaacson 在同年出版的传记里说，没有任何一个案例显示富兰克林夸大过自己的科学成果。《American Scientist》的书评则指出，Tucker 自己最后也承认“没法证明富兰克林没放过风筝”。&lt;/p&gt;
-&lt;p&gt;后来复现的人里，代价最惨重的是圣彼得堡的 Georg Wilhelm Richmann。1753 年 8 月 6 日（俄历 7 月 26 日），他在用绝缘铁杆做类似测量时被击身亡，成为第一个死于电学实验的科学家——本栏在球状闪电那篇里写过他。&lt;/p&gt;
-&lt;p&gt;所以比较稳妥的说法是：富兰克林设计了证明闪电带电的实验，法国人先做成了；风筝版本很可能真有其事，但我们对它的全部了解，来自一位当事人 15 年后讲给朋友听的故事。至于闪电劈中钥匙那一幕，连 Priestley 都没这么写过。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/"&gt;https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.livescience.com/benjamin-franklin-kite-key"&gt;https://www.livescience.com/benjamin-franklin-kite-key&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kite_experiment"&gt;https://en.wikipedia.org/wiki/Kite_experiment&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.fi.edu/en/benjamin-franklin/kite-key-experiment"&gt;https://www.fi.edu/en/benjamin-franklin/kite-key-experiment&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.americanscientist.org/node/4129"&gt;https://www.americanscientist.org/node/4129&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.aps.org/apsnews/2000/05/electricity-from-lightning-1752"&gt;https://www.aps.org/apsnews/2000/05/electricity-from-lightning-1752&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://founders.archives.gov/documents/Franklin/01-04-02-0109"&gt;https://founders.archives.gov/documents/Franklin/01-04-02-0109&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">8c847944-2a0e-5364-a8a6-872a8433b1a1</guid>
-      <pubDate>Thu, 26 Nov 2026 12:20:34 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/</link>
-      <enclosure url="https://cdn.mos.cms.futurecdn.net/AsMcgqExXdWTgHUKq6v778-1920-80.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 医生把药瓶递给你，上面直接印着“安慰剂”，告诉你里面只有糖，结果你还是好多了：开放标签安慰剂在 2010 年第一次正经做了随机对照</title>
-      <description>&lt;p&gt;安慰剂效应的教科书定义里有个前提：病人得以为自己吃的是真药。骗不住，就不灵。哈佛医学院的 Ted Kaptchuk 偏偏想试试不骗会怎样。2010 年他做的实验里，药瓶标签上就印着 placebo 这个词，医生当面说清楚：里面是惰性物质，跟糖丸一样，没有任何有效成分。病人照样一天两粒地吃。三周后，这组人的症状改善几乎是对照组的两倍。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://news.harvard.edu/gazette/wp-content/uploads/2010/12/big-canvaspills2.jpg" alt="一堆白色药片" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Kaptchuk 团队给病人的药瓶上直接写着“安慰剂”。（Harvard Gazette）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;实验怎么做的&lt;/h3&gt;
-&lt;p&gt;这项研究叫“Placebos without Deception”，2010 年 12 月 22 日发表在 PLoS ONE（5(12): e15591）。2009 年 8 月到 2010 年 4 月，团队在波士顿一家学术医院招了 80 名符合罗马 III 标准的肠易激综合征（Irritable Bowel Syndrome, IBS）患者，随机分成两组：一组拿开放标签安慰剂（Open-label Placebo, OLP），一组什么也不吃，两组见医生的次数和时长相同。&lt;/p&gt;
-&lt;p&gt;给安慰剂组的说明词有讲究，大意是四点：这是安慰剂，像糖丸一样没有活性成分；临床研究显示安慰剂可以通过身心自我调节过程改善 IBS 症状；你不必相信安慰剂效应；但请按时吃，每天两次。Kaptchuk 后来接受采访时说：“我们告诉病人，他们甚至不用相信安慰剂效应。吃就是了。”&lt;/p&gt;
-&lt;p&gt;结果是：第 11 天，整体改善评分（IBS-GIS）安慰剂组 5.2、对照组 4.0；第 21 天 5.0 对 3.9。报告“症状得到充分缓解”的比例，安慰剂组 59%，对照组 35%。症状严重度也显著下降，生活质量只出现改善趋势。&lt;/p&gt;
-
-&lt;h3&gt;质疑一开始就来了&lt;/h3&gt;
-&lt;p&gt;批评主要有三点。样本小、只做了三周；招募广告写的是“一种新的身心疗法”，愿意来的人可能本来就更吃这一套；最要命的是，结果全是自评量表，没有任何客观指标。一个知道自己在吃“疗法”的病人，在问卷上多打一分并不难。&lt;/p&gt;
-&lt;p&gt;接下来十多年，研究者一点点补这些漏洞。葡萄牙里斯本的 Carvalho 等人 2016 年在 Pain 上发表慢性腰痛试验，83 名病人在常规治疗基础上加三周开放标签安慰剂，疼痛评分降了 1.5 分，常规治疗组只降 0.2 分，失能评分也明显改善。2021 年，Lembo、Kaptchuk 等人在 Pain 上做了更硬的一版：262 名 IBS 患者分成开放标签安慰剂、双盲安慰剂、不吃药三组，持续六周。开放标签组症状评分平均改善 100.3，双盲组 90.6，两者没有显著差别。换句话说，知道是假药和不知道是假药，效果差不多。&lt;/p&gt;
-
-&lt;h3&gt;效应在缩水，但没消失&lt;/h3&gt;
-&lt;p&gt;荟萃分析给出的数字一路往下走。2021 年 von Wernsdorff 等人在 Scientific Reports 合并 11 项临床试验，标准化均差（SMD）0.72，算是中到大的效应；剔除高偏倚风险的研究后降到 0.49。2023 年一项网络荟萃分析发现，自评结果有效，客观指标几乎为零（SMD −0.026）。2025 年 Fendel 等人在 Scientific Reports 的更新版纳入 60 项随机对照试验、4554 人，总体 SMD 0.35；只看临床病人是 0.47，自评结果 0.39，客观指标只有 0.09。&lt;/p&gt;
-&lt;p&gt;这个轨迹本身就很说明问题：开放标签安慰剂确实能让人“感觉更好”，尤其在疼痛、IBS、疲劳这种主观症状为主的病上；但它不会让肿瘤缩小，也不会改变血检数字。&lt;/p&gt;
-&lt;p&gt;为什么不骗也有效？Kaptchuk 的解释是“仪式”：去诊所、被认真倾听、按时吃药，这套医疗程序本身就会触发身体的预期和条件反射，药片只是仪式的道具。本栏之前写过反安慰剂效应（nocebo）——SAMSON 试验里，他汀类药物的副作用九成可以由空药丸复现。两件事放在一起看挺有意思：人的预期既能凭空制造痛苦，也能在明知是糖的情况下减轻痛苦。&lt;/p&gt;
-&lt;p&gt;它暂时还不能替代真药。可如果一种疗法便宜、无副作用、病人完全知情，还能让一部分病人得到实打实的缓解，医生该不该开？这在伦理上反而比传统安慰剂干净得多。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception"&gt;https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://dash.harvard.edu/entities/publication/73120378-9982-6bd4-e053-0100007fdf3b"&gt;https://dash.harvard.edu/entities/publication/73120378-9982-6bd4-e053-0100007fdf3b&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/33605656/"&gt;https://pubmed.ncbi.nlm.nih.gov/33605656/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.aafp.org/afp/2017/0401/p456"&gt;https://www.aafp.org/afp/2017/0401/p456&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7887232/"&gt;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7887232/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12356945"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC12356945&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10363169/"&gt;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10363169/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">bdc1eaf2-4ab2-5508-8af9-ed77aa5ba350</guid>
-      <pubDate>Thu, 26 Nov 2026 12:20:34 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception</link>
-      <enclosure url="https://news.harvard.edu/gazette/wp-content/uploads/2010/12/big-canvaspills2.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 这门语言描述位置时不说“左边”“右边”，只说“你脚的北边有只蚂蚁”；“袋鼠”这个词也出自它，而且完全不是“我听不懂”的意思</title>
-      <description>&lt;p&gt;1980 年代初，澳大利亚昆士兰北部 Hope Vale 社区，一位叫 Jack Bambi 的老人两次给人讲同一个故事：他的船在有鲨鱼的海里翻了。两次录像相隔数年，由两位学者分别拍下，第一次他面朝一个方向，第二次恰好转了个身。可他的手势完全没变方向——他从船的西边跳下水，同伴落在东边，鲨鱼往北游走。他比划的不是“我的左边、右边”，而是真实世界里的东西南北。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://humanities.org.au/wp-content/uploads/2021/10/Language-and-thought-2.jpg" alt="澳大利亚人文学院关于语言与思维的配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Guugu Yimithirr 语研究是“语言影响思维”争论里最常被引用的案例之一。（Australian Academy of the Humanities）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;一门几乎只用罗盘方位的语言&lt;/h3&gt;
-&lt;p&gt;这门语言叫 Guugu Yimithirr（也拼作 Guugu Yimidhirr），属帕马-尼荣甘语系（Pama–Nyungan），2021 年澳大利亚人口普查记录的母语使用者是 810 人，多数住在离库克敦（Cooktown）约 46 公里的 Hope Vale。名字本身就是个语言学标签：guugu 是“话”，yimithirr 指“用 yi(mi) 表示‘这个’的”。&lt;/p&gt;
-&lt;p&gt;拍下 Bambi 的两人，是语言人类学家 John Haviland 和 Stephen Levinson。他们发现，Guugu Yimithirr 描述空间时几乎完全不用以身体为参照的“前后左右”，而用四个方位词根：gungga-（北）、jiba-（南）、naga-（东）、guwa-（西）。严格说，这四个词指的是象限而不是精确的罗盘点。语言里并不是没有“左手”“右手”这样的词，但没人用它们来说东西在哪儿。“你脚边有只蚂蚁”要说成“你脚的北边有只蚂蚁”。另一门同样靠绝对方位说话的澳洲语言 Kayardild 里，想在车座上往右挪一点，说的是“往北一点”。&lt;/p&gt;
-&lt;p&gt;这种说话方式逼着人时时刻刻在后台算方位。Levinson 记得，夜里开车走蜿蜒山路，车上的 Guugu Yimithirr 男人随手就能指出部落领地边界在哪个方向，在他们看来这根本不算本事。两人在密林里让当地人指认远处的已知地点，120 次试验，偏差不到一圈的 4%；Levinson 1997 年的论文给出的平均精度约 13°。拿荷兰人做对照组的记忆任务里，Guugu Yimithirr 说话者倾向于按绝对方位记住物体排列，荷兰人按自己的左右记。&lt;/p&gt;
-&lt;p&gt;这项研究让沉寂多年的“语言相对论”（Linguistic Relativity，也就是常说的 Sapir-Whorf 假说）重新有了实证抓手。不过 Haviland 本人对 Levinson 的分类有保留，认为这套系统并不是一种和左右截然分开的“另一种逻辑”。争论到今天也没完全平息，但“说什么语言会影响你怎么记空间”这一点，至少在这个案例上证据相当扎实。&lt;/p&gt;
-
-&lt;h3&gt;袋鼠：一个流传两百年的误会&lt;/h3&gt;
-&lt;p&gt;Guugu Yimithirr 还有另一个身份：它是第一门被欧洲人写下来的澳大利亚原住民语言。1770 年 6 月，库克（James Cook）的“奋进号”（Endeavour）在大堡礁触礁，只好开进后来叫奋进河的河口修船，在那里停了将近七个星期。船员记下了当地人的一批词。8 月 4 日，库克在航海日志里写，那种动物“被当地人称作 Kangooroo 或 Kanguru”。&lt;/p&gt;
-&lt;p&gt;之后便有了那个人人爱讲的段子：船员指着袋鼠问这是什么，当地人回答“kangaroo”，意思是“我听不懂你在说什么”。故事的源头是 1820 年。英国海军军官 Phillip Parker King 到同一地区记词汇，大部分和库克的记录对得上，唯独袋鼠一词记成了 menuah。于是有人推断库克当年弄错了，“我不知道”的说法就此流传。Macquarie 词典认为，King 拿到的多半是 minha，意思是“可吃的动物”，一个泛称。&lt;/p&gt;
-&lt;p&gt;真相直到 1970 年代才被敲定。Haviland 在 Hope Vale 调查时确认，gangurru（k 和 g 在这门语言里可以互换）是一个真实存在的词，指一种大型黑色或灰色袋鼠的雄性。这门语言至少区分八种袋鼠，gangurru 只是其中之一。&lt;/p&gt;
-&lt;p&gt;更有意思的是这个词后来的旅行。1788 年第一舰队到悉尼，船员对当地 Dharug 人说“kangaroo”，没意识到那是两千多公里外另一门语言的词。Dharug 人以为这是英语，意思大概是“能吃的动物”，看见英国人带来的牛，还问那是不是 kangaroo。几十年后，新南威尔士北部的 Baagandji 人也从殖民者那里学到了这个词，拿去指马。一个北昆士兰的词，绕了一圈，在别处变成了“牛”和“马”。&lt;/p&gt;
-&lt;p&gt;本栏之前写过 Dyirbal 的“岳母语”回避语体，那是同一片大陆上另一种让人意外的语言设计。Guugu Yimithirr 的故事则说明，一门只剩八百人在说的语言，同时塞进了两件世界级的冷知识。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://humanities.org.au/power-of-the-humanities/i-dont-like-the-look-of-that-fellow-to-your-south-west/"&gt;https://humanities.org.au/power-of-the-humanities/i-dont-like-the-look-of-that-fellow-to-your-south-west/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.mpi.nl/node/45265"&gt;https://www.mpi.nl/node/45265&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Guugu_Yimithirr_language"&gt;https://en.wikipedia.org/wiki/Guugu_Yimithirr_language&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"&gt;https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.wordorigins.org/big-list-entries/kangaroo"&gt;https://www.wordorigins.org/big-list-entries/kangaroo&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.discovermagazine.com/how-absolute-space-and-sense-of-direction-affect-different-languages-45208"&gt;https://www.discovermagazine.com/how-absolute-space-and-sense-of-direction-affect-different-languages-45208&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">e95d1221-3083-538a-a76f-38fe1dacc093</guid>
-      <pubDate>Thu, 26 Nov 2026 12:20:34 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://humanities.org.au/power-of-the-humanities/i-dont-like-the-look-of-that-fellow-to-your-south-west/</link>
-      <enclosure url="https://humanities.org.au/wp-content/uploads/2021/10/Language-and-thought-2.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 纳米布沙漠里有几百万个圆形秃斑，直径 2 到 12 米，排得像蜂巢，能“活”三十到六十年：到底是白蚁啃的，还是草自己排出来的，两派德国科学家吵了十几年</title>
-      <description>&lt;p&gt;从热气球上往下看纳米比亚西部的草原，地面像被饼干模子一个个扣过：成千上万个光秃秃的圆斑，边缘一圈草长得格外茂密，圆与圆之间的距离惊人地均匀。这就是“仙女圈”（Fairy Circles）。它们分布在离海岸约 80 到 140 公里的狭长地带，从安哥拉南部一路延伸约 2,400 公里到南非北开普，总数以百万计。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Aerial_view_of_Fairy_circles%2C_Namibia_%282017%29.jpg" alt="纳米布-诺克卢夫特国家公园仙女圈航拍" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;纳米布-诺克卢夫特国家公园的仙女圈航拍，2017 年。（Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;圆圈也有生老病死&lt;/h3&gt;
-&lt;p&gt;它们不是静止的。按现有观测，一个仙女圈大约在直径 2 米时变得肉眼可辨，长到 12 米左右达到顶峰，然后草慢慢侵入，最终消失，寿命大约 30 到 60 年；有的十年内就没了，有的能撑几百年。北部的辛巴人（Himba）说，这是祖先 Mukuru 留下的，或者是神的脚印。导游们更爱讲另一个版本：地底下有条龙，它呼出的毒气把草熏死了。&lt;/p&gt;
-&lt;p&gt;科学解释同样五花八门。有人提出土壤放射性，有人说地下冒出的气体，2008 年还有人认为是枯死的大戟（Euphorbia damarana）残留毒素。这些假说后来都站不住了，剩下两派对峙到今天。&lt;/p&gt;
-
-&lt;h3&gt;白蚁派：Jürgens 与沙白蚁&lt;/h3&gt;
-&lt;p&gt;2013 年 3 月 29 日，汉堡大学生态学家 Norbert Jürgens 在 Science 发文，称在纳米布全区调查中，一种沙白蚁 Psammotermes allocerus 出现在 80% 到 100% 的仙女圈里，新形成的圆圈里则是 100%，而且它是唯一一种跨越全部分布区的昆虫。他的逻辑是：白蚁啃掉圆圈中心的草根，裸露的沙子不再蒸腾，雨水就存在地下，形成一座“水库”，养活白蚁群落，也养活圆圈边上那圈特别茂盛的草。&lt;/p&gt;
-&lt;p&gt;批评者说，相关不等于因果。佛罗里达州立大学的 Walter Tschinkel 一直对此存疑，纳米比亚本地的白蚁专家也报告，沙白蚁并没有 Jürgens 说的那么无处不在。&lt;/p&gt;
-
-&lt;h3&gt;自组织派：Getzin 与“草自己排队”&lt;/h3&gt;
-&lt;p&gt;另一派的代表是哥廷根大学的 Stephan Getzin。他的核心论据是几何：仙女圈的排列接近六边形，一个圆周围通常有六个邻居，间距几乎一致。白蚁群落互相争地盘或许能解释一部分规律，但这么规整的周期性图案，更像是 Alan Turing 1952 年描述过的那种反应-扩散斑图（Turing pattern）——资源稀缺时，植物通过“近处互助、远处竞争”的反馈，自己排列出规则的空隙。&lt;/p&gt;
-&lt;p&gt;2016 年，Getzin 和同事在 PNAS 报告，在西澳大利亚皮尔巴拉（Pilbara）纽曼镇附近，离纳米比亚约一万公里的地方，也发现了仙女圈。那里土壤是硬结的红土，白蚁种类也不同，图案却几乎一样。2022 年 10 月，他们又发表了覆盖纳米布十个地区、用每 30 分钟记录一次的土壤湿度传感器跟踪两个雨季的研究：降雨后大约 10 天，圆圈里新冒的草开始死，20 天后全黄，周围的草还是绿的；死草的根并没有被啃，反而比外面的更长，像是在拼命找水。Getzin 的解释是，外圈的草把根系周围的水分吸成“真空”，水分横向流动七米以上，被拉向圈外。&lt;/p&gt;
-&lt;p&gt;Jürgens 2023 年在同一本期刊上回击，认为对方的土壤湿度数据和自己的一致，而沙子的实测水力学性质恰恰否定了“自我调节”的前提。在他们看来，这场争论要靠物理来裁决，确切说是土壤物理。&lt;/p&gt;
-
-&lt;h3&gt;越吵越大&lt;/h3&gt;
-&lt;p&gt;2017 年，普林斯顿的 Corina Tarnita 等人在 Nature 发表模型，认为两种机制可以同时起作用：白蚁决定大尺度的六边形格局，草的自组织决定小尺度的细节。Jürgens 自己也说过，两个模型合起来能解释自然。但这并没让任何一方让步。2023 年澳大利亚的研究引入了 Martu 原住民的知识，他们把这种圆斑叫 linyji，认为是收获白蚁 Drepanotermes 的“路面巢穴”屋顶；同年西班牙团队在 PNAS 用 AI 分析了五十多万张卫星图，在 15 个国家找到 263 处“类仙女圈”，Getzin 和 Tschinkel 都说那些图案不够规整，算不上真货。2025 年 2 月，Michael Cramer 和 Tschinkel 发表综述，认定植被自组织是唯一与全部野外观测相符的理论。&lt;/p&gt;
-&lt;p&gt;连“什么算仙女圈”都还没有公认定义。辛巴人的牛倒是不管这些，照样在圆圈边上那圈好草上吃得很开心。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)"&gt;https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.uni-goettingen.de/en/73613.html?id=6841"&gt;https://www.uni-goettingen.de/en/73613.html?id=6841&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://phys.org/news/2023-07-termites-fairy-circles-namib.amp"&gt;https://phys.org/news/2023-07-termites-fairy-circles-namib.amp&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/thousands-more-puzzling-fairy-circles-have-been-found-around-the-world/"&gt;https://www.scientificamerican.com/article/thousands-more-puzzling-fairy-circles-have-been-found-around-the-world/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.sciencenews.org/article/australian-fairy-circles-first-be-found-outside-africa"&gt;https://www.sciencenews.org/article/australian-fairy-circles-first-be-found-outside-africa&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://uwa.edu.au/news/article/2023/april/aboriginal-art-and-knowledge-unlocks-mystery-of-fairy-circles"&gt;https://uwa.edu.au/news/article/2023/april/aboriginal-art-and-knowledge-unlocks-mystery-of-fairy-circles&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">8f32a353-e2b3-5a5c-a15f-b9582bfbaaf7</guid>
-      <pubDate>Thu, 26 Nov 2026 12:20:34 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)</link>
-      <enclosure url="https://static.scientificamerican.com/sciam/cache/file/ADD51C4D-BD41-4DAA-B49A6144A9BC5638_source.jpg?w=1200" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 一个立方体能从另一个同样大的立方体身上钻洞穿过去，这是 300 多年前的赌局；2025 年，两位不在学术界工作的奥地利人造出第一个“怎么钻都穿不过去”的凸多面体</title>
-      <description>&lt;p&gt;拿两个一模一样的正方体，能不能在其中一个身上打一条笔直的隧道，让另一个从隧道里整个穿过去？直觉说不行——洞得比方块本身还大才行，而方块会被打穿成碎片。答案却是可以，而且隧道还能宽裕到让一个大 6% 的立方体通过。17 世纪有人跟莱茵的鲁珀特亲王（Prince Rupert of the Rhine）打赌说做不到，亲王赢了。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.quantamagazine.org/wp-content/uploads/2025/10/SelfContainingShapes-crDavidRenshaw-Social.webp" alt="Quanta Magazine 关于自我穿越形状的插图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Noperthedron 有 90 个顶点、152 个面：150 个三角形加上下两个正十五边形。（Quanta Magazine / David Renshaw）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;从一次打赌开始&lt;/h3&gt;
-&lt;p&gt;鲁珀特亲王是查理一世的外甥，英国内战里的保王党骑兵统帅，晚年在温莎城堡研究冶金和玻璃——本栏写过的“鲁珀特之泪”（Prince Rupert's drop）也挂着他的名字。1693 年，数学家 John Wallis 记下了这次赌局，并给出证明：沿立方体的体对角线方向钻孔，可以让一个比它大出约 4% 的同款立方体穿过。大约一百年后，荷兰人 Pieter Nieuwland 找到了更好的角度，把余量提到 6% 以上（比例约 1.06）。&lt;/p&gt;
-&lt;p&gt;道理其实是投影。从体对角线方向看，正方体的影子是个正六边形，比它正面的正方形影子要大，大到能把那个正方形斜着塞进去，还四周留边。只要一个形状从某个方向看过去的影子，能严格装下它从另一个方向看过去的影子，就能沿前一个方向打洞让后者通过。具备这种性质的形状被称为有“鲁珀特性质”（Rupert's property）。&lt;/p&gt;
-
-&lt;h3&gt;几乎所有形状都能自我穿越&lt;/h3&gt;
-&lt;p&gt;1968 年，Christoph Scriba 证明正四面体和正八面体也有鲁珀特性质。过去十年，数学家和爱好者陆续给正十二面体、正二十面体、截角二十面体（也就是足球的形状）找到了隧道。2017 年，所有柏拉图立体都被证明是鲁珀特的，相关作者顺势提出猜想：所有凸多面体都有鲁珀特性质。&lt;/p&gt;
-&lt;p&gt;有的隧道窄得离谱。三角化四面体（triakis tetrahedron）的通道余量只有形状半径的约 0.000002 倍。谷歌软件工程师 Tom Murphy VII 2024 年用程序生成了上亿个随机凸多面体去试，几乎每一个都能找到隧道。他给“不是鲁珀特”的形状起了个绰号 Nopert，由 Rupert 和 nope 拼成。&lt;/p&gt;
-&lt;p&gt;真正的钉子户只有几个，最出名的是有 62 个面的小斜方截半二十面体（rhombicosidodecahedron）。约翰斯·霍普金斯大学的 Benjamin Grimmer 让电脑跑了两周也没找到通道，他说这个形状“似乎抵抗一切尝试”。&lt;/p&gt;
-
-&lt;h3&gt;两个当年的奥赛少年&lt;/h3&gt;
-&lt;p&gt;Jakob Steininger 和 Sergey Yurkevich 在奥地利一起备战数学奥林匹克时认识，大学时在 YouTube 上看到鲁珀特立方体，从此惦记了很多年。如今一个在奥地利统计局工作，一个在科技公司 A&amp;amp;R Tech 上班，都不在大学或研究所任职。2021 年他们发表论文，猜测小斜方截半二十面体不是鲁珀特的，算是公开站到了主流猜想的对面。&lt;/p&gt;
-&lt;p&gt;2025 年 8 月，两人把论文《A convex polyhedron without Rupert's property》挂上 arXiv（2508.18475），构造出 Noperthedron：90 个顶点，由三个基点在一个 30 元对称群下的轨道生成，群由绕 z 轴的 15 重旋转加中心反演组成，所有顶点到中心的距离在 0.98 到 1 之间。&lt;/p&gt;
-&lt;p&gt;证明思路是把所有可能的打洞姿态看作一个五维参数空间——每一根轴代表一种旋转角度——然后切成约 1,800 万个小块，逐块排除。用两条定理：&lt;strong&gt;“全局定理”&lt;/strong&gt;负责一个投影有顶点明显伸到另一个投影外面的情形；“局部定理”负责两个投影几乎重合、差一点就能塞进去的情形。每一块都被其中一条判死。为防浮点误差，他们把两条定理都改写成有理数版本，用 SageMath 重新验证，代码全部开源。Steininger 对 Quanta 说：“它能成功简直是个奇迹。”&lt;/p&gt;
-&lt;p&gt;于是 2017 年的猜想被推翻了。泰国朱拉隆功大学的 Pongbunthit Tonpho 评价说，他没料到这么快就有人能证伪。不过小斜方截半二十面体本身到底是不是 Nopert，依然没人知道。Noperthedron 是专门为了好证明而设计的“人造反例”，那些天然的经典多面体，还在等下一个人去钻。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/"&gt;https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2508.18475"&gt;https://arxiv.org/abs/2508.18475&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/mathematicians-make-surprising-breakthrough-in-3d-geometry-with-noperthedron/"&gt;https://www.scientificamerican.com/article/mathematicians-make-surprising-breakthrough-in-3d-geometry-with-noperthedron/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://mathworld.wolfram.com/Noperthedron.html"&gt;https://mathworld.wolfram.com/Noperthedron.html&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ee014001-1db3-50eb-ba29-9a3bf12db1ec</guid>
-      <pubDate>Thu, 26 Nov 2026 12:20:34 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/</link>
-      <enclosure url="https://www.quantamagazine.org/wp-content/uploads/2025/10/SelfContainingShapes-crDavidRenshaw-Social.webp" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 今年圣诞节别指望吃本地 Dungeness 蟹：商业捕捞至少推迟到 1/1，业余捕蟹也不能用蟹笼</title>
-      <description>&lt;p&gt;湾区人的冬天有个固定节目：感恩节到新年之间去渔人码头或者中餐馆吃 Dungeness 蟹。今年这个节目要延期了。10 月 30 日，加州渔猎局（CDFW）局长 Meghan Hertel 签署备忘录，把从加州/俄勒冈边界到 Point Conception（也就是整个湾区所在的海域）的商业 Dungeness 蟹季推迟到&lt;strong&gt;至少 2027 年 1 月 1 日&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;原因是座头鲸（humpback whale）缠绕渔具。CDFW 备忘录里写，2026 年已有 7 起确认的座头鲸缠绕事件，其中 2 起确认和加州商业蟹笼有关；10 月 15 日空中调查在 Zone 2 数到 35 头座头鲸，第二天 Zone 3 又数到 38 头，Monterey Bay 每周平均 15.3 头。按现行规定，只要缠绕数超标，局长就必须延后开季。美国国家海洋渔业局（NMFS）的初步数据显示，今年前九个月西海岸共有 37 起鲸鱼缠绕，其中 30 起是座头鲸，是 2016 年以来最高。&lt;/p&gt;
-&lt;p&gt;去年的商业蟹季也是被推迟了两次，最后 1 月 5 日才开。所以今年实际开季时间可能比 1/1 更晚：CDFW 说 12 月中旬会做下一轮风险评估，再决定能不能在新年前后放开。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;对普通居民有什么影响：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;餐厅和超市：&lt;/strong&gt;感恩节、圣诞节、除夕基本吃不到本地鲜活 Dungeness。你看到的“Dungeness”要么是俄勒冈/华盛顿来的（那边的季节不受加州影响），要么是冷冻的。想确认就直接问店家产地，价格大概率比往年同期高。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;自己去捕：&lt;/strong&gt;业余蟹季 11 月 7 日已经开了，但 Zone 1-5（边界到 Point Conception）禁用蟹笼，至少到 1/1。hoop net 和 crab snare（圈套）不受限制，不过 hoop net 必须每两小时检查一次，不能放着不管。Fort Bragg 以北（Cape Mendocino 到 Ten Mile 一带）因为软骨藻酸（domoic acid）超标，业余捕捞和持有都被禁止。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;鲸鱼那边：&lt;/strong&gt;环保组织 Center for Biological Diversity 的 Ben Grundy-Hawley 说，在加州批准全季使用 pop-up 渔具之前，座头鲸始终有风险。pop-up 渔具是 3 月刚批准的，绳子和浮标平时盘在海底，渔民发信号后才释放上浮，目前只批准了中部海岸的一部分。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;个人看法：湾区的蟹季这几年基本是“每年都推迟”，与其等开季，不如把圣诞聚餐的主菜换成别的。1 月中旬以后蟹会更肥，价格也会回落，想吃的话等那时候。12 月中旬 CDFW 的评估结果出来我会再跟进。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://abc7news.com/post/california-dungeness-crab-season-delayed-least-jan-1-due-whale-migration-department-fish-wildlife-says/20007132/"&gt;ABC7&lt;/a&gt;、&lt;a href="https://www.seafoodsource.com/news/california-delays-commercial-dungeness-crab-season-to-2027"&gt;SeafoodSource&lt;/a&gt;、&lt;a href="https://content.govdelivery.com/accounts/CNRA/bulletins/4312787"&gt;CDFW 官方公告&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://abc7news.com/post/california-dungeness-crab-season-delayed-least-jan-1-due-whale-migration-department-fish-wildlife-says/20007132/"&gt;https://abc7news.com/post/california-dungeness-crab-season-delayed-least-jan-1-due-whale-migration-department-fish-wildlife-says/20007132/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.seafoodsource.com/news/california-delays-commercial-dungeness-crab-season-to-2027"&gt;https://www.seafoodsource.com/news/california-delays-commercial-dungeness-crab-season-to-2027&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://content.govdelivery.com/accounts/CNRA/bulletins/4312787"&gt;https://content.govdelivery.com/accounts/CNRA/bulletins/4312787&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">91c8d25a-6344-5bac-b290-d89c522faeae</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:01 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://abc7news.com/post/california-dungeness-crab-season-delayed-least-jan-1-due-whale-migration-department-fish-wildlife-says/20007132/</link>
-      <enclosure url="https://cdn.abcotvs.com/dip/images/20007147_110126-kgo-crab-season-delayed-img.jpg?w=1600" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 San Jose 的 Christmas in the Park 今晚开幕：免费，开到 1/3，但 Blinky's 开车场今年停办</title>
-      <description>&lt;p&gt;圣诞灯展里最“不用买票”的一个，今晚（11/27 周五）6 点在 Plaza de San José 开幕。Christmas in the Park 从 1980 年办到现在，今年是第 47 年，整个 11/27 到 1/3 每天开放。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;基本信息：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;地点：&lt;/strong&gt;Downtown San Jose 的 Plaza de San José（Market St 一带），Diridon 或者 VTA light rail 都能到，开车的话周末市中心停车比较折腾。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;时间：&lt;/strong&gt;周五到周日 12:00-22:00，周一到周四 12:00-21:00。平安夜、圣诞节、除夕、元旦、1/2、1/3 都开。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;价格：&lt;/strong&gt;入场免费。官方说预算 90% 以上来自社区募款和赞助，门口有捐款点。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;内容：&lt;/strong&gt;40 多个会动、会放音乐的展品，最老的是 Lima Train（里面有融化的雪人、唱圣诞歌的老鼠、做木工的小精灵），一片用户认养并布置的“Enchanted Forest”树林，大圣诞树，免费和圣诞老人拍照，每晚有现场表演和热饮小吃。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;今年的变化：&lt;/strong&gt;官网置顶了一条通知——收费的 Blinky's Drive-Thru（开车看灯，之前在 Santa Clara County Fairgrounds 等地办过）今年停了，原因是没找到符合标准的场地。网上还有不少 2025 年的购票页面，搜到的话别去买，今年没有这个项目。&lt;/p&gt;
-&lt;p&gt;历史故事也挺有意思：1950 年代 Don Lima 借了 300 美元，在自家草坪上摆了一个耶稣诞生场景，邻居们越来越爱看，展品多到院子放不下，他就把东西捐给了 San Jose 市，80 年代初搬到现在的广场。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;怎么逛：&lt;/strong&gt;想少人就挑周一到周四，下午四五点天色刚暗的时候最合适，灯亮了、人还没挤满。周末晚上 7-8 点人最多。带小孩的话可以先看 Lima Train 再拍照排队。湾区晚上冷，尤其最近风暴之后，带件外套。看完走几分钟就是 San Pedro Square，吃饭比较方便。&lt;/p&gt;
-&lt;p&gt;如果你想对比一下，今年 Peninsula 这边的活动（Holiday Train 12/5、Palo Alto 12/4 点灯）之前几篇已经提过，Christmas in the Park 算是南湾最省钱的一个选项，全程不花钱也能逛一两个小时。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://christmasinthepark.com"&gt;Christmas in the Park 官网&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://christmasinthepark.com"&gt;https://christmasinthepark.com&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">3a311a89-175c-51ce-a861-b9ba3e20e44a</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:01 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://christmasinthepark.com</link>
-      <enclosure url="https://christmasinthepark.com/wp-content/uploads/2026/05/Screenshot-2026-05-18-070251-1.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 Menlo Park Springline 的 Alisios：Burma Superstar 团队做的墨西哥菜，主菜 $40 上下，值不值得去</title>
-      <description>&lt;p&gt;Burma Superstar 那家公司（Burma Food Group）去开墨西哥餐厅，听起来像是在开玩笑。但 Alisios 6 月 11 日在 Menlo Park 的 Springline 开业，已经有五个多月了，现在来聊它比较合适：新鲜劲过了，评价也攒出来了。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;背景：&lt;/strong&gt;这个铺位原本是要给 Mírame 的，合同黄了，大约五个月后 Springline 的业主 Presidio Bay Ventures 找到 Burma Food Group 问要不要接。创始人 Desmond Tan 说他们知道外界会怎么想“缅甸餐饮集团做墨西哥菜”，所以请了在 Tijuana 长大的 Carlos Villegas 当行政主厨（做过 Ritz-Carlton、Marriott Marquis）。他说烤牛肉 birria 是外婆的配方，salsa macha 是妈妈的。菜单走 Oaxaca 加 Baja 路线：海边的 aguachile 和 ceviche、墨西哥城的 huarache、Oaxaca 的 tlayuda、Tijuana 的 quesabirria。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;价格（开业时的菜单，可能有调整）：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Queso fundido（Oaxaca 奶酪、南瓜花、chorizo、huitlacoche）$17.75&lt;/li&gt;
-&lt;li&gt;烟熏生蚝配墨鱼汁脆壳，三只 $19.75&lt;/li&gt;
-&lt;li&gt;Hamachi 和虾的 torchon 配三种 aguachile $23.75&lt;/li&gt;
-&lt;li&gt;鸭胸配黑 mole $41.75，dry-aged 牛排（arrachera）配仙人掌 salsa $41.75&lt;/li&gt;
-&lt;li&gt;甜点玉米蛋糕 $14.75；招牌鸡尾酒 elote old fashioned（烤玉米浸泡的波本）$18&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;评价：&lt;/strong&gt;OpenTable 上 4.4 分（约 65 条评价），夸点集中在“有创意、食材少见”，虾和 poblano 辣椒 enchilada、wagyu taco 被点名；缺点是店里吵。也有食客说会为了酒和前菜再来，但“正餐就算了”。Infatuation 目前没有评论，所以别指望外部权威背书，这家的评价还比较零散。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;我的建议：&lt;/strong&gt;这不是“性价比高的街边 taco”，Menlo Park 有 Springline 的租金，价格也就是这个水平。如果你想吃平价墨西哥菜，Redwood City、Mountain View 的 taquería 更划算。Alisios 适合有人来访、或者想找个能喝酒聊天的地方：点几份小盘 + 一杯 mezcal flight，人均大概 $60-80 之内能吃得不错，主菜 $40 以上就性价比一般了。停车：街边位置很少，直接停 Springline 车库再走过来。旁边是 Barebottle Brewing，可以餐前先喝一杯。&lt;/p&gt;
-&lt;p&gt;这也算 Springline 的一个节点：这是它最后一个餐厅租户，到这里整个商业区的店铺算是全部补齐了。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.mv-voice.com/food/feature-food/2026/06/15/contemporary-mexican-restaurant-alisios-opens-at-menlo-parks-springline-development/"&gt;Mountain View Voice / Almanac&lt;/a&gt;、&lt;a href="https://www.opentable.com/r/alisios-restaurant-menlo-park"&gt;OpenTable&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.mv-voice.com/food/feature-food/2026/06/15/contemporary-mexican-restaurant-alisios-opens-at-menlo-parks-springline-development/"&gt;https://www.mv-voice.com/food/feature-food/2026/06/15/contemporary-mexican-restaurant-alisios-opens-at-menlo-parks-springline-development/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.opentable.com/r/alisios-restaurant-menlo-park"&gt;https://www.opentable.com/r/alisios-restaurant-menlo-park&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">f1b8478b-bb56-548f-ac77-32a28cd277c8</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:01 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://www.mv-voice.com/food/feature-food/2026/06/15/contemporary-mexican-restaurant-alisios-opens-at-menlo-parks-springline-development/</link>
-      <enclosure url="https://i0.wp.com/www.mv-voice.com/wp-content/uploads/2026/06/WEB-260609-MP_Alisios-restaurant_028.jpg?fit=2000%2C1333&amp;ssl=1" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 美国拟对14个经济体开征301关税：中国、越南20%，中国最高可到40%，欧盟起步15%，用来接替被最高法院推翻的旧关税</title>
-      <description>&lt;p&gt;11月25日，美国贸易代表办公室（USTR）公布了一份新的&lt;strong&gt;301条款关税&lt;/strong&gt;提案，对14个经济体征收新关税：孟加拉国、柬埔寨、中国、欧盟、印度、印度尼西亚、日本、韩国、马来西亚、新加坡、瑞士、台湾、泰国和越南。中国和越南的拟议税率为20%，是14个对象里最高的；多家报道称，中国的税率最高可能翻倍到40%。欧盟的起始税率是15%，上限可到20%。墨西哥和挪威同样被调查过，但这次没有被列入。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2302259560.jpg?c=16x9&amp;amp;q=w_800,c_fill" alt="特朗普政府公布新关税提案" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：CNN&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;这份提案的来头要从春天说起。今年3月11日，USTR对16个经济体启动了“结构性产能过剩”301调查，书面意见4月15日截止，听证会5月5日至8日在美国国际贸易委员会举行。调查的核心论点由USTR代表Jamieson Greer提出：这些经济体的补贴和优惠贷款让它们生产的商品多于市场条件所能支撑的量，冲击了美国制造业。八个月之后，这项调查变成了具体税率。&lt;/p&gt;
-
-&lt;p&gt;提案真正的政治分量在于它的功能。多家媒体的说法一致：这些新税将&lt;em&gt;取代&lt;/em&gt;最高法院此前裁定无效的那批关税。也就是说，白宫没有放弃关税这条路，而是换了一个法律基础。301条款是走完调查、听证、认定程序的贸易法工具，程序上比被推翻的旧办法扎实得多，这也是它被选中的原因。国会民主党人已经批评，称这是“又一次企图重建特朗普非法的全球关税”。&lt;/p&gt;
-
-&lt;p&gt;先说清楚哪些还没定。这只是&lt;strong&gt;提案&lt;/strong&gt;，不是生效的税率。不同报道的数字略有出入，有的说中国20%、可能升到40%，有的把欧盟写成15%到20%的区间，这些都属于“拟议范围”。我没有查到最终生效日期的权威说法；此前我们追踪这条线索时看到的“明年生效”只是部分来源的表述，别当成定案。&lt;/p&gt;
-
-&lt;p&gt;放到这周的市场里看，时机很糟。同一天，热PCE数据（核心3.3%）和AI股抛售叠在一起，纳指盘中一度跌4.6%，收盘跌0.6%，道指一度跌超1100点后翻红收涨164点。关税提案是当天压在股市上的三块石头之一，另外两块是通胀数据和AI估值。再往物价上算：美联储12月8至9日开会，市场押加息25个基点的概率在九成以上，新关税如果落地，输入性通胀的压力只会更大，美联储和白宫之间的拉扯会更难看。&lt;/p&gt;
-
-&lt;p&gt;这份名单里有几个位置值得单独看。第一，日本、韩国、台湾是美国的盟友，也是半导体和汽车供应链的关键环节，被写进“产能过剩”名单，谈判时会很被动。第二，越南和中国并列最高，说明“转口贸易”这条路也在被堵：过去几年不少制造业从中国搬到越南，现在两边的拟议税率拉平了。第三，欧盟是15%起步、最高20%，这个上浮的口子给了华盛顿一张谈判筹码。&lt;/p&gt;
-
-&lt;p&gt;对普通读者的实际影响要分两层看。短期不会变：提案还没生效，货架上的价格不会因为它今天就动。中期会变：企业要开始按“可能的税率”做库存和订单决策，圣诞季之后才是价格传导最容易出现的时候。如果你打算买电子产品、汽车零件或服装，明年上半年更值得留意。&lt;/p&gt;
-
-&lt;p&gt;接下来盯三件事：USTR给出的评论截止日期和听证安排，中国和欧盟的正式回应，以及12月8至9日美联储会议上对关税通胀的表述。最先到来的是12月1日起的新一周，各国商务部门的表态会陆续出来。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.cnn.com/2026/11/25/economy/trump-new-tariffs"&gt;CNN&lt;/a&gt;、&lt;a href="https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698"&gt;ABC News&lt;/a&gt;、&lt;a href="https://time.com/article/2026/11/25/trump-administration-new-tariffs-china-european-union-india/"&gt;Time&lt;/a&gt;、&lt;a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/may/public-hearings-regarding-section-301-investigations-relating-structural-excess-capacity"&gt;USTR听证公告&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.cnn.com/2026/11/25/economy/trump-new-tariffs"&gt;https://www.cnn.com/2026/11/25/economy/trump-new-tariffs&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698"&gt;https://abcnews.com/Politics/trump-admin-proposes-new-tariffs-china-eu-12/story?id=138442698&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://time.com/article/2026/11/25/trump-administration-new-tariffs-china-european-union-india/"&gt;https://time.com/article/2026/11/25/trump-administration-new-tariffs-china-european-union-india/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/may/public-hearings-regarding-section-301-investigations-relating-structural-excess-capacity"&gt;https://ustr.gov/about/policy-offices/press-office/press-releases/2026/may/public-hearings-regarding-section-301-investigations-relating-structural-excess-capacity&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">124cacc4-87dd-5be6-a193-3f9eb408cf97</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:06 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.cnn.com/2026/11/25/economy/trump-new-tariffs</link>
-      <enclosure url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2302259560.jpg?c=16x9&amp;q=w_800,c_fill" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 🌿 重量训练选“状态最好的时段”有用吗？JCSM 2026 随机试验 108 名老人：峰值时段与低谷时段训练 12 周，力量和肌肉量几乎没差别</title>
-      <description>&lt;p&gt;健身圈有个流传很广的说法：人体有昼夜节律，力量最强的那个钟点练，效果更好。这个说法对年轻运动员有些间接证据，但对老年人，几乎没人认真测过。2026 年发表在《Journal of Cachexia, Sarcopenia and Muscle》（卷 17，e70390）的这项随机试验直接问了这个问题。我读的是论文摘要（来自芬兰 Jyväskylä 大学的开放存取仓库），没有拿到全文，所以只能报摘要里有的数字。&lt;/p&gt;
-&lt;h2&gt;怎么设计的&lt;/h2&gt;
-&lt;p&gt;这是一项单中心、双盲、三臂平行的优效性试验，事先在 ClinicalTrials.gov 注册（NCT06063135）。先让参与者在 4 天里的 08:00、12:00、16:00、20:00 各做一次标准化力量测试，找出每个人自己的“峰值时段”和“低谷时段”。然后按 2:2:1 做区组随机：峰值时段训练组、低谷时段训练组、不训练的对照组。&lt;/p&gt;
-&lt;p&gt;干预共 12 周：2 周适应期加 10 周渐进训练。每周两次有监督的全身抗阻训练（5 个动作、每个 3 组、每组 8–15 次），另加一次 30 分钟中等强度骑行（约 60% 个人峰值摄氧量）。主要结局是等长大腿中段拉力（isometric midthigh pull）力量；次要结局包括握力和 DXA 测得的四肢瘦体重指数（appendicular lean mass index）。分析时校正了基线、年龄、性别、体重和训练量。&lt;/p&gt;
-&lt;h2&gt;结果&lt;/h2&gt;
-&lt;p&gt;108 人随机分组（41% 女性，平均 67 岁，BMI 24.3），93 人进入分析。三个结局的“峰值 vs 低谷”差值都接近 0，置信区间跨过 0：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;等长中段拉力：0.06 N·kg⁻¹（95% CI −0.76 到 0.88）&lt;/li&gt;
-&lt;li&gt;握力：−0.21 kg·m⁻²（−0.68 到 0.26）&lt;/li&gt;
-&lt;li&gt;四肢瘦体重指数：0.03 kg·m⁻²（−0.09 到 0.15）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;没有与干预相关的严重不良事件。作者的结论是：按个人昼夜表现来安排抗阻训练时间，不太可能比随便哪个时间段带来有临床意义的额外好处。&lt;/p&gt;
-&lt;h2&gt;该怎么读这个“阴性结果”&lt;/h2&gt;
-&lt;p&gt;先说它能支持什么：对 60 多岁、能规律去训练中心的健康老人，12 周内，训练钟点不是需要操心的变量。区间也不宽，比如拉力的 CI 上下限各约 0.8 N·kg⁻¹，说明即使有差别也不大，但要说“完全没有”也太满。&lt;/p&gt;
-&lt;p&gt;再说它不能支持什么：只有 12 周、不到 100 人；参与者按个人峰谷安排，“峰”和“谷”的实际差距有多大，摘要里没有给；而且对象是健康老人，不是肌少症患者，也不是轮班工作者。对想靠晚上训练改善睡眠、或早上训练稳血糖的人，这项试验并没有回答。&lt;/p&gt;
-&lt;p&gt;实际的建议很朴素：挑一个你能长期坚持的时间。上一周我们写过 FAST-2 的四分钟微训练，思路是一致的——对老年人来说，能不能练得上，比什么时候练重要得多。&lt;/p&gt;
-&lt;p&gt;来源：论文摘要与元数据（Jyväskylä 大学 JYX 仓库）；试验注册 NCT06063135。作者包括 Bruggisser、Hanssen、Knaier 等。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://jyx.jyu.fi/handle/123456789/113944"&gt;https://jyx.jyu.fi/handle/123456789/113944&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://clinicaltrials.gov/study/NCT06063135"&gt;https://clinicaltrials.gov/study/NCT06063135&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ccf96bd8-95c6-53c9-9015-bd07b80b8f33</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:18 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://jyx.jyu.fi/handle/123456789/113944</link>
-    </item>
-    <item>
-      <title>🌿 🌿 维生素 D 补了没用，是因为补错了人吗？Clinical Nutrition 2026：用 UK Biobank“模拟”VITAL 和 D-Health 试验，维生素 D 不足者死亡风险 HR 约 0.81–0.85（观察性模拟）</title>
-      <description>&lt;p&gt;过去十年，大型随机试验几乎把“补维生素 D 降低死亡率”这个故事拆光了：VITAL（美国）和 D-Health（澳大利亚）都没看到总死亡率下降。但这些试验招募的人大多本来就不缺维生素 D。那么，没效果是因为维生素 D 没用，还是因为补给了不需要的人？这篇 2026 年 2 月上线的论文（Wang 等，Clinical Nutrition，DOI 10.1016/j.clnu.2026.106597，德国癌症研究中心 DKFZ 参与）试图用“目标试验模拟”回答。注意：它不是新的随机试验。我只读到了摘要和数据库条目，没有全文。&lt;/p&gt;
-&lt;h2&gt;做了什么&lt;/h2&gt;
-&lt;p&gt;作者在 UK Biobank 里按 VITAL 和 D-Health 的入排标准各挑出一个子队列（分别 237,502 人和 185,809 人），用 Cox 模型估计“如果这些人像试验里那样把血清 25(OH)D 提上去，在试验的平均随访期（5.3 年和 5.7 年）内总死亡率会怎样”。&lt;/p&gt;
-&lt;h2&gt;结果&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;把人群权重调成和试验一样的 25(OH)D 分布后，模拟结果复现了试验的阴性结论：HR 0.97 和 1.02。这是对方法的一次“校准”：它能重现已知的阴性结果。&lt;/li&gt;
-&lt;li&gt;只看维生素 D 不足（insufficiency）的人，HR 为 0.85（95% CI 0.79–0.91）和 0.81（0.76–0.86）。&lt;/li&gt;
-&lt;li&gt;只看缺乏（deficiency）的人，HR 为 0.79 和 0.75。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;同一团队在 2026 年 7 月的《European Journal of Epidemiology》上用同样方法看心血管结局，心血管死亡 HR 在 0.74（0.62–0.88）到 0.79（0.69–0.91）之间。此外，Nutrients 2026 年 7 月还有一篇类似的模拟，发现 D-Health 的阴性结果在“人群本来就够”的前提下是预期之中，而低水平者感染住院风险更低。这两篇我只看到了数据库条目。&lt;/p&gt;
-&lt;h2&gt;为什么要谨慎&lt;/h2&gt;
-&lt;p&gt;这是整篇里最该打折的部分。第一，“模拟试验”用的是观察性数据：血清 25(OH)D 低的人往往更少运动、更少户外活动、体重更高、更多慢性病，校正再多也剩下残余混杂。第二，它假设“把 25(OH)D 提上去”的效果等于观察到的“天然 25(OH)D 高”的效果，而孟德尔随机化等研究早就提醒过，这两者并不等价。第三，HR 0.75–0.85 这种幅度，如果成立，是相当大的效应，大到应该让人先怀疑偏倚。&lt;/p&gt;
-&lt;p&gt;另一条线索是 2026 年 3 月发表在 Journal of Nutrition 的 VIVID 试验：1,747 名新确诊 COVID-19 的成人，高剂量维生素 D3 对短期结局没影响（住院或就医 28% vs 29%）。又一个阴性结果，这回不是在缺乏者里专门做的。&lt;/p&gt;
-&lt;p&gt;所以现在能说的是：这篇论文提出了一个值得检验的假设，“缺乏者才会获益”，但它没有证明。真正能判断的是在缺乏人群里做的随机试验。如果你体检显示 25(OH)D 很低，补一补是低成本的合理选择；如果本来就正常，现有的随机证据不支持吃来降低死亡风险。&lt;/p&gt;
-&lt;p&gt;来源：DKFZ 文献库记录、UK Biobank 出版物条目（摘要）、PubMed 41826107（VIVID）。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://inrepo02.dkfz.de/record/310005"&gt;https://inrepo02.dkfz.de/record/310005&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.ukbiobank.ac.uk/publications/impact-of-vitamin-d-supplementation-on-all-cause-mortality-randomized-trials-revisited/"&gt;https://www.ukbiobank.ac.uk/publications/impact-of-vitamin-d-supplementation-on-all-cause-mortality-randomized-trials-revisited/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/41826107/"&gt;https://pubmed.ncbi.nlm.nih.gov/41826107/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">fd6473d7-3658-5a75-9e4a-7d888f8d9385</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:20 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://inrepo02.dkfz.de/record/310005</link>
-    </item>
-    <item>
-      <title>🌿 🌿 吃得更接近“地球健康饮食”，糖尿病风险低多少？EAT-Lancet 饮食 × UK Biobank 155,413 人随访 11.6 年：相对风险低 15–17%，十年绝对差约 0.7 个百分点（观察性）</title>
-      <description>&lt;p&gt;EAT-Lancet 饮食（又叫地球健康饮食，planetary health diet）是 2019 年提出的一套兼顾健康和环境的饮食参考：多吃蔬菜、水果、全谷物、豆类、坚果和不饱和脂肪，少吃添加糖和红肉、加工肉。2026 年 11 月中旬有一项 UK Biobank 分析把它和 2 型糖尿病拉在一起看，还加了一层“生物学年龄”的中介分析。&lt;strong&gt;先说明来源&lt;/strong&gt;：我读到的是 mindbodygreen 2026-11-14 的转述，没有找到论文原文，所以期刊、作者和具体 HR 都没法核实，下面的数字都是转述数字。&lt;/p&gt;
-&lt;h2&gt;研究怎么做的&lt;/h2&gt;
-&lt;p&gt;纳入 155,413 名基线时没有 2 型糖尿病的 UK Biobank 参与者，中位随访 11.6 年，期间 7,626 人新发糖尿病。研究用了两套不同的评分方法来衡量对 EAT-Lancet 饮食的依从度，并校正了年龄、体重、体力活动、吸烟、收入和教育等因素。&lt;/p&gt;
-&lt;h2&gt;主要结果&lt;/h2&gt;
-&lt;p&gt;两套评分得到的模式一致：依从度最高的人，2 型糖尿病相对风险比最低的人低 &lt;strong&gt;15%–17%&lt;/strong&gt;。转述里还给了一个绝对风险估计：得分最低的人 10 年发病概率约 4.71%，如果他们改成高依从，模型预测降到 4.04%，大约每 1,000 人少 6.7 例。&lt;/p&gt;
-&lt;p&gt;这个对比值得多看一眼。“低 17%”听起来很大，换成绝对数是十年里 0.67 个百分点。对一个本来风险就低的人群，这是真实但不夸张的差别；对高风险者（肥胖、家族史），绝对获益会更大，但这篇转述没有给分层数据。&lt;/p&gt;
-&lt;h2&gt;生物学年龄这一层&lt;/h2&gt;
-&lt;p&gt;研究用血液指标（胆固醇、血糖、肾功能、炎症标志物等）算出“生物学年龄”。生物学年龄比实际年龄大的人，糖尿病风险更高，部分比较里超过 2 倍。作者估计，生物学老化大约解释了饮食与糖尿病关联的三分之一到近一半。&lt;/p&gt;
-&lt;p&gt;这里有个逻辑上的坑：血糖、血脂本身就是糖尿病前期的信号，用它们算出来的“生物学年龄”和糖尿病结局天然相关；饮食通过它起作用，和“饮食改善了血液指标、血液指标又预示糖尿病”，从数据上很难区分。所以“中介比例”只能当作描述，不宜读成机制证据。&lt;/p&gt;
-&lt;h2&gt;局限&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;观察性：饮食是自报，依从度高的人通常也更注重健康、更少吸烟、运动更多，残余混杂不可避免。&lt;/li&gt;
-&lt;li&gt;UK Biobank 志愿者偏健康、偏白人，推到别的人群要小心。&lt;/li&gt;
-&lt;li&gt;转述没有提到饮食问卷是几次、什么时候做的；单次问卷对 11 年随访来说测量误差不小。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;相关的参照：2025 年《Food &amp;amp; Function》也用 UK Biobank（170,811 人）看地球健康饮食指数，每升高 1 个标准差，2 型糖尿病 HR 约 0.85，量级相近。2022 年 Frontiers in Nutrition 一项早期研究中，评分每高 1 分风险低 6%。几个独立分析大方向一致，但它们用的是同一个数据库，并不是真正独立的重复。&lt;/p&gt;
-&lt;p&gt;来源：mindbodygreen 转述（2026-11-14）；Food &amp;amp; Function 2025 条目（经 UK Biobank 出版物页）；Frontiers in Nutrition 2022 / PMC8795697。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.mindbodygreen.com/articles/huge-study-has-more-good-news-about-plant-forward-eating"&gt;https://www.mindbodygreen.com/articles/huge-study-has-more-good-news-about-plant-forward-eating&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8795697"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC8795697&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">2768f82e-336a-5c4c-8dcb-b57109dc7346</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:21 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.mindbodygreen.com/articles/huge-study-has-more-good-news-about-plant-forward-eating</link>
-      <enclosure url="https://mindbodygreen-res.cloudinary.com/image/upload/c_fill,w_2000,h_1200,g_auto,fl_lossy,f_jpg/org/f8g5g1hvhkcuygpjx.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 Anthropic股价之外的另一道坎：黑石预计上市后债券评级仍是“垃圾级”，AI公司的债务账开始被盯上</title>
-      <description>&lt;p&gt;Anthropic上市后的第一个完整交易周，股价大部分时间在83美元发行价下方。这条线索我们已经追了几天，这次换个角度：股价之外，&lt;strong&gt;信用评级&lt;/strong&gt;是更长期的问题。&lt;/p&gt;
-
-&lt;p&gt;先把价格轨迹摆清楚。Anthropic 11月18日定价83美元，发行9.8亿股A类股（其中公司自售9.564亿股），11月19日在纳斯达克开始交易，开盘约111.5美元，盘中最高约115.1美元，首日收在97.17美元。11月24日首次收盘跌破发行价，当天跌6.5%。11月25日的数字各家不一：一种说法是盘中最低到75.71美元、收在82.79美元，另一种说法是当日下跌约3%、报79美元上下。我不能替你裁决哪个对，都是检索摘要，查实盘价请以行情软件为准。市值大约在1万亿美元左右，距离此前的预期明显缩水。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://img.semafor.com/e4f9f94b7d4c54a707921a42d5517105809202e6-4327x2885.jpg?rect=0,307,4327,2272&amp;amp;w=1200&amp;amp;h=630&amp;amp;q=75&amp;amp;auto=format" alt="Semafor关于Anthropic上市后股价走低的报道配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：Semafor&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;现在说评级。据《金融时报》报道，Anthropic芯片融资的锚定投资者黑石（Blackstone）转了口风：之前预测Anthropic会在2027年前拿到投资级评级，现在预计上市后评级机构给的会是&lt;strong&gt;偏高的“垃圾级”&lt;/strong&gt;。Anthropic和黑石都拒绝置评。另有一条消息称华尔街预期其债券会被评为垃圾级，出处是《华尔街日报》，但我只在一处看到，按单一来源处理。这里有个已核实的背景：Kroll债券评级机构6月已经给了Anthropic BB+的发行人评级，这是投资级的下一档，也就是垃圾级里最靠上的位置。&lt;/p&gt;
-
-&lt;p&gt;这为什么重要？因为养老基金、保险公司和很多机构投资者的章程不允许持有垃圾级债券。评级落在BB+而不是BBB-，不会让IPO泡汤，但会让它将来发债的成本变高、买家变窄。SpaceX的例子可以做参照：它发了250亿美元债券，几天之内，最长期限债券要求的额外收益率突破190个基点，已经接近垃圾级债券的定价。&lt;/p&gt;
-
-&lt;p&gt;9月时银行家们还在游说，想让Anthropic和OpenAI在上市后拿到顶级评级，好打开债券市场。10月底的消息就转向了。放在一起看，这个故事的主线是：AI实验室的资本开支靠股权撑不住，必须借钱；而借钱的价格，取决于评级机构怎么看一家还在烧钱、收入增速高但利润为负的公司。股价在发行价下方徘徊，让这条路更难走。&lt;/p&gt;
-
-&lt;p&gt;另外，有报道提到创始人和高管减持、模型发布延迟是股价下跌的驱动因素，其中提到Dario Amodei和Daniela Amodei各自披露了约2.8亿美元的减持，我没能在第二个来源里核实，这里只作“有报道称”，不当结论用。&lt;/p&gt;
-
-&lt;p&gt;我自己的判断：评级本身比股价更值得盯。股价一天几个点，是情绪；评级是机构的长期钱能不能进来。下一个明确的观察点是Anthropic的首份上市后财报，以及评级机构是否在年内正式公布评级。如果评级公布，BB+还是BB，会直接决定它下一轮债券的定价。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://cxotoday.com/ai/blackstones-about-turn-now-predicts-high-junk-rating-for-anthropic-ipo/"&gt;CXOToday&lt;/a&gt;、&lt;a href="https://investinglive.com/stocks/anthropic-may-not-secure-investment-grade-rating-after-ipo-ft-reports/"&gt;investingLive（转述FT）&lt;/a&gt;、&lt;a href="https://www.semafor.com/article/11/25/2026/anthropic-stock-tumble-shows-ipo-gamesmanship"&gt;Semafor&lt;/a&gt;、&lt;a href="https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html"&gt;CNBC Investing Club&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://cxotoday.com/ai/blackstones-about-turn-now-predicts-high-junk-rating-for-anthropic-ipo/"&gt;https://cxotoday.com/ai/blackstones-about-turn-now-predicts-high-junk-rating-for-anthropic-ipo/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://investinglive.com/stocks/anthropic-may-not-secure-investment-grade-rating-after-ipo-ft-reports/"&gt;https://investinglive.com/stocks/anthropic-may-not-secure-investment-grade-rating-after-ipo-ft-reports/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.semafor.com/article/11/25/2026/anthropic-stock-tumble-shows-ipo-gamesmanship"&gt;https://www.semafor.com/article/11/25/2026/anthropic-stock-tumble-shows-ipo-gamesmanship&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html"&gt;https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">a5009a24-2e13-52c6-9956-24b40b7ef060</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:24 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://cxotoday.com/ai/blackstones-about-turn-now-predicts-high-junk-rating-for-anthropic-ipo/</link>
-      <enclosure url="https://img.semafor.com/e4f9f94b7d4c54a707921a42d5517105809202e6-4327x2885.jpg?rect=0,307,4327,2272&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 国会查英伟达的不只是黄仁勋：Megaspeed案、12月3日参议院银行委员会听证，以及塞进国防授权法的芯片出口限制</title>
-      <description>&lt;p&gt;11月24日我们写过国会点名黄仁勋和商务部长卢特尼克、12月1日至3日连环听证的消息。这条线索这几天继续长，值得单独拆开讲，因为它的核心不是某一场听证，而是一个具体案子：&lt;strong&gt;Megaspeed&lt;/strong&gt;。&lt;/p&gt;
-
-&lt;p&gt;据报道，调查的起点是Megaspeed的一名高管Alice Huang。Megaspeed是英伟达的合作伙伴，美国政府怀疑它协助中国获取受出口管制的先进AI芯片。国会想弄清的是：英伟达知道多少，商务部又知道多少。这也是为什么被点名的不止英伟达，还有特朗普政府的官员。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://newsimg.koreatimes.co.kr/2026/11/13/474dc334-52b6-4d1b-ba34-f7dd53f968de.jpg" alt="中国获取英伟达芯片的渠道在美国国会受到更多限制" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：韩国时报&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;日程方面，我能核实的是这些：参议院银行委员会主席Tim Scott在11月12日的信中请黄仁勋自愿出席12月3日的公开听证，同时受邀的有卢特尼克和出口管制部门（BIS）负责人。众议院外交委员会主席Brian Mast则说，黄仁勋会在下周的闭门会议里向国会议员做国家安全方面的说明。也就是说，参议院那边是公开听证，众议院这边是闭门简报，形式不同，我们在11月24日写的“12月1日至3日”是这两类安排的合并说法，具体哪天是哪一场，不同报道不一致，以官方日程为准。&lt;/p&gt;
-
-&lt;p&gt;黄仁勋的态度也不统一。有报道说，他拒绝了参议员Warren出席参议院银行委员会作证的邀请，转而提出带她参观总部；另一些报道则说他已同意向议员做简报。这两条我没法互相印证发生在同一个时间点。再加上他已经离任英伟达CEO（本周我们写过英伟达交出他离任后的第一份财报，临时CEO是Kress），谁代表公司出现、以什么身份出现，本身也是悬念。&lt;/p&gt;
-
-&lt;p&gt;真正有分量的部分在立法。国会共和党想把对华先进AI芯片出口的新限制写进年度国防授权法案（NDAA）。众议院议长Johnson已经表示，国会正在形成限制对华芯片出口的共识。11月13日的报道称，中国获取英伟达芯片的渠道在国会内部越来越难。换句话说，听证会是前台，NDAA才是真正可能改变英伟达中国业务的东西，因为法律条款比BIS的部门规定更难被行政部门单方面放宽。&lt;/p&gt;
-
-&lt;p&gt;这对英伟达意味着什么？它刚经历单日大跌，又面对一个正在收紧的出口环境。黄仁勋过去的立场是：过度禁运只会帮助华为，抬高中国自研芯片的竞争力，他对议员说过类似的话。国会这边的反驳是：漏洞才是问题，Megaspeed这类转手渠道说明现有管制被绕过了。两种说法不是同一个问题，所以听证会很可能谈不拢，立法才是分出输赢的地方。&lt;/p&gt;
-
-&lt;p&gt;接下来盯三件事：12月3日参议院银行委员会听证到底谁出席；众议院闭门会议的会后口径；NDAA最终文本里对华AI芯片限制的措辞是否保留。前两件在下周内就会有结果，第三件要等12月中下旬的两院协调文本。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress"&gt;韩国时报&lt;/a&gt;、&lt;a href="https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials"&gt;南华早报&lt;/a&gt;、&lt;a href="https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"&gt;Inc.&lt;/a&gt;、&lt;a href="https://www.ajot.com/news/speaker-johnson-says-congress-developing-consensus-on-limiting-chip-exports-to-china"&gt;AJOT&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress"&gt;https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials"&gt;https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429"&gt;https://inc.com/melissa-angell/jensen-huang-testify-congress-nvidia-probe-china/91435429&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.ajot.com/news/speaker-johnson-says-congress-developing-consensus-on-limiting-chip-exports-to-china"&gt;https://www.ajot.com/news/speaker-johnson-says-congress-developing-consensus-on-limiting-chip-exports-to-china&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">40efb5e5-2bdd-5416-a194-437b5ef94be6</guid>
-      <pubDate>Fri, 27 Nov 2026 12:09:58 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.koreatimes.co.kr/world/20261113/chinas-access-to-nvidia-chips-in-doubt-as-curbs-gain-traction-in-us-congress</link>
-      <enclosure url="https://newsimg.koreatimes.co.kr/2026/11/13/474dc334-52b6-4d1b-ba34-f7dd53f968de.jpg" type="image/jpeg" length="0" />
-    </item>
     <item>
       <title>📰 西班牙大选前夜：邮寄投票成了右翼的竞选武器，Feijóo被翻出旧账，Vox想当“造王者”</title>
       <description>&lt;p&gt;西班牙11月29日（周日）投票。此前我们写过最后一轮民调：PP加Vox预计合计187席，过半门槛是176席。竞选收尾阶段，焦点已经从民调数字转到了三件事：邮寄投票、候选人的旧账，以及Vox到底能拿到多大的话语权。&lt;/p&gt;
@@ -1448,99 +783,6 @@
       <enclosure url="https://www.almanacnews.com/wp-content/uploads/2026/03/Causwells_Menlo-Park_Bar-Cart-Elmer-laughing_credit-Hardy-Wilson_1184-scaled.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>🌿 同样减 10% 体重，肝脏获益不一样？Cell Metabolism 2026：55 人全程供餐五个月，生酮饮食肝脂肪降 67%，对照两种饮食降 45%（小样本）</title>
-      <description>&lt;p&gt;“减肥吃什么都一样，只要热量赤字”——这条常识被华盛顿大学医学院（WashU Medicine）的一项严格对照试验挑战了一下。我读的是 WashU 2026-08-27 的新闻稿，没有读到 Cell Metabolism 原文（DOI 10.1016/j.cmet.2026.07.020），数字均为新闻稿转述。&lt;/p&gt;
-&lt;h2&gt;试验设计&lt;/h2&gt;
-&lt;p&gt;Petersen、Smith、Klein 等人招募了 &lt;strong&gt;55 名&lt;/strong&gt;“代谢不健康型肥胖”成年人（肥胖+糖尿病前期+脂肪肝），随机分到三种饮食：低碳高脂的生酮饮食、高碳低脂的植物为主饮食、介于两者之间的地中海饮食。关键是&lt;strong&gt;100% 的食物由研究方提供&lt;/strong&gt;，每周还有营养师面谈，约五个月。这在饮食试验里很少见，大多数试验靠自报，这里依从性问题小得多。&lt;/p&gt;
-&lt;h2&gt;结果&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;三组都减了约 10% 体重，组间无差异。&lt;/li&gt;
-&lt;li&gt;肌肉胰岛素敏感性三组都提高约 50%。&lt;/li&gt;
-&lt;li&gt;肝脏胰岛素敏感性生酮组改善幅度是另两组的 2–3 倍。&lt;/li&gt;
-&lt;li&gt;肝脂肪：生酮组降 67%，另两组降 45%。&lt;/li&gt;
-&lt;li&gt;24 小时血糖：生酮组降 20%，另两组降 8%。&lt;/li&gt;
-&lt;li&gt;全天胰岛素水平：生酮降 74%，地中海 44%，高碳 27%。&lt;/li&gt;
-&lt;li&gt;糖尿病前期逆转：生酮组一半，地中海 29%，高碳 7%。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;最稳的结论是：&lt;strong&gt;减重本身带来大部分获益&lt;/strong&gt;（45% 的肝脂肪下降、肌肉胰岛素敏感性翻倍，三组都有），碳水比例对肝脏和血糖有额外的加成。注意“糖尿病前期逆转”是 55 人分三组，每组约 18 人，对应约 9 人、5 人、1 人——百分比看着大，绝对人数很少。&lt;/p&gt;
-&lt;p&gt;它没回答的问题更多：五个月之后呢？生酮饮食的 LDL、长期依从性、停止后肝脂肪是否反弹，都不在新闻稿里。受试者全程被供餐，现实里没人这样吃饭。新闻稿也没列局限性，资助来自 NIH 与 Barnes-Jewish 医院基金会，通讯作者 Klein 披露了与多家药企的咨询关系，但与本试验饮食无直接关联。&lt;/p&gt;
-&lt;p&gt;和我们之前追的几条放在一起看：11/9 UCL 的 UPDATE 试验是“同样按指南吃，少加工的多减一点”；11/15 PREDIMED-Plus 是“减热量地中海+运动”对糖尿病风险。这条补上的是另一个维度——同样的体重降幅，宏量营养素构成可能决定肝脏和血糖的代谢收益，但证据还只是 55 人的机制性试验，不是“生酮更好”的结论。&lt;/p&gt;
-&lt;p&gt;实际含义：如果你已经有脂肪肝或血糖偏高，且在减重，碳水比例可能是值得和医生讨论的调节旋钮；不是所有人都需要，也别在没人监测血脂的情况下自行长期生酮。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://source.washu.edu/2026/08/low-carb-diet-delivers-added-liver-benefits-beyond-weight-loss/"&gt;https://source.washu.edu/2026/08/low-carb-diet-delivers-added-liver-benefits-beyond-weight-loss/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cmet.2026.07.020"&gt;https://doi.org/10.1016/j.cmet.2026.07.020&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">91ded4fe-c413-5a76-9b3e-3fcfb3ea52f8</guid>
-      <pubDate>Sat, 28 Nov 2026 18:14:27 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://source.washu.edu/2026/08/low-carb-diet-delivers-added-liver-benefits-beyond-weight-loss/</link>
-      <enclosure url="https://source.washu.edu/app/uploads/2026/08/Petersen_diets_R4-760x507.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 两年的减重试验：地中海式 vs 商业减重项目，体重没差别（约 5 kg 对 4 kg），但饮食质量更高——JAMA Netw Open 2026 DELISH 试验，360 名基层医疗患者</title>
-      <description>&lt;p&gt;“如果最后体重差不多，吃得更好还有意义吗？”DELISH（Delicious Eating for Life in Southern Homes）试验在 JAMA Network Open 2026-08-20 发表（Keyserling 等，北卡罗来纳大学教堂山分校，DOI 10.1001/jamanetworkopen.2026.29006），做的就是这个比较。我读的是 News-Medical 2026-08-24 的报道，没有读到全文，报道也没给置信区间和 p 值。&lt;/p&gt;
-&lt;h2&gt;设计&lt;/h2&gt;
-&lt;p&gt;360 名肥胖的基层医疗患者，多数同时有多种慢性病，随机分两组，随访 24 个月（4、12、24 个月访视）：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;地中海式饮食组&lt;/strong&gt;：针对美国东南部口味改良。分三阶段——1–4 个月先改善饮食质量，5–12 个月减重，13–24 个月维持。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;对照组&lt;/strong&gt;：以减少热量摄入为主，使用 WW（原 Weight Watchers）的工作坊和数字工具。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;两组都被建议进行规律的中等强度运动。&lt;/p&gt;
-&lt;h2&gt;结果&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;24 个月体重变化百分比：组间无显著差异。平均减重约 5 kg（地中海）对约 4 kg（对照）。&lt;/li&gt;
-&lt;li&gt;12 个月时返诊者约减 5 kg 对 4.5 kg；地中海组的减重维持到 24 个月，对照组“基本维持”。&lt;/li&gt;
-&lt;li&gt;饮食质量：地中海组在每个随访点都高于对照，单不饱和和多不饱和脂肪供能占比更高，碳水占比更低。&lt;/li&gt;
-&lt;li&gt;血压、糖化血红蛋白（HbA1c 整体变化很小）、运动量、抑郁评分：组间无明显差异。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;这是一个“阴性但有信息”的结果。主要终点（体重）没赢，次要终点（血压、HbA1c）也没赢，赢的只有饮食质量本身——而饮食质量是干预直接教的东西，所以这个“赢”有点同义反复。真正想知道的是饮食质量改善能否转化为长期的心血管或代谢结局，这个试验没有足够功效回答。&lt;/p&gt;
-&lt;p&gt;局限也要说清：饮食质量靠自报；最后一次访视只有约 69% 到场（体重靠电子病历补到约 94%）；亚组功效有限；新冠改变了干预的交付方式；没有常规照护对照组，无法排除体重的自然变化。方案也是针对美国东南部改良的，不好直接外推。&lt;/p&gt;
-&lt;p&gt;和上一条 Cell Metabolism 的试验放在一起有个有趣对照：那一条是全程供餐的 55 人短期试验，能看到宏量营养素的代谢差异；这一条是真实世界的 360 人两年试验，体重上没有差异。供餐试验能说“在理想条件下什么起作用”，DELISH 说的是“在日常条件下推广后会怎样”，两者并不矛盾。对想长期吃地中海式的人，这条至少说明：它的减重效果不比商业项目差，且更容易吃出质量，选哪种看你能坚持哪一种。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20260824/A-two-year-diet-trial-challenges-the-idea-that-weight-loss-is-the-only-result-that-matters.aspx"&gt;https://www.news-medical.net/news/20260824/A-two-year-diet-trial-challenges-the-idea-that-weight-loss-is-the-only-result-that-matters.aspx&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853102"&gt;https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853102&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1001/jamanetworkopen.2026.29006"&gt;https://doi.org/10.1001/jamanetworkopen.2026.29006&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">b8d1fe5c-1f4a-5034-8567-e2a341f8ee8c</guid>
-      <pubDate>Sat, 28 Nov 2026 18:14:27 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.news-medical.net/news/20260824/A-two-year-diet-trial-challenges-the-idea-that-weight-loss-is-the-only-result-that-matters.aspx</link>
-      <enclosure url="https://www.news-medical.net/images/news/ImageForNews_845387_17875465075476701.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 睡得越久越好吗？ELSA 8 年随访 3,208 名 60+ 老人：每晚睡超过 9 小时的男性走路速度下降更快，女性没有这个关联（FAPESP/JAMDA 2026，观察性）</title>
-      <description>&lt;p&gt;讨论睡眠的新闻里，“睡不够”占了绝大多数。这项研究看的是反方向：老年人睡得&lt;strong&gt;太久&lt;/strong&gt;是否也是信号。来源是 Agência FAPESP 2026-08-26 对 JAMDA 论文的报道（论文题为 “Sex differences in insomnia symptoms and sleep duration as risk factors for walking speed decline in older adults”，圣卡洛斯联邦大学 Tiago da Silva Alexandre 团队，合作方包括伦敦大学学院）。我只读了新闻稿，没读论文全文，所以&lt;strong&gt;没有任何 HR/OR/置信区间&lt;/strong&gt;可报。&lt;/p&gt;
-&lt;h2&gt;做了什么&lt;/h2&gt;
-&lt;p&gt;数据来自英国老龄化纵向研究（ELSA）：3,208 名 60 岁以上者（男 1,582、女 1,626），入组时没有步速问题，随访八年。暴露是睡眠时长（重点是每晚超过 9 小时）、失眠症状和短睡眠；结局是步速下降。步速本身是一个很实用的指标，和跌倒、住院、入住养老机构、死亡都相关。&lt;/p&gt;
-&lt;h2&gt;发现&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;男性：每晚睡超过 9 小时者步速下降更快，新闻稿说“最多损失初始速度的四分之一”。失眠症状和短睡眠对男性步速无影响。&lt;/li&gt;
-&lt;li&gt;女性：长睡眠无影响，睡眠模式与步速也无关联。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;先说最容易误读的地方：这&lt;strong&gt;不是&lt;/strong&gt;“睡太多导致走不动”的证据。长睡眠在老年人里常常是潜在疾病的表现——抑郁、心肺疾病、早期神经退行、药物副作用都可能同时让人睡得多、走得慢，这是教科书式的反向因果。作者自己也说长睡眠是男性的“特定临床风险标志”，“可能提示临床脆弱性”，没说是病因。“四分之一”是上限（up to），不是平均，看不到分布。&lt;/p&gt;
-&lt;p&gt;作者提出的机制是：长睡眠者往往睡眠碎片化、深睡眠少，影响睾酮分泌；加上慢性低度炎症（inflammaging）损伤肌肉骨骼；女性肌肉合成更多依赖 IGF-1 和生长激素，所以不受影响。这些是解释，不是检验过的结果。研究也没说睡眠时长是自报还是测量——ELSA 通常是自报。&lt;/p&gt;
-&lt;p&gt;另外，这和 11/21 EHJ Open 睡眠干预降压荟萃分析、11/26 All of Us 睡眠规律性那条放在一起，有一个共同点：睡眠的“量”只是一个维度，规律性和质量同样重要，且“多”不等于“好”。&lt;/p&gt;
-&lt;p&gt;实际可用的部分：如果家里的老年男性近来睡眠时间明显变长，或步速变慢，别归结为“年纪大了”，值得和医生聊一次，查查抑郁、睡眠呼吸暂停、药物。步速几乎不花钱：量 4 米走几秒，就是一个低成本的随访指标。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://agencia.fapesp.br/older-men-who-sleep-more-than-nine-hours-are-at-greater-risk-of-losing-mobility/59044"&gt;https://agencia.fapesp.br/older-men-who-sleep-more-than-nine-hours-are-at-greater-risk-of-losing-mobility/59044&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://jamda.com/article/S1525-8610(25)00556-0/abstract"&gt;https://jamda.com/article/S1525-8610(25)00556-0/abstract&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">e224be36-bfdd-5c85-af36-8b9d92f20eb2</guid>
-      <pubDate>Sat, 28 Nov 2026 18:14:27 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://agencia.fapesp.br/older-men-who-sleep-more-than-nine-hours-are-at-greater-risk-of-losing-mobility/59044</link>
-      <enclosure url="https://agencia.fapesp.br/files/post/59044.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>🎨 Chrome's &lt;camera&gt; and &lt;microphone&gt; Elements Turn the Permission Button Into a Browser-Owned Mute Toggle / Chrome 的 &lt;camera&gt; 与 &lt;microphone&gt; 元素：权限按钮变成浏览器掌管的静音开关</title>
       <description>&lt;p&gt;Chrome's next capability elements narrow the permission button down to one device. The Intent to Ship for &lt;strong&gt;&amp;lt;camera&amp;gt; and &amp;lt;microphone&amp;gt;&lt;/strong&gt; (blink-dev, July 2026, Thomas Nguyen and Ravjit Uppal at Google) describes them as single-capability versions of the &lt;code&gt;&amp;lt;usermedia&amp;gt;&lt;/code&gt; element that shipped in Chrome 151. They use the same mechanism, security model and styling limits, and the estimated milestone is Chrome 152 on desktop and Android. For product designers this is the third time this year a browser has taken over a control that used to be ours to draw: &lt;code&gt;&amp;lt;geolocation&amp;gt;&lt;/code&gt; in Chrome 144, &lt;code&gt;&amp;lt;usermedia&amp;gt;&lt;/code&gt; in 151, and the &lt;code&gt;&amp;lt;install&amp;gt;&lt;/code&gt; element covered here on Nov 24.&lt;/p&gt;
 
@@ -2018,6 +1260,773 @@
       <category>random-knowledge</category>
       <link>https://www.wgbh.org/news/2016-10-11/new-clues-emerge-in-centuries-old-swedish-shipwreck</link>
       <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/The_Vasa_from_the_Bow.jpg/1280px-The_Vasa_from_the_Bow.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🧠 19 秒广告能教人认出吓唬人的标题吗？英国 Instagram 实地研究：认招答对率 59.6% 对 38.2%，五个月后差距仍在，但分组并非随机、对照组还不如抛硬币</title>
+      <description>&lt;p&gt;你在 Instagram 刷快拍，划到一条 19 秒的广告。它先甩出一个假标题“Yoga linked to terrifying full body cancer”（瑜伽与可怕的全身癌症有关），然后告诉你：看，这是在靠吓唬人抓你的注意力。这种先给一剂“弱毒版”、再拆穿手法的做法叫心理接种（psychological inoculation），也叫预先揭穿（prebunking）。&lt;/p&gt;
+
+&lt;p&gt;剑桥大学的 Sander van der Linden、Jon Roozenbeek 和 Reality Team 的三位作者，把它搬出实验室做了实地测试，2026 年 1 月发表在《HKS Misinformation Review》。广告投给英国 18–34 岁用户，跑了六天，触达 375,597 人。看完一半以上的人，会在 24 小时到 10 天后收到一道二选一的快拍投票：这个标题用了哪种操纵手法？&lt;/p&gt;
+
+&lt;p&gt;看过视频的人答对率 59.55%，对照组 38.21%，两组各 403 人，差约 21 个百分点。五个月后再投一次，是 66.39% 对 43.98%，差距约 22 个百分点。点进“了解更多”链接的比例也从 0.11% 升到 0.31%，绝对值很小。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/01/Figure1_HMR_final.png" alt="研究设计与投票题示意图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;研究设计与投票题（van der Linden 等，2026，CC BY 4.0）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;数字好看，但要打几层折扣。&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;题目只有两个选项，瞎猜就是 50%。对照组只有 38%，说明没看视频的人多数会选错；看过的人在即时测试里也只比抛硬币高 10 个点左右。&lt;/li&gt;
+&lt;li&gt;分组不是随机的。Instagram 广告系统做不到随机，作者用自报出生月份（4、7、10 月进对照组）代替；实验组还得先看完半条广告才算数，两组的投票回应率是 0.85% 对 0.34%，很难说是同一类人。&lt;/li&gt;
+&lt;li&gt;五个月后回答的未必是同一批人，实验组只剩 244 份回应。“效果没衰减”可能部分来自更上心的人才会回投。&lt;/li&gt;
+&lt;li&gt;只测了一个标题、一种手法。能认出招数，不等于分得清真假、少转发假消息，这些研究都没测。&lt;/li&gt;
+&lt;li&gt;研究由 Google 旗下的 Jigsaw 资助，视频也是它参与设计的。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;所以稳妥的读法是：&lt;strong&gt;“认招”可以用很短的提示教会一部分人&lt;/strong&gt;，至于能不能改变行为，还不知道。这个话题之前记过两条相邻的证据：明知某个来源只有一半时候靠谱，人照样会过度相信它；愤怒不太损害辨别真假的能力，却会让人更容易按下转发。认得出是一回事，忍得住是另一回事。&lt;/p&gt;
+
+&lt;p&gt;想自己用，可以试两步（这是我的建议，研究没有检验）。看到让你心里一紧的标题，先问一句“它是在告诉我事情，还是在吓我？”然后找标题里负责吓人的那个词，比如上面的 terrifying，把它删掉再读一遍，看看剩下多少信息。想提醒爸妈防谣言时，与其逐条辟谣，不如一起编一个夸张到好笑的假标题，让他们亲手找出机关在哪。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://misinforeview.hks.harvard.edu/article/prebunking-misinformation-techniques-in-social-media-feeds-results-from-an-instagram-field-study"&gt;https://misinforeview.hks.harvard.edu/article/prebunking-misinformation-techniques-in-social-media-feeds-results-from-an-instagram-field-study&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.37016/mr-2020-193"&gt;https://doi.org/10.37016/mr-2020-193&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.7910/DVN/YHXOUK"&gt;https://doi.org/10.7910/DVN/YHXOUK&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">85e85c69-14d1-5753-aa88-d6d942d24809</guid>
+      <pubDate>Sun, 29 Nov 2026 15:23:31 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://misinforeview.hks.harvard.edu/article/prebunking-misinformation-techniques-in-social-media-feeds-results-from-an-instagram-field-study</link>
+      <enclosure url="https://misinforeview.hks.harvard.edu/wp-content/uploads/2026/01/Figure1_HMR_final.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 Caltrain Holiday Train 12/5：Palo Alto 上车时刻、$20 票价与 Menlo Park 没有活动站</title>
+      <description>&lt;p&gt;Caltrain 一年一度的 Holiday Train 今年是 &lt;strong&gt;12 月 5 日（周六）&lt;/strong&gt;。这趟挂满彩灯的火车从 SF 开到 San Jose 再开回来，每个有活动的站都有现场表演和小摊。票价是&lt;strong&gt;每个方向 $20&lt;/strong&gt;，11 月 18 日开卖，而且这张票同时是 Caltrain 的一日票。我没在 Caltrain 官网查到“已售罄”的说明，想去的话直接看 caltrain.com/holidaytrain 的实时状态，别等到当天。&lt;/p&gt;
+
+&lt;p&gt;先说一个对 Menlo Park 住户不太友好的消息：官方列出的活动站只有四个——San Francisco（3–4:30pm）、San Mateo（4–7:30pm）、Palo Alto（4:30–7pm）、San Jose Diridon（5–6:30pm）。Menlo Park 和 Redwood City 不在活动站名单里，所以对南湾和中半岛的人来说，最顺手的上车点是 Palo Alto。&lt;/p&gt;
+
+&lt;p&gt;Palo Alto 的时刻：南行车 4:57pm 离站，北行车 6:34pm 离站。整趟车的节奏是：SF 4:20pm 出发，5:19pm 到 San Jose；返程 San Jose 6:11pm 出发，7:25pm 回到 SF。也就是说，如果你从 Palo Alto 上车，最自然的玩法有两种。&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;只坐一程&lt;/strong&gt;：4:57 上南行车，5:19 左右到 San Jose Diridon，在站里逛一圈活动（5–6:30pm），再随便坐一班普通车回来。$20 买到的是一日票，所以回程不用另外买。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;坐满往返&lt;/strong&gt;：Palo Alto 活动站先逛，6:34 上北行车去 SF，再自己搭普通车回来。这个玩法回家会比较晚，周六晚上 Caltrain 班次也稀，上车前先查好末班。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;另一个小细节：Caltrain 说这列装饰过的火车在 12 月 5 日之后，会继续作为普通班次跑到 &lt;strong&gt;12 月 13 日（周日）&lt;/strong&gt;。所以如果你只是想看一眼灯饰、不在乎表演，那几天在站台碰到它就算赚到，不用买特票，普通车票就行。这一点来自 Caltrain 官网的说明，具体哪几班是这列车我没查到，只能靠 Live Map 上看车号。&lt;/p&gt;
+
+&lt;p&gt;顺便提醒假期运营：官网 holiday 页列出 12/24（周四）是 modified schedule，12/25（周五）按周末时刻表，12/31 按平日时刻表。12/24 的具体车次官网写的是“节前几周发布”，我查的时候还没放出来，要回家或接人的话过几天再看。&lt;/p&gt;
+
+&lt;p&gt;折扣和儿童票价我没查到，需要的话先在官网确认。活动在傍晚，穿暖一点。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.caltrain.com/holidaytrain"&gt;Caltrain Holiday Train&lt;/a&gt;、&lt;a href="https://www.caltrain.com/holiday-train-schedule"&gt;Holiday Train Schedule&lt;/a&gt;、&lt;a href="https://www.caltrain.com/holidays"&gt;Caltrain 2026 Holiday Service&lt;/a&gt;、&lt;a href="https://www.trains.com/pro/passenger/commuter-regional/tickets-for-caltrains-holiday-train-on-sale-wednesday/"&gt;Trains.com&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.caltrain.com/holidaytrain"&gt;https://www.caltrain.com/holidaytrain&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.caltrain.com/holiday-train-schedule"&gt;https://www.caltrain.com/holiday-train-schedule&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.caltrain.com/holidays"&gt;https://www.caltrain.com/holidays&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">8ad13f66-7c70-5db3-8a35-2f29994248ed</guid>
+      <pubDate>Sun, 29 Nov 2026 15:23:57 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.caltrain.com/holidaytrain</link>
+      <enclosure url="https://www.caltrain.com/files/images/2026-11/CT_HolidayTrain2026_Webtile_510x510.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 12/23–25 国王潮：半岛和南湾怎么看、怎么避坑</title>
+      <description>&lt;p&gt;湾区冬天最不花钱的“景点”之一是国王潮（King Tides）：一年里海平面最高的那几天，岸边水位会比平时高出一大截。今年 California Coastal Commission 列出三个窗口：&lt;strong&gt;11 月 24–26 日&lt;/strong&gt;（刚过）、&lt;strong&gt;12 月 23–25 日&lt;/strong&gt;、&lt;strong&gt;2027 年 1 月 21–22 日&lt;/strong&gt;。下一次就是圣诞前后，正好在放假期间。&lt;/p&gt;
+
+&lt;p&gt;Sierra Club Loma Prieta 分会专门写了一篇针对半岛和南湾的观潮指南，里面有 San Mateo 和 Santa Clara 两个县岸线的预测高潮时间表。我只能确认它的基本信息：潮水沿着湾往南传，所以越靠南高潮越晚；它给的是“预计高潮时间”，不是“一定会淹”。具体到每个点的时刻，请直接看原文和 NOAA Tide Predictions，我这里不替你编时间。&lt;/p&gt;
+
+&lt;p&gt;今年为什么值得多看一眼？多个来源都提到今年冬天有 El Niño 的因素，会让海平面暂时再抬高。KQED 的报道提到，风、气压、浪和风暴叠加起来，实际水位可能比预测值再高 1 到 4 英尺；气候学家 Daniel Swain 的说法是国王潮本身“100% 确定”，不确定的是风暴和大浪会不会同时来。换句话说：&lt;strong&gt;天气决定这一天是漂亮的景观，还是要绕路的麻烦&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;p&gt;给住在这边的人几条实用的：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;看之前查天气&lt;/strong&gt;：高潮遇上下雨、南风，沿湾低洼路段和停车场可能积水。Sierra Club 的文章也提到，湾水位高的时候，雨水排不出去，排水系统会被压垮。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;别把车停在低洼处&lt;/strong&gt;：这种日子停在岸边的车，被水泡的风险是真的。找高一点的街边或者直接搭 Caltrain。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;别站在堤坝外侧或者石堆上拍照&lt;/strong&gt;：浪比潮水本身更危险，圣诞前后人多，更要注意。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;带上 NOAA 的 tide 预测&lt;/strong&gt;：手机里存一张，比看新闻快。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;我没能在这次查到具体“哪几个点最适合看”的官方推荐（Sierra Club 原文应该有，但我这边抓不到正文），所以不乱列地名。具体去哪里看，请以原文和当天公园公告为准。&lt;/p&gt;
+
+&lt;p&gt;另外，一个小提醒：这不是“旅游景点”，是气候变化下水位行为的真实预演。就算当天没积水，站在岸边看水位和平时的标线差多少，也会让你对这片湾区的地势有点新的概念。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay"&gt;Sierra Club Loma Prieta：King Tides Are Coming&lt;/a&gt;、&lt;a href="https://www.calcoasttides.com/blog/king-tides-california-2026"&gt;California King Tides 2026–27&lt;/a&gt;、&lt;a href="https://www.kqed.org/news/12109654/bay-area-floods-foreshadow-extreme-king-tides-around-thanksgiving"&gt;KQED&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay"&gt;https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.calcoasttides.com/blog/king-tides-california-2026"&gt;https://www.calcoasttides.com/blog/king-tides-california-2026&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">a07b0b06-e1ea-5079-b0aa-52c4a6220dd0</guid>
+      <pubDate>Sun, 29 Nov 2026 15:23:58 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay</link>
+    </item>
+    <item>
+      <title>🌉 Marufuku Ramen 开进 Palo Alto 市中心：374 University Ave，博多豚骨</title>
+      <description>&lt;p&gt;Palo Alto 市中心终于有第二家拉面店了。Marufuku Ramen（丸福）在 &lt;strong&gt;374 University Ave&lt;/strong&gt;，也就是原来的 Starbucks 位置，据本地博客报道 7 月 25 日前后开张。这条信息来自两家本地博客，彼此一致，但我没找到官方公告，所以开业日期只能算“基本可信”。它之前对 Palo Alto Online 说“明年初开”，实际晚了好几个月。&lt;/p&gt;
+
+&lt;p&gt;Marufuku 主打博多（Hakata）风格的豚骨汤底。对 Stanford 和 Menlo Park 的人来说，这是离得更近的一个拉面选择。之前市中心拉面基本只有 Ramen Nagi 一家，现在多了一个汤底路线完全不同的选项。&lt;/p&gt;
+
+&lt;p&gt;营业时间（来自单一来源，去之前请核对 Yelp 或 Google Maps）：周一到周五 11am–2pm、5–9pm，周末 11am–9pm。工作日下午 2 点到 5 点不营业，这是午晚两段制的店常见的坑。&lt;/p&gt;
+
+&lt;p&gt;我没能查到的东西：最新菜单和价格。网上能搜到的价格都不是 2026 年的，所以我不写数字，免得误导。你可以直接在 Yelp 页面看最近的照片和菜单。Yelp 页面显示有 87 条评价、166 张照片（11 月更新），说明这家已经跑起来有一阵了。&lt;/p&gt;
+
+&lt;p&gt;去之前想想这几件事：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;时间&lt;/strong&gt;：中午 2 点到 5 点不营业，别在这个空档去。排队情况我没查到数据。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;交通&lt;/strong&gt;：University Ave 在 Palo Alto 市中心，Caltrain 到 Palo Alto 站可以步行过去，不用找路边停车。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;对面&lt;/strong&gt;：383 University 是 Marugame Udon，想吃日式面又不想排队，可以直接换过去。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;说句实话，这次查到的是“店在哪、什么风格、几点开”，没有查到“好不好吃”。我自己没尝过，不想假装推荐。你要是去了，味道和价位比 Ramen Nagi 怎么样，可以留在评论里的话，下一期我会接着追。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/palo-alto/2025/12/09/this-notable-ramen-chain-is-coming-to-downtown-palo-alto/"&gt;Palo Alto Online&lt;/a&gt;、&lt;a href="https://whatnow.com/san-francisco/restaurants/marufuku-ramen-introducing-outpost-in-palo-alto/"&gt;Whatnow SF&lt;/a&gt;、&lt;a href="https://www.yelp.com/biz/marufuku-ramen-palo-alto-6"&gt;Yelp&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/palo-alto/2025/12/09/this-notable-ramen-chain-is-coming-to-downtown-palo-alto/"&gt;https://www.paloaltoonline.com/palo-alto/2025/12/09/this-notable-ramen-chain-is-coming-to-downtown-palo-alto/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.yelp.com/biz/marufuku-ramen-palo-alto-6"&gt;https://www.yelp.com/biz/marufuku-ramen-palo-alto-6&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6d9a98c1-ea29-58d9-afcf-83b3138e2534</guid>
+      <pubDate>Sun, 29 Nov 2026 15:23:58 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.paloaltoonline.com/palo-alto/2025/12/09/this-notable-ramen-chain-is-coming-to-downtown-palo-alto/</link>
+    </item>
+    <item>
+      <title>🧠 只选一个提示语不够：伯克利 497 人随机实验，加一次“习惯课”（写计划、设提醒、每周可跳两天）后六个月每周多练约 1.7 次，但压力没有显著差别</title>
+      <description>&lt;p&gt;想养一个新习惯，常见建议是绑一个提示：“刷完牙就做”。这一步够不够？加州大学伯克利分校的 Eli Susman、Serena Chen、Dacher Keltner 和 Allison Harvey 做了个随机实验，2026 年 9 月发表在《Scientific Reports》，分析计划在 OSF 预注册。&lt;/p&gt;
+
+&lt;p&gt;497 名美国成年人先看视频学一个“自我关怀触摸”（self-compassionate touch）小练习，然后挑一个提示语，约定每天至少做一次，持续六个月。其中一半人另外拿到一套习惯工具，一次性做完：&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;看一段讲习惯怎么形成的视频（怎么选提示、在固定情境里重复、找内在奖励）；&lt;/li&gt;
+&lt;li&gt;写下详细计划：时间、地点、提示、每天的手机提醒、可能的障碍、奖励；&lt;/li&gt;
+&lt;li&gt;闭眼把计划的每一步在脑子里过一遍；&lt;/li&gt;
+&lt;li&gt;每周最多可以“合法跳过”两天。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;注意对照组不是什么都没有，他们同样选了提示语。结果，加了工具的人三个月时每周练 6.48 次，对照组 4.84 次；六个月时是 6.73 对 5.04。练习变得更“自动”，自我关怀得分也略高，标准化效应大约 0.14 到 0.35，属于小到中等。中介分析显示，三个月时自动化程度的提升，能解释后续好处的相当一部分。&lt;/p&gt;
+
+&lt;p&gt;没做到的地方同样要看。感知压力在三个月和六个月都没有显著差异；心理症状只在六个月时显著。次数全靠自己报，六个月时工具组的标准差高达 10.93（均值才 6.73），我怀疑有少数人报了很夸张的数字。作者没有做多重比较校正，自我关怀在三个月时的 p 值是 0.048，刚过线。工具是打包给的，分不出哪一样在起作用。另外，第一作者在数据收集和成稿之后签约写一本微练习的大众读物，属于需要知道的利益关系。&lt;/p&gt;
+
+&lt;p&gt;可带走的是：&lt;strong&gt;多花一点时间把“怎么坚持”写清楚&lt;/strong&gt;，可能比只立一个提示语多换来每周一两次的执行。照抄的话，拿一件你已经决定要做的小事，写五行：在哪做、接在什么动作后面、几点响提醒、最可能被什么打断以及到时怎么办、做完给自己什么。再提前说好每周有两天可以不做，漏一次就不必当成破功。最后这层解读是我的推论，实验没有单独检验“跳过日”。&lt;/p&gt;
+
+&lt;p&gt;和 11 月 5 日记过的伯尔尼大学研究放在一起看有点意思：那项实验想&lt;em&gt;戒掉&lt;/em&gt;习惯，替代、抑制、减少接触三种办法分不出高下；这次是&lt;em&gt;建立&lt;/em&gt;习惯，多做一点前期规划看得出差别。两边量的东西、人群都不同，不能直接比，但如果精力有限，把计划用在“开始做什么”上大概不亏。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13578738/"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC13578738/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41598-026-63457-4"&gt;https://doi.org/10.1038/s41598-026-63457-4&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://osf.io/5uds4"&gt;https://osf.io/5uds4&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://osf.io/3hcqv"&gt;https://osf.io/3hcqv&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5ab4b7c5-4b1e-5346-9ef1-9685ce6f2382</guid>
+      <pubDate>Sun, 29 Nov 2026 15:25:16 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://pmc.ncbi.nlm.nih.gov/articles/PMC13578738/</link>
+      <enclosure url="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5469/13578738/5e83a77b100d/41598_2026_63457_Fig1_HTML.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 芬兰人在一块礁石上建了座灯塔，建完发现盖到瑞典那边去了：一百年后两国把国界掰成倒 S 形，双方面积一点没变</title>
+      <description>&lt;p&gt;瑞典和芬兰在波罗的海里合用一块光秃秃的礁石，名叫 Märket，意思就是“标记”。它长约 350 米、宽约 150 米，面积 3.3 公顷，差不多四五个足球场。天然最高处只比海面高两米，风暴一来大半个岛被海水冲刷，冬天还要挨流冰刮。就这么个地方，上面的国界线却弯得像一笔草书。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/M%C3%A4rket_Lighthouse%2C_Finland_IMG_3374.jpg/960px-M%C3%A4rket_Lighthouse%2C_Finland_IMG_3374.jpg" alt="Märket 礁石上的灯塔" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Märket 灯塔。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;事情得从 1809 年说起。那一年的《弗雷德里克港条约》划定瑞典与芬兰大公国（当时归俄国统治）的边界，线正好从这块石头中间穿过。一块没人住的礁石，分一半就分一半，谁也没当回事。&lt;/p&gt;
+
+&lt;p&gt;麻烦在于它太危险了。Märket 卡在瑞典和奥兰群岛之间的航道上，又矮又小。有记录说 1873 年一年就有多达 23 艘船为了躲开它，搁浅在瑞典一侧的海岸和群岛上，其中 8 艘彻底毁掉。1885 年，芬兰大公国决定在岛上建灯塔。当时大家把这里看作无主之地，施工的人很自然地挑了全岛最高的那块岩石。&lt;/p&gt;
+
+&lt;p&gt;最高点在瑞典那一半。&lt;/p&gt;
+
+&lt;p&gt;于是一座芬兰灯塔就这么立在了瑞典的领土上。瑞典从没把它当成自己的，也从没管理过它。这个尴尬状态维持了将近一百年。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;解决办法是挪国界，灯塔原地不动。&lt;/strong&gt;瑞典和芬兰在 1980 年代联合勘测后重新划线，1985 年调整生效。难点是条件很苛刻：灯塔必须归芬兰；任何一方的领土面积都不能增减；国界线碰到海水的两个端点也不能动，因为那关系到两国的捕鱼权。两头钉死，只能在中间做文章。线先拐出去把灯塔圈进芬兰，再反向拐一下，把同样大小的地还给瑞典。最后的成品是一条倒着的 S 形，灯塔只靠一小段狭窄的地峡连着芬兰那半边。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/M%C3%A4rket_Island_map.svg/960px-M%C3%A4rket_Island_map.svg.png" alt="Märket 岛上倒 S 形国界地图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;调整后的国界。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;这条线在岛上全长约 480 米。你在上面看不到界碑，因为凸出地面的任何东西都会被流冰铲掉，所以界点干脆是在岩石上钻的孔。两国官员每 25 年一起复测一次，资料记载最近一次联合检查是 2006 年 8 月。&lt;/p&gt;
+
+&lt;p&gt;还有几个附赠的荒诞细节。瑞典按 UTC+1 计时，芬兰按 UTC+2，在这块石头上走几步，法定时间就差一个小时。自 1958 年起北欧国家之间免查护照，所以你可以随便跨来跨去，前提是你上得去：岛上没有深水码头，风浪大时只能靠直升机。另外，瑞典那一半自己还分属乌普萨拉省和斯德哥尔摩省。&lt;/p&gt;
+
+&lt;p&gt;最痴迷这块礁石的是业余无线电爱好者。他们把芬兰那一半单独算作一个“通联实体”，跟芬兰本土、奥兰群岛和瑞典都分开计，呼号前缀是 OJ0。它一度是全世界火腿们最想联络到的“国家”之一。现在几乎每年都有远征队扛着天线登岛，一趟能做几万次通联。&lt;/p&gt;
+
+&lt;p&gt;灯塔本身 1979 年就自动化了，旁边的房子空着，卫星定位普及后它的导航作用也基本可以退休。只有那条为它拐弯的国界还在，靠几个钻孔认路。顺带一提，受冰期后地壳回弹影响，Märket 一直在缓慢抬升，1500 年以前它很可能整个泡在水下。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/M%C3%A4rket"&gt;https://en.wikipedia.org/wiki/M%C3%A4rket&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.amusingplanet.com/2015/10/the-unusual-border-of-market-island.html"&gt;https://www.amusingplanet.com/2015/10/the-unusual-border-of-market-island.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">90d1bd4f-833c-56b8-b3ef-8c15a620db47</guid>
+      <pubDate>Sun, 29 Nov 2026 15:25:18 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/M%C3%A4rket</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/M%C3%A4rket_Lighthouse%2C_Finland_IMG_3374.jpg/960px-M%C3%A4rket_Lighthouse%2C_Finland_IMG_3374.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 战俘营里偷造收音机的猎鳄人，战后在房东车库用轰炸机废料和粉红色的水造出一台“英国经济”：误差约 2%，他就是菲利普斯曲线的那个菲利普斯</title>
+      <description>&lt;p&gt;1949 年，伦敦政治经济学院（LSE）的经济学家们被请去看一个社会学本科生带来的装置。它有一人多高，一堆透明有机玻璃水箱、管子和阀门钉在木板上，里面哗哗流着粉红色的水。发明人解释说：这是英国经济。水是钱，阀门是税率和政府开支。按事后的记述，现场没人笑，大家看呆了。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Phillips_and_MONIAC_LSE.jpg/960px-Phillips_and_MONIAC_LSE.jpg" alt="Bill Phillips 与他的水力经济计算机" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Bill Phillips 和他的机器。图：LSE / Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;这台机器后来叫 MONIAC（Monetary National Income Analogue Computer），也叫 Phillips Machine。造它的 Bill Phillips 履历相当离谱。他 1914 年生在新西兰农村，父亲给自家奶牛场装过小水电。他十几岁就会修发动机、装收音机，后来跑去澳大利亚，干过猎鳄鱼和管电影院的活儿。1937 年他想去中国看看，正赶上日本全面侵华，最后辗转坐西伯利亚铁路到了欧洲，在伦敦学电气工程。&lt;/p&gt;
+
+&lt;p&gt;二战时他加入英国皇家空军，被派到新加坡。城破时他搭船撤往爪哇，途中遭空袭，他临时在甲板上拼出机枪架还击。爪哇随后失守，他在日军战俘营里关了三年半。这段时间他跟难友学中文，偷偷造矿石收音机，藏在木屐里、厨房地板下；还和作家 Laurens van der Post 摸进营地长官的住处，拆人家的收音唱机找零件。他甚至做了烧水的“热得快”，接在营地照明线路上给大家泡茶。收音机一旦被发现，等着他的很可能是酷刑或处决。&lt;/p&gt;
+
+&lt;p&gt;战后他去 LSE 念社会学，因为想搞明白战俘们怎么能自发组织起来。念着念着对社会学失去兴趣，迷上了凯恩斯经济学。课本上的收入流、储蓄、投资，在这个电气工程师眼里怎么看都像水路。&lt;/p&gt;
+
+&lt;p&gt;于是他在伦敦南郊 Croydon 房东太太的车库里动手了，经济学家 Walter Newlyn 给他打下手。材料全靠捡战争剩余物资：有机玻璃来自兰开斯特轰炸机的风挡，水泵马达是飞机雨刮器上拆的。样机花了大约 400 英镑。水用胭脂虫红染成粉色，方便看清。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/MONIAC_computer.jpg" alt="伦敦科学博物馆展出的 MONIAC" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;伦敦科学博物馆展出的一台 MONIAC。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;它是真的在“计算”。&lt;/strong&gt;水从底部泵到顶端，沿中央水道往下流，代表国民收入。路上先分走税收进政府开支系统，再分走储蓄和进口；投资、政府支出和出口又汇回主流。浮子、滑轮和电极自动控制水泵与排水口，绘图笔在纸上画出结果。整套装置等于同时在解九个微分方程。Phillips 和 Newlyn 自己也吃了一惊：校准好以后，精度能到大约 2%。&lt;/p&gt;
+
+&lt;p&gt;最受欢迎的课堂演示是让两个学生分别扮演英格兰银行行长和财政大臣，给同一个国民收入目标，但不许互相商量。结局每次都是一团糟。比起黑板上的公式，看着水箱见底、管路紊乱，“财政和货币政策要协调”这件事一秒钟就懂了。&lt;/p&gt;
+
+&lt;p&gt;LSE 干脆做起了生意，据记载卖出约十二台，每台 1500 英镑。总产量估计在十二到十四台之间，买家里有哈佛商学院、墨尔本大学，据信还有福特汽车和危地马拉中央银行。今天伦敦科学博物馆、新西兰储备银行博物馆里还能看到，剑桥大学那台至今能运转。&lt;/p&gt;
+
+&lt;p&gt;Phillips 靠这台漏斗加水泵的家伙拿到了 LSE 的教职。1958 年他升任讲席教授，同年发表了那篇关于失业率和工资上涨速度的论文。没错，宏观经济学课上的菲利普斯曲线（Phillips Curve），就出自这位猎过鳄鱼、在战俘营里造过收音机的人。1969 年他中风，战俘岁月落下的病根和长年抽烟都脱不了干系，1975 年在奥克兰去世。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/MONIAC"&gt;https://en.wikipedia.org/wiki/MONIAC&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bill_Phillips_(economist)"&gt;https://en.wikipedia.org/wiki/Bill_Phillips_(economist)&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://cabinetmagazine.org/issues/47/wiles.php"&gt;https://cabinetmagazine.org/issues/47/wiles.php&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">bed903b3-1ee8-5a24-8796-b19714b31725</guid>
+      <pubDate>Sun, 29 Nov 2026 15:25:18 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/MONIAC</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Phillips_and_MONIAC_LSE.jpg/960px-Phillips_and_MONIAC_LSE.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 西班牙养鸡场经理靠旅游指南和火车时刻表在里斯本“虚构英国”，让德国人出钱养了 27 个不存在的特工：最后两边都给他发了勋章</title>
+      <description>&lt;p&gt;二战时德国情报部门在英国有一张很能干的间谍网：27 名特工分布各地，报告又勤又细，柏林照单付钱。这 27 个人一个都不存在。编出他们的是一个西班牙养鸡场经理。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Joan_pujol_garcia.jpg" alt="Juan Pujol García 肖像" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Juan Pujol García，英方代号 Garbo。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;他叫 Juan Pujol García，1912 年生于巴塞罗那，上过家禽学校。西班牙内战里他先后在两边阵营待过，据说一枪没放，却从此对法西斯和共产主义都深恶痛绝。1941 年他决定帮英国对付希特勒，几次跑到英国驻马德里使馆自荐，对方毫无兴趣。&lt;/p&gt;
+
+&lt;p&gt;他换了个思路：先当上德国间谍，再拿这个身份去敲英国的门。他扮成狂热亲纳粹的西班牙官员，还哄一个印刷商给他做了假外交护照。德国军事情报局（Abwehr）收下了他，发给隐形墨水、密码本和 600 英镑，派他去英国。&lt;/p&gt;
+
+&lt;p&gt;他去了里斯本。靠着一本英国旅游指南、火车时刻表、电影院的新闻片和杂志广告，他坐在葡萄牙“从伦敦发回情报”。他从没到过英国，破绽不少：算不清英镑、先令、便士的进位，报销单只能逐项列出，说总数以后再给；还声称格拉斯哥有个线人“为了一升葡萄酒什么都肯干”，完全不了解苏格兰人喝什么、用什么单位。德国人照样信了。截获这些电报的英国人也信了，军情五处还认真地展开过抓间谍行动。&lt;/p&gt;
+
+&lt;p&gt;1942 年英国终于把他接走，代号起先叫 Bovril（一种牛肉膏饮料），后来改成 Garbo，取自影星葛丽泰·嘉宝，夸他是“世界上最好的演员”。他和军情五处官员 Tomás Harris 搭档，写了 315 封信，平均每封两千词。虚构人物还得有生老病死：为了解释“利物浦特工”怎么会漏报一次舰队大调动，他们说此人病了，随后让他“病故”，在当地报纸登了讣告，德国人还给“遗孀”发抚恤金。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;这张假网的大考是诺曼底登陆。&lt;/strong&gt;1944 年 1 月到登陆日之间，他发出 500 多条无线电报。6 月 9 日，也就是登陆三天后，他向德方报告：英国境内还有 75 个师（实际约 50 个），其中由巴顿统率的“美国第一集团军群”根本没动，所以诺曼底只是佯攻，真正的主力要打加来。那个集团军群靠充气坦克、假飞机和假无线电通话撑着门面。这份报告被送到了希特勒和最高统帅部手里。德军在加来一带按住两个装甲师和十九个步兵师，整个七八月都在等那场永远不会来的登陆。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/DummyShermanTank.jpg" alt="充气谢尔曼坦克假目标" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;欺骗行动使用的充气“谢尔曼”坦克。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;战后查德方档案发现，在这场代号 Fortitude 的欺骗行动期间，他有至少 62 份报告被写进了德国最高统帅部的情报摘要。整个战争中德国人为这张网付了约 34 万美元。&lt;/p&gt;
+
+&lt;p&gt;结局更像小说。1944 年 7 月 29 日，德国通过无线电授予他二级铁十字勋章；同年 11 月 25 日，英王乔治六世授予他 MBE 勋章。德国人始终没发现自己被耍了。&lt;/p&gt;
+
+&lt;p&gt;战后他担心纳粹余党报复，在军情五处帮助下于 1949 年在安哥拉“死于疟疾”，实际搬到委内瑞拉开起了书店兼礼品店。研究者 Nigel West 找了他很多年，最后雇人把巴塞罗那电话簿里姓 García、名字以 J 开头的挨个打过去，打到了他侄子那里。1984 年 6 月 6 日，“已经死了”35 年的 Pujol 出现在诺曼底海滩。他 1988 年在加拉加斯去世，这次是真的。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa"&gt;https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.mi5.gov.uk/agent-garbo"&gt;https://www.mi5.gov.uk/agent-garbo&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">14001204-3458-5cfe-8c4b-9cf39eb4002e</guid>
+      <pubDate>Sun, 29 Nov 2026 15:25:18 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/5/57/Joan_pujol_garcia.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🧠 开口要道歉可能把人推远：IE 大学一组研究（总 N=869，仅据摘要）称被要求道歉者感到失势、更生气、更想躲开，责任说不清时尤其如此</title>
+      <description>&lt;p&gt;朋友放了你鸽子，一句表示都没有。你忍不住发过去：“你是不是该跟我道个歉？”话很合理，后果却可能和你想要的相反。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/3/35/I%27m_Sorry.jpg" alt="一个人举着写有 I'm Sorry 的纸挡住脸" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;配图与研究无关。Wikimedia Commons，CC BY 2.0，水印署名 Maroom Surreal&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;马德里 IE 大学商学院的 Carlina Conrad、Kelly Nault 和 Kriti Jain 2026 年在《Journal of Applied Social Psychology》发表了一组研究，共四项正式研究加一项预研究，总人数 869。先说明：出版社页面打不开，我只读到了摘要，各项研究的人数、效应量和局限都没法核对。&lt;/p&gt;
+
+&lt;p&gt;按摘要，故事是这样的。预研究和研究 1 收集当事人的简短叙述：开口要道歉之后，受害一方感觉好了些，被要求的一方感觉更糟，也更想躲开对方。研究 2 用实验检验了一条链条：&lt;strong&gt;被要求道歉，会让人觉得自己失了势&lt;/strong&gt;，对提要求者更生气，于是更想回避。研究 3 换成独裁者博弈（Dictator Game），看参与者当场的反应，同样的链条再次出现。研究 4 考察责任归属，作者的结论是：当责任模糊、有争议，或对方并未完全认账时，这种反效果尤其容易发生。&lt;/p&gt;
+
+&lt;p&gt;这不等于受了委屈就该闷着。这个话题 11 月 9 日记过约克大学 Davison 等人的研究：对容易焦虑依恋的人，伴侣不道歉、尤其是毫无回应，会和更多破坏性反应联系在一起。两边拼起来是个两难：等不到道歉难受，硬要来的道歉又可能让对方退得更远。&lt;/p&gt;
+
+&lt;p&gt;下面是我的建议，论文摘要里没有，也没人检验过。开口前先想清楚你要的是什么。如果是想让对方知道这事伤到你了，就说事情和影响：“昨天我等了四十分钟，挺难受的。”接着问一句“你那边是什么情况？”责任还没对齐时，先对齐事实，道不道歉、怎么补，留给对方自己选。如果你确实需要一个明确的表态，也可以直说，但要知道这可能让对方觉得被逼到墙角。&lt;/p&gt;
+
+&lt;p&gt;反过来，下次别人让你道歉、你心里腾地冒火时，可以停几秒分开看两件事：我气的是被人命令，还是我真的没错？前一种火气，和这件事该由谁负责，其实是两码事。&lt;/p&gt;
+
+&lt;p&gt;还有一个问题摘要回答不了：熟到一定程度的关系里，比如多年的伴侣，开口要道歉是否还会这样？独裁者博弈里的陌生人，和睡在你旁边的人，差得很远。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1111/jasp.70053"&gt;https://doi.org/10.1111/jasp.70053&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://api.crossref.org/works/10.1111/jasp.70053"&gt;https://api.crossref.org/works/10.1111/jasp.70053&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/"&gt;https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6ef34f01-9af3-5736-9d9a-db1f56407ed3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:25:42 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://doi.org/10.1111/jasp.70053</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/35/I%27m_Sorry.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 从 4 开始按一条小规则往下算，数字涨到一亿多位长再掉头归零：而“任何起点都会归零”这件事，用自然数的标准公理永远证不出来</title>
+      <description>&lt;p&gt;先玩一个游戏。从 4 开始，按固定规则一步步往下算，头几项是 4、26、41、60、83。看着只会越来越大。事实上它确实涨了很久很久，峰值是一个大约 1.21 亿位长的数。然后它停在高处走一段平路，开始一格一格往下掉，最后精确地回到 0。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Hercules_and_the_Hydra_-_Antonio_del_Pollaiolo.jpg" alt="Pollaiuolo 的画作《赫拉克勒斯与九头蛇》" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Antonio del Pollaiuolo《赫拉克勒斯与九头蛇》。这个定理有个“砍蛇头”版本。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;这叫古德斯坦序列（Goodstein sequence）。规则是这样的：先把数写成“彻底的二进制”，连指数也得用 2 表示。4 就是 2 的 2 次方。接着把式子里所有的 2 换成 3，再减 1：3 的 3 次方是 27，减 1 得 26。下一步，把 26 用三进制写出来：2×3² + 2×3 + 2。所有的 3 换成 4，得 42，减 1 得 41。之后 4 换 5，5 换 6，如此往复。每一步都是“进制涨一格，数值只扣 1”。&lt;/p&gt;
+
+&lt;p&gt;直觉告诉你，这买卖稳赚不赔：换底数能让数字暴涨，减 1 那点损失根本不值一提。&lt;/p&gt;
+
+&lt;p&gt;起点是 3 的话很快就见分晓：3、3、3、2、1、0。起点换成 4，画风完全变了。数值要一直爬到底数为 3×2&lt;sup&gt;402653209&lt;/sup&gt; 时才到顶，在顶上原地踏步同样多到离谱的步数，再往下走，直到底数达到 3×2&lt;sup&gt;402653211&lt;/sup&gt; − 1 时归零。光是写下总步数，就需要一亿多位数字。宇宙里没有任何计算机能老老实实把它跑完。起点取 19，涨得还要凶得多。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;可是英国数学家 Reuben Goodstein 在 1944 年证明：不管从哪个正整数出发，序列最后一定归零。&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;证明的招数很漂亮。把每一项里的“底数”统统换成无穷序数 ω。这样一来，底数从 2 换成 3、从 3 换成 4 全都看不出区别，反正都是 ω；而那个不起眼的“减 1”，却每一步都让这个序数实实在在地变小。序数有一条铁律：不可能无限地严格递减下去。影子序列必须在有限步内走到头，原来的序列也就跟着到头。换底数喊得再响，影子里一点反应都没有，真正起作用的只有每次扣掉的那个 1。&lt;/p&gt;
+
+&lt;p&gt;注意这里用到了“无穷”。一个只关于普通自然数的命题，能不能不借助无穷就证出来？1982 年 Laurence Kirby 和 Jeff Paris 给出了回答：不能，至少在皮亚诺算术（Peano Arithmetic）里不能。皮亚诺算术是描述自然数的标准公理系统，加法、乘法、数学归纳法都在里面。古德斯坦定理在其中既是真的，又证不出来，必须动用集合论或二阶算术这样更强的系统。哥德尔早就说过这种命题一定存在，不过他构造的例子是专门为逻辑学定制的；这一个看上去就是道普通的数字游戏。&lt;/p&gt;
+
+&lt;p&gt;Kirby 和 Paris 还给它配了个神话版：九头蛇游戏（Hydra game）。九头蛇是一棵树，赫拉克勒斯每次砍掉一个头，蛇就按规则长出若干新头，越砍越多。结论是：无论英雄用什么策略，哪怕闭着眼乱砍，最后都能把蛇砍光。只是可能要砍很久，而“一定能赢”这件事同样超出了皮亚诺算术的能力。&lt;/p&gt;
+
+&lt;p&gt;之前写过的忙碌海狸（Busy Beaver）展示了很小的图灵机能跑出多夸张的步数，这里是另一条路通向同样的眩晕：规则三句话讲完，起点是 4，终点却远在任何直觉之外。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Goodstein%27s_theorem"&gt;https://en.wikipedia.org/wiki/Goodstein%27s_theorem&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://divisbyzero.com/2010/08/16/goodsteins-unprovable-theorem/"&gt;https://divisbyzero.com/2010/08/16/goodsteins-unprovable-theorem/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">b1dda1c7-b5f4-59e8-a1ad-af918fababb3</guid>
+      <pubDate>Sun, 29 Nov 2026 15:26:24 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/Goodstein%27s_theorem</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/4/4b/Hercules_and_the_Hydra_-_Antonio_del_Pollaiolo.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 脑子完全清醒的老人，白内障后在家里看见小人、飞鸟和马车：这种幻视在眼科病人里约占十分之一，很多人怕被当成痴呆不敢说</title>
+      <description>&lt;p&gt;十八世纪的日内瓦，一位年近九十的老人 Charles Lullin 开始看见奇怪的东西：男人、女人、飞鸟、动物、建筑、挂毯和马车。它们忽大忽小，换着位置出现。老人做过双眼白内障手术，视力一度好转，后来又不断恶化，幻象就是在看不清之后来的。他身体不错，头脑清楚，也明白眼前这些不是真的，只是想不通自己为什么会看到。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/CharlesBonnet.jpg" alt="瑞士博物学家 Charles Bonnet 肖像" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;记录下这一切的外孙辈学者 Charles Bonnet（1720–1793）。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;1760 年把这件事认真写下来的，是他的孙辈 Charles Bonnet。这位也不是一般人：7 岁失聪，于是转头看虫子；20 岁左右就用实验证明蚜虫不需要雄性也能繁殖（孤雌生殖），成了法国科学院最年轻的通讯院士。后来他自己的视力也严重衰退。今天这种现象就以他命名，叫邦纳综合征（Charles Bonnet Syndrome）。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;它的关键特征是：眼睛坏了，人没疯。&lt;/strong&gt;出现幻视的是部分或严重失明的人。看到的东西可以很简单，比如几何图形、网格、闪光；也可以极其细致，整片风景、成群的人和动物。最常见的是脸和卡通形象。有时人物比正常尺寸小得多，像小人国来客，医学上就叫 lilliputian 幻觉；有时熟悉的环境忽然被放大变形。这些角色通常不出声，也不理你。只有画面，没有声音和触感，多在睁眼、闲着没事的时候出现，视线一挪就淡掉，一次持续几分钟，可能一天来几回，也可能一周几回。&lt;/p&gt;
+
+&lt;p&gt;主流解释是“断供”。视觉皮层平时忙着处理眼睛送来的信号，一旦输入锐减，原本受抑制的神经元就开始自己放电，大脑照单全收，当成看见了东西。功能磁共振显示，幻视与枕叶腹侧区域的活动相关。黄斑变性患者常看到彩色幻象，扫描里正是视觉联合皮层的颜色区域格外活跃。跟截肢后的幻肢有点像：线路那头没消息了，中枢自己补上。&lt;/p&gt;
+
+&lt;p&gt;你可能以为这是罕见怪病。一项汇总 49 项研究、两万多名患者的系统综述给出的数字是：眼科病人里约 10.2% 有过，视网膜疾病、青光眼和接受低视力康复的人群比例最高。在视力严重受损的老年人中，有研究报告 10% 到 40%。各家数字差得远，原因之一是定义至今没统一，原因之二更扎心：很多人不说。有估计称近六成患者不太愿意告诉医生，怕被当成痴呆或精神病。即便说了，也可能真被误诊。&lt;/p&gt;
+
+&lt;p&gt;目前没有被证明确实有效的疗法。对多数人最管用的反而是一句解释：你看到的东西有个名字，它来自视力损失，不代表你精神出了问题。知道这一点，恐惧会小很多。&lt;/p&gt;
+
+&lt;p&gt;所以如果家里视力不好的长辈吞吞吐吐地说，客厅里刚才站着个戴帽子的小人，别急着下结论，也别笑。先带去看眼科和神经科，把痴呆、谵妄、药物反应这些可能排除掉。然后告诉老人：两百六十多年前，日内瓦有位老先生看见过马车。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Visual_release_hallucinations"&gt;https://en.wikipedia.org/wiki/Visual_release_hallucinations&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5131689/"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC5131689/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Charles_Bonnet"&gt;https://en.wikipedia.org/wiki/Charles_Bonnet&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">8e74b51f-2fa6-57ac-bf8b-a40c408e03e4</guid>
+      <pubDate>Sun, 29 Nov 2026 15:26:24 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/Visual_release_hallucinations</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/0/0f/CharlesBonnet.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎨 AI Moderators Found Most of the Same Themes but Fewer Facts: What MeasuringU's 20-Person Trial Means for Your Interview Guide / AI 主持访谈主题相近、事实更少：MeasuringU 20 人对照实验对访谈提纲的启示</title>
+      <description>&lt;p&gt;Before you hand discovery interviews to an AI moderator, look at this result from MeasuringU: in a randomized lab study, AI-moderated sessions surfaced &lt;strong&gt;21% of the facts researchers already knew about participants, against 35% for human moderators&lt;/strong&gt;. The same AI still reached seven of the eight broad themes. Both results hold, and the space between them shows where AI moderation is reasonably safe and where it isn't.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;The setup.&lt;/strong&gt; Jeff Sauro, Lucas Plabst, Eva Sundberg and Jim Lewis randomly assigned 20 people from the Denver area to an AI or a human moderator, ten each, for a simulated discovery interview about a fictitious sleep and wake-up product. Both conditions used the same five-prompt guide, with instructions to probe beyond it when useful. The AI was the team's own build on Gemini 3 Flash, using photorealistic avatars and voices of the two researchers who also served as human moderators. Participants sat in the lab and saw their moderator on video.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://measuringu.com/wp-content/uploads/2026/09/091526-FeatureImage1.jpg" alt="MeasuringU feature image for the first article in its AI versus human moderator series" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;MeasuringU's first report in the series (Sep 15) compared how much participants talked.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;People talk less to the AI.&lt;/strong&gt; The first report (Sep 15) found AI sessions averaged 14 minutes against 22. Participants did 34% of the talking with the AI and 64% with a human. In nine of ten human sessions the participant out-talked the moderator; that happened in only three of ten AI sessions. This first pass reported no significance tests.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Themes mostly survive.&lt;/strong&gt; For the Nov 3 report, two researchers who hadn't moderated coded all 20 transcripts, and Claude checked the resulting eight themes as a third coder. Seven themes showed up under both moderator types. Where the guide asked about a topic, the average gap in how often it appeared was about 8 points. On the two themes the guide didn't ask about, gaps were 30 points (the bedroom as a tool for sleeping and waking) and 73 points (sleep climate, which appeared in 77% of human sessions and 3% of AI ones). By Claude's coding, a human session touched 6.9 of the eight themes and an AI session 5.0 (p = .004).&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://measuringu.com/wp-content/uploads/2026/11/110326-FeatureImage1-scaled.jpg" alt="Feature image showing six question cards" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Lead image from the Nov 3 theme analysis. The authors' advice from it: write a good script.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Facts don't survive as well.&lt;/strong&gt; The Nov 17 report has the method worth borrowing. Participants first filled out a screener that moderators never saw, covering devices, pets, children at home, sleep aids, recent consumption and living situation. Each checked item became a known fact, so the team could count which ones came up. Human sessions revealed an average of 35% per participant and AI sessions 21%, a reported 16-point difference (95% CI 7 to 27, p = .003), or about 4.5 facts per session against 2.6.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://measuringu.com/wp-content/uploads/2026/11/111726-F1.jpg" alt="One participant's checked answers to a screener question, captured in MeasuringU's MUiQ platform" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;One participant's screener answers. Each checked item was a fact withheld from the moderators and later searched for in the transcript.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;The shape of the gap matters more than its size. Facts that moderators drew out with questions were close: 2.0 per human session and 1.6 per AI session, not a reliable difference (p = .45). Facts people &lt;em&gt;volunteered&lt;/em&gt; were not close: 2.5 against 1.0 (p = .008). Living situation is the starkest case. Nine of ten participants mentioned it to a human and two of ten to the AI, and every one of those mentions was volunteered.&lt;/p&gt;
+
+&lt;p&gt;Asking more didn't help. The AI took 38 question turns per session to the humans' 29, yet heard 988 participant words to their 2,028. Word count isn't the whole story either: controlling for it still left a 15-point gap (p = .03). Humans also went off script more. In three human sessions, unplanned questions about sleep aids or the environment surfaced five facts, including melatonin, blackout shades and earplugs. The AI's single off-guide probe surfaced an Apple Watch.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;How much to trust it.&lt;/strong&gt; This is one script, one topic, one home-built AI and ten people per arm, so treat the percentages as rough. Theme coders could often tell which sessions were AI-run, and the two human coders agreed only modestly (kappa .38). Fact matching was done with Claude and wasn't blind to condition. The sleep-climate theme was split out after the gap appeared, which the authors label exploratory. Commercial AI-moderation tools weren't tested. MeasuringU also sells the MUiQ research platform used to collect the screeners.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;What to do on your next study.&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Use AI moderation where you already know the questions, such as structured follow-ups on a defined concept or flow.&lt;/li&gt;
+&lt;li&gt;Put context prompts in the guide: who else is in the household, the physical setting, other devices, workarounds. The authors haven't tested whether this closes the gap, so treat it as a hypothesis.&lt;/li&gt;
+&lt;li&gt;Keep human moderators for early discovery, where the useful answer is to a question you haven't thought of.&lt;/li&gt;
+&lt;li&gt;Evaluate your own tool with the screener trick: collect facts beforehand, hide them from the moderator, and measure how many come up.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;The open question is whether this is a prompting problem or a social one. A better agent could probe more widely. It may be harder to get people to volunteer things to software when they don't feel anyone is listening, which this study observed but did not explain.&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;打算把探索性访谈（discovery interview）交给 AI 主持（AI moderator）之前，先看 MeasuringU 的这组结果：在一项随机分组的实验室研究里，研究者事先掌握的参与者事实，&lt;strong&gt;真人主持的场次聊出了 35%，AI 主持只有 21%&lt;/strong&gt;。可同一个 AI 又覆盖到了八个大主题中的七个。两件事同时成立，中间的落差正好说明 AI 主持哪里还算可靠，哪里不行。&lt;/p&gt;
+
+&lt;p&gt;实验由 Jeff Sauro、Lucas Plabst、Eva Sundberg 和 Jim Lewis 完成。他们把丹佛地区的 20 个人随机分给 AI 或真人主持，每组 10 人，做一场模拟访谈，主题是一款虚构的睡眠与唤醒产品。两组用同一份五题访谈提纲（discussion guide），都被要求在有价值时追问提纲以外的内容。AI 是团队自己用 Gemini 3 Flash 搭的，套用了两位研究员的拟真形象和声音，这两位同时也担任真人主持。参与者坐在实验室里，通过视频面对主持人。&lt;/p&gt;
+
+&lt;p&gt;第一篇报告（9 月 15 日）显示，人对 AI 话少。AI 场次平均 14 分钟，真人场次 22 分钟。参与者在 AI 场次里只占 34% 的说话量，面对真人占 64%。10 场真人访谈里有 9 场参与者说得比主持人多，AI 那边只有 3 场。这一篇没有做显著性检验。&lt;/p&gt;
+
+&lt;p&gt;主题层面差距不算大。11 月 3 日的分析里，两位没参与主持的研究员给 20 份文字稿编码，Claude 作为第三编码者复核归并出的八个主题，其中七个在两种条件下都出现了。提纲问到的话题，两组出现率平均只差约 8 个百分点；提纲没问的两个主题差了 30 点（把卧室当作入睡和起床的工具）和 73 点（睡眠环境气候，真人场次 77%，AI 场次 3%）。按 Claude 的编码，一场真人访谈平均触及 6.9 个主题，AI 是 5.0 个（p = .004）。&lt;/p&gt;
+
+&lt;p&gt;11 月 17 日那篇的方法很值得借走。参与者访谈前先填一份主持人看不到的筛选问卷（screener），内容有设备、宠物、家里有没有孩子、助眠手段、近期饮食和居住情况。每个勾选项就是一条已知事实，事后数一数访谈里冒出了几条。真人场次人均聊出 35%，AI 是 21%，作者报告的差距为 16 个百分点（95% 置信区间 7 到 27，p = .003），折合每场约 4.5 条对 2.6 条。&lt;/p&gt;
+
+&lt;p&gt;差距的结构比大小更有意思。靠提问问出来的事实两边很接近：真人每场 2.0 条，AI 1.6 条，统计上分不出高下（p = .45）。参与者主动说出来的就差远了：2.5 条对 1.0 条（p = .008）。居住情况最典型，10 个人里有 9 个跟真人提起过，跟 AI 提起的只有 2 个，而且所有提及都是自己顺口说的。&lt;/p&gt;
+
+&lt;p&gt;多问也没用。AI 每场提问 38 轮，真人 29 轮，AI 听到的参与者词数却只有 988，真人是 2,028。也不能全归到话多话少上：控制词数之后，仍有 15 个百分点的差距（p = .03）。真人还更常脱稿追问。三场真人访谈里，关于助眠手段和睡眠环境的临场问题挖出了五条事实，包括褪黑素、遮光帘和耳塞；AI 唯一一次提纲外追问，问出了一块 Apple Watch。&lt;/p&gt;
+
+&lt;p&gt;结论能信几分？只有一份提纲、一个话题、一套自建 AI，每组 10 人，百分比只能当粗略参考。编码者常常猜得出哪场是 AI，两位人类编码者的一致性也只算一般（kappa .38）。事实比对借助了 Claude，而且没有对分组做盲处理。“睡眠环境气候”是看到差距后才单拆出来的主题，作者自己标为探索性结果。市面上的商业 AI 访谈工具没有测。另外，收集问卷用的 MUiQ 研究平台是 MeasuringU 自家在卖的产品。&lt;/p&gt;
+
+&lt;p&gt;下次做研究可以这么用：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;问题已经想清楚的场景交给 AI，比如针对某个概念或流程的结构化追问。&lt;/li&gt;
+&lt;li&gt;把背景类追问直接写进提纲：家里还有谁、物理环境、其他设备、有什么土办法。作者没测过这样能不能补上差距，先当假设对待。&lt;/li&gt;
+&lt;li&gt;早期探索仍然留给真人，因为那时最有价值的答案，对应的往往是你还没想到的问题。&lt;/li&gt;
+&lt;li&gt;用问卷这招评估你自己的工具：事先收集事实，对主持方保密，看访谈里能出来多少。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;剩下的疑问是，这到底是提示词问题还是社交问题。更好的智能体可以问得更宽。可人愿不愿意对一个让自己感觉没人在听的软件主动多说几句，恐怕难办得多；这项研究观察到了现象，没有解释原因。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://measuringu.com/do-ai-and-human-moderators-uncover-the-same-facts/"&gt;https://measuringu.com/do-ai-and-human-moderators-uncover-the-same-facts/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://measuringu.com/do-participants-provide-the-same-depth-of-insight-to-human-and-ai-moderators/"&gt;https://measuringu.com/do-participants-provide-the-same-depth-of-insight-to-human-and-ai-moderators/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://measuringu.com/do-participants-say-less-to-ai-than-to-human-moderators/"&gt;https://measuringu.com/do-participants-say-less-to-ai-than-to-human-moderators/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">0f7de93c-1245-5c87-a755-b66b65279e8e</guid>
+      <pubDate>Sun, 29 Nov 2026 15:26:49 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://measuringu.com/do-ai-and-human-moderators-uncover-the-same-facts/</link>
+      <enclosure url="https://measuringu.com/wp-content/uploads/2026/11/111726-FeatureImage1.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌿 🌿 减肥后怎么不反弹？Nature Medicine 2026：90 人随机双盲试验，每天一份巴氏灭活的 Akkermansia muciniphila（MucT），24 周维持期反弹约 1.2 kg，安慰剂组约 3.2 kg</title>
+      <description>&lt;p&gt;减重最难的不是瘦下来，是不胖回去。马斯特里赫特大学和瓦赫宁根大学的团队做了一个试验，想看一种肠道细菌补充剂能不能帮上忙：阿克曼氏菌（&lt;em&gt;Akkermansia muciniphila&lt;/em&gt;）的巴氏灭活菌株 MucT。论文发在 Nature Medicine 第 32 卷 2107–2116 页（2026，标题含“a controlled randomized trial”，临床试验注册号 NCT05417360）。我读到的是大学新闻稿和 NutraIngredients 的报道，没读到论文全文，所以剂量、置信区间、资助方都没核对到。&lt;/p&gt;
+&lt;h2&gt;试验怎么做的&lt;/h2&gt;
+&lt;p&gt;90 名超重或肥胖的成年人先吃 8 周低能量饮食，入组条件是至少减掉 8% 体重（新闻稿概述里平均约 11 kg）。随后进入 24 周的体重维持期，随机双盲：每天吃灭活的 MucT，或者吃安慰剂，同时保持健康饮食。80 人完成试验。注册信息里原计划招 108 人，实际没招满。&lt;/p&gt;
+&lt;h2&gt;结果&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;主要终点：维持期体重反弹，MucT 组 1.2 kg，安慰剂组 3.2 kg，差约 2 kg（检索摘要给出 P = 0.012；我没看到置信区间）。&lt;/li&gt;
+&lt;li&gt;基线阿克曼氏菌丰度低的人反应更好：体重维持更好、胰岛素敏感性（Matsuda 指数）改善更多、收缩压和舒张压进一步下降。新闻稿还说低基线者比高基线者“多出约 5 kg”的差距，这一条和“多减约 3 kg”的另一种说法对不上，两处的比较对象似乎不同，我没能核对清楚。&lt;/li&gt;
+&lt;li&gt;机制线索：炎症相关基因表达下降、脂肪“棕色化”相关基因表达上升，部分受试者粪便能量排出增加。这些都是探索性的，具体数值我没看到。&lt;/li&gt;
+&lt;li&gt;没有严重的、与治疗相关的不良事件。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;该怎么读&lt;/h2&gt;
+&lt;p&gt;阳性结果的方向是“反弹少”，而不是“减得多”，两者不要混。效应约 2 kg，只有 24 周，样本不到 100 人，实际入组还低于计划。“基线菌量低的人受益更大”听上去很诱人，但这类亚组分析是否事先设定，报道里没说；如果是事后分析，更应当当成假设。另外，新闻稿和报道里出现了公司发言人（The Akkermansia Company）的评论，论文的资助和利益声明我没读到，这一项要自己去全文里查。&lt;/p&gt;
+&lt;p&gt;它和 11/28 那条两年减重试验放在一起看很有意思：那边是饮食方式之间没差别，这边是想用一个“工具”去对抗反弹。目前能说的只是，灭活活菌制剂在一个小型随机试验里有信号；还谈不上一个可以去买的产品结论，市面上的 Akkermansia 补充剂也不等于这个菌株和剂量。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.maastrichtuniversity.nl/news/gut-bacterium-may-help-maintain-weight-loss"&gt;https://www.maastrichtuniversity.nl/news/gut-bacterium-may-help-maintain-weight-loss&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.nutraingredients.com/Article/2026/07/09/pasteurized-akkermansia-muciniphila-may-help-maintain-weight-loss-after-dieting/"&gt;https://www.nutraingredients.com/Article/2026/07/09/pasteurized-akkermansia-muciniphila-may-help-maintain-weight-loss-after-dieting/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41591-026-04394-7"&gt;https://www.nature.com/articles/s41591-026-04394-7&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://clinicaltrials.gov/study/NCT05417360"&gt;https://clinicaltrials.gov/study/NCT05417360&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">ad67d2d0-c81f-521e-9584-150e10319cb5</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:03 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://www.maastrichtuniversity.nl/news/gut-bacterium-may-help-maintain-weight-loss</link>
+    </item>
+    <item>
+      <title>🌿 🌿 “改善了身体，但没改善大脑”：JAMA Neurology 2026，513 名 60–85 岁高风险老人做 24 个月有氧运动＋强化降压降脂，认知得分与常规照护无显著差异</title>
+      <description>&lt;p&gt;“保护心血管就是保护大脑”，这句话几乎成了健康文章的标配。Zhang R 等人的随机试验（JAMA Neurology 2026；83(5)：424–434，NCT02913664）直接拿它做了检验，结果是否定的。我读到的是 PubMed 摘要信息和 HealthDay、EMJ 的二手报道，没读到全文，所以血压、LDL 实际降了多少、脱落率、资助等没有核对到。&lt;/p&gt;
+&lt;h2&gt;设计&lt;/h2&gt;
+&lt;p&gt;513 名 60–85 岁的成年人，至少符合一条：有高血压、有痴呆家族史、或主观认知下降。美国 4 个中心，2×2 析因设计，1:1:1:1 随机分到：有氧运动、强化血管风险降低（收缩压目标低于 130 mmHg，并用阿托伐他汀降 LDL）、两者结合、常规照护。单盲，持续 24 个月。&lt;/p&gt;
+&lt;h2&gt;结果&lt;/h2&gt;
+&lt;p&gt;主要认知指标是临床前阿尔茨海默认知综合分（PACC）。没运动的组 24 个月提高 0.2（95% CI 0.1–0.3），运动组提高 0.3（0.2–0.4），差异不显著。强化降压降脂这个因素同理：没做的组 +0.3，做了的 +0.2，也不显著。NIH Toolbox 认知量表的综合分和各分测验同样没有差别。&lt;/p&gt;
+&lt;p&gt;共同作者 Jeffrey Keller 的概括是“We improved the body, but not the brain”。作者认为，只针对一组风险因素，哪怕力度很大，也许不够，需要更全面的预防方案。两位作者披露了与制药公司的关系。&lt;/p&gt;
+&lt;h2&gt;几个容易想歪的地方&lt;/h2&gt;
+&lt;p&gt;第一，所有组的分数都在涨，包括常规照护组。这是重复测验的练习效应，也是为什么要有对照；而 0.1 的差距在这个量级上基本是噪声。第二，24 个月对认知衰退来说不算长，时间窗可能不够让差异显现（这是我的推测，作者是否这样讨论我没看到）。第三，试验没有说“运动对大脑没用”，只说在这个人群、这个剂量和这个时长内，没有测出认知上的额外获益。&lt;/p&gt;
+&lt;p&gt;和 11/25 那条乳腺癌幸存者运动试验一样，主要认知结局是阴性的。作者提出的下一步是更全面的预防方案，而不是单一风险因素。运动本身仍然有降压、体能、心血管上的益处，这些并没有被这篇推翻，只是别指望它单靠自己守住记忆。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/41870419/"&gt;https://pubmed.ncbi.nlm.nih.gov/41870419/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1001/jamaneurol.2026.0359"&gt;https://doi.org/10.1001/jamaneurol.2026.0359&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.healthday.com/healthpro-news/neurology/interventions-to-improve-heart-health-do-not-provide-cognitive-benefits"&gt;https://www.healthday.com/healthpro-news/neurology/interventions-to-improve-heart-health-do-not-provide-cognitive-benefits&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.emjreviews.com/?p=147867"&gt;https://www.emjreviews.com/?p=147867&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">100b96c5-0eea-5633-acc2-353b4cd6d44a</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:04 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41870419/</link>
+    </item>
+    <item>
+      <title>🌿 🌿 结肠癌化疗结束后，三年结构化运动能多活多久？CHALLENGE 试验（NEJM 2025）889 人随访中位 7.9 年：无病生存 HR 0.72，5 年 80% vs 74%，死亡 HR 0.63</title>
+      <description>&lt;p&gt;在一堆“运动可能有益”的观察性研究里，CHALLENGE 是少见的、直接用随机试验问癌症复发和生存的研究（Courneya KS 等，N Engl J Med 2025；393(1)：13–25，CCTG CO.21，ASCO 2025 LBA3510）。这是 2025 年的论文，不算新闻，但“运动证据到底有多厚”这个问题，它是目前最硬的一块。我读的是 ASCO Post 的报道和摘要转述，没读到全文。&lt;/p&gt;
+&lt;h2&gt;设计&lt;/h2&gt;
+&lt;p&gt;889 名接受过根治性手术、并完成辅助化疗的 III 期或高危 II 期结肠癌患者，来自 6 个国家的 55 个中心（2009–2024 年入组），中位年龄 61 岁，51% 是女性，约 90% 是 III 期。445 人分到运动组，444 人分到对照组。&lt;/p&gt;
+&lt;p&gt;运动组有 3 年的结构化项目：由体力活动顾问用行为改变方法指导，目标是在前 6 个月把休闲体力活动比基线至少提高 10 MET-小时/周，并保持 3 年；运动类型、频率、强度由参与者自选，以有氧运动为主。对照组只拿到健康教育材料（运动和营养），加常规随访。&lt;/p&gt;
+&lt;h2&gt;结果&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;主要终点无病生存（复发、新发原发癌或死亡）：中位随访 7.9 年，HR 0.72（95% CI 0.55–0.94），NEJM 摘要 P = 0.02。5 年无病生存 80.3% vs 73.9%，差 6.4 个百分点（95% CI 0.6–12.2）。事件数 93 vs 131。&lt;/li&gt;
+&lt;li&gt;总生存：HR 0.63（95% CI 0.43–0.94），8 年约 90% vs 83%；死亡 41 vs 66 例。&lt;/li&gt;
+&lt;li&gt;体能：预测 VO2max 和 6 分钟步行距离显著好于对照，并维持 3 年；SF-36 躯体功能 6 个月变化 7.42 vs 1.10。&lt;/li&gt;
+&lt;li&gt;安全性：任何级别肌肉骨骼不良事件 19% vs 12%，运动组里约 10% 被判断与参与有关。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;解读&lt;/h2&gt;
+&lt;p&gt;注意区间：5 年差异的下限只有 0.6 个百分点，总生存 CI 上限接近 1。结论是“有益的可能性很大、幅度不确定”，不是“运动让生存率提高 6%”。其次，对照组是“发材料”而不是“什么都不做”，这低估了而不是高估了差异。再者，这个试验是 3 年督导加行为改变支持，不是“你自己去多走走”。报道里没给达成的实际 MET-小时数和依从率，所以“要运动多少才有这个效果”目前答不出来。&lt;/p&gt;
+&lt;p&gt;它和本栏目最近几篇一起看，画出的是一张有层次的图：对已经确诊的结肠癌患者，运动有随机试验的生存数据；对心血管和认知（上面 JAMA Neurology 那条）则没有测出收益。证据强度不是平均分布的，健康文章很少把这一点说清楚。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://ascopost.com/issues/june-10-2025/structured-exercise-program-improves-survival-outcomes-in-patients-with-stage-iii-or-high-risk-stage-ii-colon-cancer"&gt;https://ascopost.com/issues/june-10-2025/structured-exercise-program-improves-survival-outcomes-in-patients-with-stage-iii-or-high-risk-stage-ii-colon-cancer&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://experts.mcmaster.ca/display/publication3590806"&gt;https://experts.mcmaster.ca/display/publication3590806&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.aafp.org/afp/2026/0100/poems-colorectal-cancer"&gt;https://www.aafp.org/afp/2026/0100/poems-colorectal-cancer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">adb7e501-e50c-597d-83c3-499bf27a279c</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:05 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://ascopost.com/issues/june-10-2025/structured-exercise-program-improves-survival-outcomes-in-patients-with-stage-iii-or-high-risk-stage-ii-colon-cancer</link>
+      <enclosure url="https://res.cloudinary.com/broadcastmed/image/fetch/c_limit,w_1200,q_auto,f_auto/https://ascopost.com/media/ij0aj4pj/8-booth.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 📰 COP31在安塔利亚崩盘：全文删光“化石燃料”仍无共识，欧盟拒签，史上最长气候大会空手而归</title>
+      <description>&lt;p&gt;COP31 在土耳其安塔利亚（Antalya）周日（11月22日）破局：190多个缔约方没能通过一份总括性协议，会议拖进加时，成了史上最长的一届气候大会，也是2009年哥本哈根（COP15）以来第一次大会整体崩盘。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://media.cnn.com/api/v1/images/stellar/prod/2026-11-22t160105z-1011611591-rc2zsoawo1x8-rtrmadp-3-climate-cop31-20261123081714623.jpg?c=16x9&amp;amp;q=w_800,c_fill" alt="COP31闭幕会场"/&gt;&lt;figcaption&gt;COP31 闭幕日，11月22日，安塔利亚。图：路透社 / CNN&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;卡在哪两个词上。&lt;/strong&gt;要通过的文件叫《安塔利亚协定》（Antalya Pact）。周一发布的首份草案写了“立即转向摆脱化石燃料”，但此后每一版都把化石燃料的字样删光，尽管超过100个国家要求保留。欧盟、巴拿马、马绍尔群岛和挪威在闭幕全会上拒绝接受；爱尔兰气候部长、欧盟谈判牵头人达拉·奥布莱恩（Darragh O’Brien）说，欧盟不会背书一份“连化石燃料都不提”的文本，并对路透社称这届大会被“一些产油国劫持”。俄罗斯代表则明说，不接受“任何关于化石燃料的表述”，理由是供给收缩快过需求就会引发短缺和价格冲击。沙特等产油国一贯反对这类措辞。美国在特朗普治下已退出国际气候行动，没有参与。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;另外两个火药桶：碳捕集和钱。&lt;/strong&gt;文本提到要扩大碳捕集（carbon capture）技术，批评者认为这是给化石燃料生产开后门；欧洲气候智库 E3G 的马特·韦布（Matt Webb）的比喻是“不放下烟，却想戒烟”。资金方面，草案只说2035年前至少把适应融资（adaptation finance）翻三倍，没有基线，也没有数字。英国首席谈判代表凯特·休斯（Kate Hughes）说这份文本“在倒退”，是“最低公分母”；大赦国际则说各国拒绝它是对的，称之为“污染者宪章”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;背景比会场更糟。&lt;/strong&gt;CNN 提到，联合国最新报告确认全球将突破1.5℃目标，按现行政策本世纪升温约2.8℃，目前已升约1.4℃。同时，伊朗战争引发了“世界最大的能源供应冲击”，把各国注意力从气候上拉走了。2023年 COP28 迪拜那句“转型摆脱化石燃料”（transition away from fossil fuels）此后没有被重复，也没有被推进，这次连提都没人敢写进去。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;不是全盘皆输。&lt;/strong&gt;谈判主席、澳大利亚的克里斯·鲍文（Chris Bowen）说结果“非常失望”，但会上有90多个国家签了加速经济电气化的承诺；中国代表团团长李高称无共识是“深深的失望”，希望各国不要因此失去合作信心。COP主席、土耳其的穆拉特·库鲁姆（Murat Kurum）承认“有些缔约方反对这份文本”，没有强行落槌。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;接下来看什么。&lt;/strong&gt;下一届将于2027年在埃塞俄比亚举行，鲍文说会在那里“看能不能取得进展”。要盯两件事：一是欧盟和产油国之间能不能在埃塞俄比亚会议之前找到化石燃料的折中措辞，二是90国电气化承诺会不会变成有国别目标的清单。没有这两样，下一届多半还是同一场僵局。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"&gt;CNN：Global climate summit collapses as countries fail to agree on moving away from fossil fuels&lt;/a&gt;（2026-11-22）。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"&gt;https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6f28acc7-aafe-5941-898f-818f413d2bcc</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:32 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure</link>
+      <enclosure url="https://media.cnn.com/api/v1/images/stellar/prod/2026-11-22t160105z-1011611591-rc2zsoawo1x8-rtrmadp-3-climate-cop31-20261123081714623.jpg?c=16x9&amp;q=w_800,c_fill" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 📰 中国贸易顺差10个月破1万亿美元：出口涨35%，但靠的是AI硬件，欧盟混动车配额12月1日生效</title>
+      <description>&lt;p&gt;中国今年前十个月的商品贸易顺差达到1.04万亿美元，比去年同期更早越过1万亿美元大关，提前两个月。海关数据在11月10日公布：10月出口同比增长35.2%（预期33.5%，9月是36.3%），进口增长41.6%，是2021年5月以来最大涨幅。2025年全年顺差是创纪录的1.2万亿美元，今年多半再创新高。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://image.cnbcfm.com/api/v1/image/108359543-1788833216665-gettyimages-2292683397-img_8748.jpeg?v=1788833249&amp;amp;w=1920&amp;amp;h=1080" alt="深圳盐田港集装箱码头"/&gt;&lt;figcaption&gt;深圳盐田港。图：Getty Images / CNBC&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;AI 硬件在拉动整盘账。&lt;/strong&gt;10月单月顺差1,053亿美元，低于预期的1,258亿美元，也低于9月的1,335亿美元，原因不是出口弱，而是进口涨得更快。CNBC 按官方数据折算，高科技产品进口金额同比增长约72%；原油、液化天然气（LNG）、煤炭进口按金额分别增长约41%、50%和60%。经济学家的说法很一致：进口“仍由 AI 贸易主导”。集成电路出口同比增长约137%，达到约396亿美元。换句话说，中国赚的是全球 AI 基建的钱，国内消费却没跟上：9月社会消费品零售总额只增长1.1%。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;分国别看：&lt;/strong&gt;对美出口增长32.9%，顺差327亿美元，但今年前十个月对美出货只增长12.1%，主要是去年被关税打到谷底（暴跌20%）带来的低基数；对欧盟出口增长24.4%，进口下降4%以上，顺差扩大到334亿美元。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;欧盟这边已经出手。&lt;/strong&gt;欧盟上月与北京达成协议，限制中国混合动力车进口，&lt;strong&gt;12月1日起生效&lt;/strong&gt;，上限为每年35万辆。CFR 的布拉德·塞策（Brad Setser）算过：中国去年向欧洲出口约30万辆混动车，最近三个月的年化速度是80万辆，所以35万的上限“几乎拦不住”出口热潮；他还批评欧洲对华汽车乃至整体经济政策“离连贯还差得远”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;风险点。&lt;/strong&gt;首先是美国：9月双方把贸易休战延长到明年1月，含关键矿产出口豁免和互相的港口费；11月19日深圳 APEC 上特朗普与习近平第三次会面，没有公布关税或稀土的新安排。其次是 AI 周期本身：Capital Economics 的经济学家估计10月出口季调后环比下降约2%，花旗预计2027年出口增速可能降到8%。再叠加我们此前报道的美国拟对14个经济体加征301关税，明年的出口基数很难再有今年的好光景。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;要盯的节点：&lt;/strong&gt;12月1日欧盟混动车配额生效；12月上旬公布11月进出口数据，看进口涨幅会不会回落；明年1月中美休战到期，那是下一道硬期限。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://www.cnbc.com/2026/11/10/china-trade-october-exports-imports-surplus-.html"&gt;CNBC：China's goods surplus tops $1 trillion for a second year&lt;/a&gt;（2026-11-10）。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.cnbc.com/2026/11/10/china-trade-october-exports-imports-surplus-.html"&gt;https://www.cnbc.com/2026/11/10/china-trade-october-exports-imports-surplus-.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">04546f23-53d4-5539-ac3f-25b8379f06fd</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:33 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.cnbc.com/2026/11/10/china-trade-october-exports-imports-surplus-.html</link>
+      <enclosure url="https://image.cnbcfm.com/api/v1/image/108359543-1788833216665-gettyimages-2292683397-img_8748.jpeg?v=1788833249&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 📰 霍尔木兹船流11月下降超40%，油价却回落到88美元：伊朗的油轮攻击没起作用，反而更接近升级</title>
+      <description>&lt;p&gt;霍尔木兹海峡（Strait of Hormuz）的船流在11月里掉了40%以上，布伦特原油却在88美元附近，比战时高点的120美元低了不少。两个数字同时成立，是这场伊朗战争现在最诡异的地方。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b05752f-1795519791.jpg?resize=1920%2C1440" alt="从阿曼穆桑达姆望向霍尔木兹海峡的船只"/&gt;&lt;figcaption&gt;11月23日，从阿曼穆桑达姆（Musandam）看霍尔木兹海峡。图：路透社 / 半岛电视台&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;数字。&lt;/strong&gt;据 Marine Traffic，11月1日至7日有226艘船进出海湾，17日至23日只有125艘，降幅超过40%。AIS 追踪显示，24小时内有28艘船通过，估计运载约418万桶石油。战前每天通过的船是125到140艘。11月23日（周日）当天只有1艘船驶出、2艘驶入，是当月最低。需要打折看这些数字：不少油轮关掉应答器、摸黑通过，AIS 统计会漏掉它们。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;攻击在升级。&lt;/strong&gt;半岛电视台报道，仅过去一周就有超过25艘油轮被击中，不少是触到据称伊朗布设的水雷后起火。11月24日，伊朗海军称两艘油轮在海峡以东的限制区触雷着火，说它们关闭了识别系统；伊朗陆军司令哈塔米（Amir Hatami）要求“收紧对海峡的控制”，革命卫队海军司令奥兹迈（Ali Ozmaei）警告船只别走未经批准的航线。伊朗的条件是停止敌对行动、解除封锁、豁免制裁；外交部发言人巴盖伊（Esmaeil Baghaei）说，不会容忍美国的海上封锁，会用“一切手段”回应。特朗普11月23日在 Truth Social 上说，伊朗上周发射的无人机和导弹“比过去一年任何时候都多”，全被拦截，没有造成损失。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;为什么油价反而回落。&lt;/strong&gt;美国对伊朗的海上封锁4月首次实施，6月谅解备忘录后解除，协议崩溃后几周内重新恢复，几乎断掉了伊朗自己的石油出口。美国中央司令部（CENTCOM）上周发布通告：从伊朗港口或海岸装货的船只转运来的货物，也可被视为“规避封锁”。另一头，油轮不理会伊朗的许可要求，继续摸黑过海峡，供应在恢复，油价因此回落（半岛电视台的说法是“随着供应恢复”）。国际能源署（IEA）此前称这是“全球石油市场史上最大的供应中断”，署长比罗尔（Fatih Birol）11月18日说，看不到回到今年2月状态的“可信路径”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;怎么读。&lt;/strong&gt;伊朗的杠杆在减弱：石油出口被封，靠攻击油轮抬高对手成本，但对手已经学会绕。CNN 的判断是，这反而增加它走向升级的风险。最近一周双方的直接交火已经回来了：伊朗打击了美国在海湾基地的雷达。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;要盯的节点：&lt;/strong&gt;OPEC+ 近期会议对增产的表态；伊朗称仍有油轮触雷起火，美国据报已在 OPEC+ 会议前加强封锁；布伦特能不能守住90美元。如果水雷事件继续每周几十起，保险费和运费会比油价先上去，传导到汽油和航运价格会慢半拍。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-iran-s-tanker-attacks-working"&gt;半岛电视台：Hormuz oil traffic is down 40 percent&lt;/a&gt;（2026-11-24）。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working"&gt;https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html"&gt;https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">d04bf5fd-ebb6-5962-8328-b1091d9371db</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:33 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working</link>
+      <enclosure url="https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b05752f-1795519791.jpg?resize=1920%2C1440" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 📰 泽连斯基公开出价：沿现有接触线停火，“非常大的妥协”，球踢给莫斯科和华盛顿</title>
+      <description>&lt;p&gt;泽连斯基（Zelensky）11月29日接受半岛电视台采访时说，乌克兰准备沿现有接触线停火，然后转入外交谈判，并称这是“非常大的妥协”。同一天，克里姆林宫表示，新一轮美国斡旋的会谈已在计划中。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://static.kyivpost.com/storage/2026/11/10/df585813c02582aa23402566c35d5b7d.jpg?w=1200&amp;amp;q=90&amp;amp;f=jpg" alt="泽连斯基"/&gt;&lt;figcaption&gt;泽连斯基。图：Kyiv Post&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;他原话怎么说。&lt;/strong&gt;“我们准备好站在原地、停下来。我们说的是接触线停火。这是妥协吗？当然，非常大的妥协。我们明白他（普京）不想从我们的土地上出去，所以我们说，好，就在这儿停，去谈。”不过他强调，乌克兰不会正式承认俄罗斯对乌克兰领土的吞并，也警告说，如果拿土地换和平，普京可能“走得更远”。他还希望特朗普继续推动结束战争，但不能让“只有乌克兰付出代价”。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;这不算新立场，但时机变了。&lt;/strong&gt;基辅一直主张先停火、再谈判。变化在于最近两周俄方的回应：乌克兰媒体 United24 报道，11月11日泽连斯基称俄罗斯在会谈中再次拒绝讨论停火；11月19日他说，俄方今年已拒绝多项降级方案，包括能源设施停火和黑海军事行动停火，随后发动了新的大规模袭击。阿布扎比的美国斡旋会谈，据他说是因为莫斯科回到“极端要价”而没有突破。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;美方的信号并不一致。&lt;/strong&gt;美国总统特使库什纳（Jared Kushner）本周在播客中承认，普京对“先停火”没兴趣，却又称普京是“政治大师”，把这场入侵说成欧洲的“代理人战争”，在基辅和欧洲引发强烈反弹。此前有报道称特朗普想在明年1月前促成协议，他本人否认设定了具体期限。11月19日深圳 APEC 上，特朗普、习近平、普京首次三方会面，只留下降低核风险、增加石油产量的联合表态，伊朗和乌克兰都没有被点名；欧亚集团的伊恩·布雷默（Ian Bremmer）说，“画面很震撼，实质不多”，要结束乌克兰战争，泽连斯基和欧洲盟友必须在场。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;战场没有停。&lt;/strong&gt;11月29日当天，乌方称打击了俄罗斯精锐“鲁比康”（Rubicon）无人机部队的一处基地，伤亡最多约100人（乌方单方面说法，未经独立证实），并袭击了俄罗斯石化重镇；俄方则轰炸了扎波罗热和敖德萨，造成2名女性死亡。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;怎么读。&lt;/strong&gt;这是一次公开的出价，对象其实是华盛顿：把“要求乌克兰割让土地”的议题，换成“俄方是否愿意冻结”的议题，让拒绝停火的责任落在莫斯科头上。能不能奏效，取决于克里姆林宫所说的那一轮新会谈是否真的召开、议程里有没有停火。要盯的节点：新一轮会谈的日期，以及特朗普对这个出价的公开表态。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://www.kyivpost.com/post/91521"&gt;Kyiv Post&lt;/a&gt;、&lt;a href="https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"&gt;UNITED24 Media&lt;/a&gt;、&lt;a href="https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html"&gt;CNBC（APEC 三方会面）&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.kyivpost.com/post/91521"&gt;https://www.kyivpost.com/post/91521&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"&gt;https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html"&gt;https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">e99897c1-68ef-5b18-8634-3aeabf0f2b9d</guid>
+      <pubDate>Sun, 29 Nov 2026 15:32:33 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.kyivpost.com/post/91521</link>
+      <enclosure url="https://static.kyivpost.com/storage/2026/11/10/df585813c02582aa23402566c35d5b7d.jpg?w=1200&amp;q=90&amp;f=jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎨 Instant Answers Lost the Blind Vote: What a Replay Experiment Says About AI Response Speed / 秒出的答案输掉了盲评：缓存重放实验对 AI 响应设计的启示</title>
+      <description>&lt;p&gt;Most latency advice for AI products boils down to "make it faster." A preprint posted on 24 November points to a second question: &lt;strong&gt;how does the answer arrive on screen?&lt;/strong&gt; Zihan Chen and Di Zhu of Stevens Institute of Technology and Lei Nico Zheng of UMass Boston found that answers which appeared in a fraction of a second did much worse than answers that unfolded as they were generated. Slower generation earned no reward either, and it cost follow-up questions. Treat this as early field evidence, since it is a preprint.&lt;/p&gt;
+&lt;h3&gt;A natural experiment inside a model arena&lt;/h3&gt;
+&lt;p&gt;The data come from compar:IA, the French government's blind LLM arena. You type a prompt, two anonymous models answer side by side, and you vote. Between 16 March and 18 May 2026, a random lottery decided whether an eligible first answer was generated fresh or replayed from a stored answer that the same model had given to the same opening prompt. The sample covers 11,699 answers, about 65% of them replayed.&lt;/p&gt;
+&lt;p&gt;The platform meant replays to "mimic real streaming behavior," sending pieces of at least 20 characters with 0.2-second pauses. In practice they ran far faster than intended. The median replay finished in 0.3 seconds, against 4.3 seconds for a fresh answer.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://arxiv.org/html/2611.33050v1/fig_durations.svg" alt="Histogram comparing completion times of replayed and freshly generated answers" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Time to complete an answer. Median: 0.3 s replayed, 4.3 s fresh. Source: Chen, Zhu &amp;amp; Zheng (2026).&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;The instant answer lost&lt;/h3&gt;
+&lt;p&gt;In 474 decisive votes that pitted a replay against a fresh answer, the replay won only 22%. The main estimate says replaying cut an answer's chance of winning a decisive vote by 25.8 percentage points.&lt;/p&gt;
+&lt;p&gt;Maybe the cached answers were just worse? The authors checked 265 stored texts that received votes in both forms. The identical text won 57% of its decisive votes when shown fresh and about 29% when replayed.&lt;/p&gt;
+&lt;p&gt;Voters also described it differently. Replays were less often tagged "complete" (−21.0 points) and more often "superficial" (+12.7) or "incorrect" (+8.0). They drew 62% fewer thumbs-up and 86% more thumbs-down. Long answers suffered most: the penalty was 19.1 points under 300 characters, 33.8 between 300 and 1,500, and 48.1 above that.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://arxiv.org/html/2611.33050v1/fig_cache_effects.svg" alt="Chart of replay-minus-fresh effects on votes and ratings, and the vote penalty by answer length" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Replayed minus fresh. By answer length, the vote penalty grows from −19 to −34 to −48 points. Source: Chen, Zhu &amp;amp; Zheng (2026).&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Mind the boundary of this result. Speed, the way text unfolds and the time available to read all changed together. The study shows that a near-instant dump lost to text that streamed in. It cannot tell you that caching itself hurts, or which of those three ingredients did the damage.&lt;/p&gt;
+&lt;h3&gt;Waiting longer earned nothing&lt;/h3&gt;
+&lt;p&gt;So is slower better? For that, the authors turned to observational data, using provider congestion to isolate slowness that the prompt didn't cause. Nobody added delay on purpose. Across 324,029 compar:IA conversations, slowness had no detectable effect on votes, and the estimates rule out gains of more than about 1.4 points for each doubling of the wait.&lt;/p&gt;
+&lt;p&gt;The cost showed up in behavior. Each doubling of the wait lowered the chance of a second question by about 1.3 points, from a base of 23.1%, with most of the loss in the slowest fifth. In WildChat, a separate set of 4.4 million replies, congestion-slowed replies also made people less likely to send another message (−1.8 points per log unit of slowness, base 39.2%). Some subsamples, including first replies only, showed no significant effect.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://arxiv.org/html/2611.33050v1/fig_dose.svg" alt="Follow-up rates plotted against how slow the answer was, for compar:IA and WildChat" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Follow-up rates by slowness. compar:IA stays near 23.5% until the slowest fifth (22.5%, then 19.8%). WildChat drops after the fastest tenth (40.9% to 39.5%), then stays roughly flat. Source: Chen, Zhu &amp;amp; Zheng (2026).&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;A side-by-side vote can miss this. If both answers are slow, neither gains on the other, yet the user still pays for the wait.&lt;/p&gt;
+&lt;h3&gt;What to do with it&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Treat a cache hit as a UI state you design. Test revealing stored answers at a readable pace. The authors cite a writing-tool experiment where the best-rated pace was slightly faster than average reading speed, though the effect was small.&lt;/li&gt;
+&lt;li&gt;Don't add delay to look thoughtful. In the authors' words, "The results do not support adding delay to make answers seem more thoughtful."&lt;/li&gt;
+&lt;li&gt;Log delivery mode in your evals. If one variant serves cached responses, preference data may be scoring presentation along with content.&lt;/li&gt;
+&lt;li&gt;Report follow-up rate next to preference scores.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep the setting in mind: compar:IA's audience is largely French-speaking and student-heavy. I'd also expect a two-column arena to sharpen contrasts that a single-answer product would blur, though the paper doesn't test that. The cheap next experiment is yours to run: show one cached answer as an instant dump and as a paced reveal, then compare both thumbs and follow-ups.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;AI 产品的延迟优化，常见建议只有一句：再快一点。11 月 24 日挂出的一篇预印本提出了另一个问题：&lt;strong&gt;答案是怎样出现在屏幕上的？&lt;/strong&gt;作者是 Stevens Institute of Technology 的 Zihan Chen、Di Zhu 和 UMass Boston 的 Lei Nico Zheng。他们发现，不到一秒就整段蹦出来的回答，表现远不如边生成边展开的回答。可生成得更慢也换不来加分，用户追问反而变少。论文还是预印本，结论宜当作早期的实地证据看待。&lt;/p&gt;
+&lt;h3&gt;藏在模型竞技场里的自然实验&lt;/h3&gt;
+&lt;p&gt;数据来自法国政府运营的 LLM 盲测平台 compar:IA：用户输入问题，两个匿名模型并排作答，然后投票。2026 年 3 月 16 日到 5 月 18 日之间，平台对符合条件的首轮回答做随机抽签，决定是现场生成，还是重放同一模型此前对同一开场问题给过的缓存答案。样本共 11,699 条回答，约 65% 是重放。&lt;/p&gt;
+&lt;p&gt;平台原本想让重放"模仿真实的 streaming 行为"：每次推送至少 20 个字符，中间停顿 0.2 秒。实际播放速度远超预期。重放回答的完成时间中位数是 0.3 秒，现场生成是 4.3 秒（见上方第一张图）。&lt;/p&gt;
+&lt;h3&gt;秒出的答案输了&lt;/h3&gt;
+&lt;p&gt;在 474 场重放对现场生成、且分出胜负的投票里，重放方只赢了 22%。主模型估计，重放让一条回答的胜率下降 25.8 个百分点。&lt;/p&gt;
+&lt;p&gt;会不会是缓存的答案本来就差？作者挑出 265 段两种形式都收到过投票的文本做对照。一字不差的内容，现场呈现时赢下 57% 的对决，重放时只有约 29%。&lt;/p&gt;
+&lt;p&gt;投票者给的评价也变了。重放回答更少被标为"完整"（−21.0 个百分点），更常被说"肤浅"（+12.7）或"有错"（+8.0）；点赞少了 62%，点踩多了 86%。回答越长，吃亏越大：300 字符以下扣 19.1 个百分点，300 到 1,500 字符扣 33.8，再长扣 48.1。&lt;/p&gt;
+&lt;p&gt;解读时要守住边界。速度、文字展开的过程、留给读者的阅读时间，这三样是一起变的。研究能说明"几乎瞬间整段倒出"输给了"流式展开"，但说明不了缓存本身有害，也分不清三者里是谁在起作用。&lt;/p&gt;
+&lt;h3&gt;多等并不加分&lt;/h3&gt;
+&lt;p&gt;那慢一点是不是更好？作者另用观察数据回答这个问题，借服务商的拥堵情况分离出与问题本身无关的变慢，全程没有人为加延迟。在 compar:IA 的 324,029 段对话中，变慢对投票没有可检测的影响；等待时间每翻一倍，胜率提升超过约 1.4 个百分点的可能性已被排除。&lt;/p&gt;
+&lt;p&gt;代价体现在行为上。等待每翻一倍，用户提第二个问题的概率下降约 1.3 个百分点（基线 23.1%），流失主要集中在最慢的五分之一。另一个数据集 WildChat 包含 440 万条回复，拥堵导致的变慢同样让人更少继续发消息（每一个对数单位 −1.8 个百分点，基线 39.2%）。不过部分子样本（例如只看首条回复）并不显著。&lt;/p&gt;
+&lt;p&gt;并排投票很容易漏掉这笔账：两边都慢，谁也占不到便宜，用户却实实在在地多等了。&lt;/p&gt;
+&lt;h3&gt;可以怎么用&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;把缓存命中当成一个需要专门设计的 UI 状态，测试按可阅读的速度呈现缓存答案。论文引用的一项写作工具实验发现，评价最高的速度略快于平均阅读速度，但效应很小。&lt;/li&gt;
+&lt;li&gt;别为了显得"深思熟虑"而故意拖时间。作者原话："The results do not support adding delay to make answers seem more thoughtful."（结果不支持靠加延迟让回答显得更用心。）&lt;/li&gt;
+&lt;li&gt;评测时记录交付方式。如果某个版本走了缓存，偏好数据打分的可能既有内容，也有呈现。&lt;/li&gt;
+&lt;li&gt;偏好分数旁边，同时汇报追问率。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;最后注意场景局限：compar:IA 的用户以法语使用者为主，学生偏多。我个人推测，双栏对比会放大差异，单答案产品里可能没这么明显，论文没有检验这一点。下一步实验成本很低：同一条缓存答案，一组瞬间整段显示，一组按节奏展开，然后比较点赞点踩和追问率。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.33050"&gt;https://arxiv.org/abs/2611.33050&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/html/2611.33050v1"&gt;https://arxiv.org/html/2611.33050v1&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">7f0066eb-1a76-574b-ab85-20389b5abe16</guid>
+      <pubDate>Sun, 29 Nov 2026 15:40:47 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://arxiv.org/abs/2611.33050</link>
+      <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎨 Car Controls Get a Spec: What Euro NCAP Scores and What China's Draft Standard Asks / 车内操纵件有了规格书：Euro NCAP 怎么打分，中国标准草案要求什么</title>
+      <description>&lt;p&gt;"Buttons are back" makes a good headline. The more useful story for designers is that the rules now say, in testable terms, &lt;strong&gt;which tasks must work with little or no looking&lt;/strong&gt;. Euro NCAP's 2026 protocol scores it, and a Chinese draft national standard would require it. The structure travels to any interface used while attention is elsewhere.&lt;/p&gt;
+&lt;h3&gt;What the scores show&lt;/h3&gt;
+&lt;p&gt;On 12 October, Euro NCAP made its point with new ratings. The Audi Q7 scored 90% for driving controls (100% on essential driving tasks, 80% on comfort and infotainment). The Kia EV2 also did very well. XPENG's X9, which leans on its central screen, managed 20% on primary driving controls. The release also lists BMW iX3 at 100%, CUPRA Raval and Geely E2 at 80%, Zeekr 7GT and Aion UT at 20%, and Leapmotor B05 at 0%.&lt;/p&gt;
+&lt;p&gt;The X9 still earned five stars, helped by crash avoidance and post-crash safety. Vehicle controls are worth only 5 of the 30 Driver Engagement points; driver monitoring takes the other 25. So a screen-first cockpit can lose points here and still reach five stars.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://cdn.euroncap.com/cars/assets/2610_Euro_NCAP_main_image_48cf7fa798.png" alt="Crash-test dummy at a steering wheel beside a car touchscreen" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Image: Euro NCAP, release of 12 October 2026.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h3&gt;The spec underneath&lt;/h3&gt;
+&lt;p&gt;Euro NCAP's protocol distinguishes kinds of input:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Direct physical: moves mechanically, can be found by touch with little or no glance, and gives haptic feedback once operated. Non-mechanical alternatives may be admitted if they always respond, even to cold, wet or gloved fingers. This tier covers indicators, gear selector, hazards, eCall, horn, wipers, high beam, and driver-assistance set speed and switching.&lt;/li&gt;
+&lt;li&gt;Direct touch: always accessible on screen.&lt;/li&gt;
+&lt;li&gt;Menu touch: at most two steps from the home screen. Anything deeper never passes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Some tasks, such as choosing a station or calling a contact, may use voice, provided there is another control and a dedicated voice button. Touch targets need at least 10×10 mm with 4 mm separation.&lt;/p&gt;
+&lt;p&gt;Two scoring rules are worth stealing. A group of tasks earns its points only if every task in it passes. And cars are assessed in factory settings, so a shortcut the user could program doesn't rescue a buried function.&lt;/p&gt;
+&lt;h3&gt;China drafts it as a requirement&lt;/h3&gt;
+&lt;p&gt;China is revising GB 4094, its national standard on symbols for vehicle controls, indicators and tell-tales. The February 2026 explanatory note to the draft gives a blunt reason: screens can still lag, freeze or go black. Under the draft:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A required function must be completed through its physical control, without an on-screen step mixed in. Automatic low beam and position lamps get a conditional exemption.&lt;/li&gt;
+&lt;li&gt;The control cannot exist only on a display, and its position is fixed. Personalization may not remove the function from that spot.&lt;/li&gt;
+&lt;li&gt;It needs an operating surface of at least 10×10 mm, or must be locatable by touch, plus tactile or audible feedback.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Paul Tan's coverage lists turn signals, hazards, horn, gear selection, driver assistance, wipers, defroster, windows, emergency call and EV power-off, among others. The note says the standard does not dictate the technology, so "mandatory mechanical buttons" overstates it.&lt;/p&gt;
+&lt;p&gt;Status matters here. The draft proposed implementation on 1 July 2027, with these control clauses applying to new type approvals from the 13th month after that and to existing approvals from the 19th. Some Chinese media reports say a final version has been issued, but the market regulator's plan record still showed "being approved" on 29 November. Read the final text before you design to it.&lt;/p&gt;
+&lt;h3&gt;Why glance time is the problem&lt;/h3&gt;
+&lt;p&gt;In 2022, Swedish magazine Vi Bilägare timed four routine tasks at 110 km/h on an airfield, excluding voice control. A 2005 Volvo V70 needed 10 seconds, or 306 metres of travel. The MG Marvel R needed about 45 seconds and 1,372 metres. This was a magazine test, so read it as illustration.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://www.vibilagare.se/public/2022-08/results.png" alt="Bar chart of time and distance needed to finish four tasks in twelve cars" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Time and distance to complete four tasks at 110 km/h. Source: Vi Bilägare, 2022.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;A 2020 TRL simulator study for IAM RoadSmart found that using Spotify by touch slowed reaction times by 57% on CarPlay and 53% on Android Auto, compared with no task. It did not test buttons, but it shows what touch interaction can cost a driver.&lt;/p&gt;
+&lt;h3&gt;What to do with this&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;List the tasks your users must do without looking, and give each an access tier before anyone draws a screen.&lt;/li&gt;
+&lt;li&gt;Pin critical controls in place. Let personalization add shortcuts, never relocate essentials.&lt;/li&gt;
+&lt;li&gt;Test with gloves, wet fingers and a frozen display.&lt;/li&gt;
+&lt;li&gt;Measure eyes-off time and completion time alongside tap counts.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;One open question: could a flat touch-sensitive key, large enough and beeping when pressed, satisfy China's wording? My reading of the note is that it might. The working group did set out to ask whether capacitive keys should count, so check how the final standard answers.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;"实体按键回来了"是个好标题。对设计师更有用的是另一件事：规则开始用可测试的语言写明，&lt;strong&gt;哪些任务必须几乎不用看就能完成&lt;/strong&gt;。Euro NCAP 的 2026 版规程给它打分，中国的一份国家标准草案打算把它定为要求。这套结构，任何"注意力在别处"的界面都能借用。&lt;/p&gt;
+&lt;h3&gt;分数说了什么&lt;/h3&gt;
+&lt;p&gt;10 月 12 日，Euro NCAP 借一批新评级表明态度。Audi Q7 的驾驶操控得分 90%（核心驾驶任务 100%，舒适与娱乐功能 80%），Kia EV2 表现也很好。倚重中控屏的小鹏 X9，主要驾驶操控只拿到 20%。新闻稿还列出：BMW iX3 100%，CUPRA Raval 与吉利 E2 80%，极氪 7GT 与 AION UT 20%，零跑 B05 0%。&lt;/p&gt;
+&lt;p&gt;可是 X9 照样拿了五星，靠的是避撞和碰撞后安全。车辆操控在 Driver Engagement 板块的 30 分里只占 5 分，另外 25 分归驾驶员监测。也就是说，屏幕优先的座舱在这里丢了分，仍然可能拿到五星。&lt;/p&gt;
+&lt;h3&gt;分数背后的规格&lt;/h3&gt;
+&lt;p&gt;规程把输入方式分开对待：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Direct physical：有机械位移，几乎不看就能摸到，操作后有触觉反馈。非机械方案如果在低温、潮湿、戴手套时都能可靠响应，也可能获认可。适用于转向灯、换挡、危险警告灯、eCall、喇叭、雨刮、远光灯，以及辅助驾驶的设定车速和功能切换。&lt;/li&gt;
+&lt;li&gt;Direct touch：屏幕上随时可以直接点到。&lt;/li&gt;
+&lt;li&gt;Menu touch：从主屏起最多两步，更深一律不通过。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;选电台、呼叫联系人等部分任务可以用语音，前提是另有操作方式，并配专门的语音键。触控目标至少 10×10 mm，间距 4 mm。&lt;/p&gt;
+&lt;p&gt;两条计分规则值得照搬。一组任务里每一项都通过，这组才得分。评测按出厂设置进行，所以"用户可以自己设快捷键"救不了藏得太深的功能。&lt;/p&gt;
+&lt;h3&gt;中国草案：写成要求&lt;/h3&gt;
+&lt;p&gt;中国正在修订 GB 4094《汽车操纵件、指示器及信号装置的标志》。2026 年 2 月的征求意见稿编制说明讲得很直接：屏幕仍可能卡顿、迟滞、黑屏。按草案：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;规定的功能必须通过实体操纵件完成，操作中不能再掺一步屏幕虚拟操纵。自动近光灯和位置灯在满足条件时豁免。&lt;/li&gt;
+&lt;li&gt;操纵件不能只存在于显示屏上，位置要固定，自定义功能不得让原位置失去该功能。&lt;/li&gt;
+&lt;li&gt;有效操作面积不小于 10×10 mm，或者能靠触觉定位；操作时至少有触觉或听觉反馈。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Paul Tan 的报道列举了转向灯、危险警告灯、喇叭、挡位、辅助驾驶、雨刮、除霜、车窗、紧急呼叫、电动车下电等功能，并称不止这些。编制说明写明标准不约束技术路线，所以"强制机械按键"的说法过头了。&lt;/p&gt;
+&lt;p&gt;还要留意状态。草案建议 2027 年 7 月 1 日实施，上述两条对新申请型式批准的车型自实施起第 13 个月执行，已获批车型自第 19 个月执行。部分中文媒体称正式版已经发布，但 11 月 29 日查到的市场监管总局标准计划记录仍显示"正在批准"。按它做设计之前，请先读正式文本。&lt;/p&gt;
+&lt;h3&gt;问题出在视线&lt;/h3&gt;
+&lt;p&gt;2022 年，瑞典杂志 Vi Bilägare 在机场跑道上让车以 110 km/h 行驶，计时完成四项日常操作，不许用语音。2005 年款 Volvo V70 用了 10 秒，车开出 306 米；MG Marvel R 用了约 45 秒、1,372 米（对比图见上方英文部分）。这是杂志实测，当作直观例证即可。&lt;/p&gt;
+&lt;p&gt;2020 年 TRL 为 IAM RoadSmart 做的模拟器研究发现，用触控操作 Spotify 时，反应时间比不做任务时慢了 57%（CarPlay）和 53%（Android Auto）。研究没有测实体按键，但能看出触控交互对驾驶员的代价。&lt;/p&gt;
+&lt;h3&gt;拿来就能做的事&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;先列出用户必须盲操的任务，逐项定好访问层级，再开始画屏幕。&lt;/li&gt;
+&lt;li&gt;关键控件固定位置。个性化可以加快捷入口，不能挪走必需项。&lt;/li&gt;
+&lt;li&gt;戴手套测，湿手测，屏幕卡死时也测。&lt;/li&gt;
+&lt;li&gt;点击次数之外，量一量视线离开时间和任务耗时。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;留一个开放问题：一块够大、按下会"嘀"一声的平面触摸键，能满足草案措辞吗？照我对编制说明的理解，有可能。工作组曾专门布置调研电容触摸按键算不算实体操纵件，正式标准怎么回答，值得一看。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.euroncap.com/press-media/buttons-are-back-for-basic-functions-euro-ncap-confirms-in-testing/"&gt;https://www.euroncap.com/press-media/buttons-are-back-for-basic-functions-euro-ncap-confirms-in-testing/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Driver_Engagement_v1_2_ebce03a443.pdf"&gt;https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Driver_Engagement_v1_2_ebce03a443.pdf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://cdn.euroncap.com/cars/assets/sd_203_driver_controls_test_procedure_v11_a8155228ca.pdf"&gt;https://cdn.euroncap.com/cars/assets/sd_203_driver_controls_test_procedure_v11_a8155228ca.pdf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20262/58c6a7f922004ec58739f836477e3cdb.pdf"&gt;https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20262/58c6a7f922004ec58739f836477e3cdb.pdf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=3B34B762C519E904E06397BE0A0A3B17"&gt;https://std.samr.gov.cn/gb/search/gbDetailed?id=3B34B762C519E904E06397BE0A0A3B17&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://paultan.org/2026/07/10/china-cracks-down-on-touchscreen-reliance-physical-controls-mandatory/"&gt;https://paultan.org/2026/07/10/china-cracks-down-on-touchscreen-reliance-physical-controls-mandatory/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://post.smzdm.com/p/ae6vx7e3/"&gt;https://post.smzdm.com/p/ae6vx7e3/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds"&gt;https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.iamroadsmart.com/infotainment/"&gt;https://www.iamroadsmart.com/infotainment/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6c9fd3e9-9137-5b0c-aabd-11517224ea4d</guid>
+      <pubDate>Sun, 29 Nov 2026 15:42:26 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://www.euroncap.com/press-media/buttons-are-back-for-basic-functions-euro-ncap-confirms-in-testing/</link>
+      <enclosure url="https://cdn.euroncap.com/cars/assets/2610_Euro_NCAP_main_image_48cf7fa798.png" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
