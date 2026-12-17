@@ -9,804 +9,12 @@
     </image>
     <description>Deep research briefings on AI, tech, sports, and local news</description>
     <link>https://xingjianz.com/rss-research/daily-briefings.xml</link>
-    <lastBuildDate>Wed, 16 Dec 2026 18:17:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:10:08 +0000</lastBuildDate>
     <generator>rss-research via Claude Code</generator>
     <ns0:link rel="hub" href="https://pubsubhubbub.appspot.com" />
     <ns0:link rel="self" href="https://xingjianz.com/rss-research/daily-briefings.xml" type="application/rss+xml" />
     <ns1:image href="https://xingjianz.com/rss-research/icon-jimmy.png" />
     <ns0:icon>https://xingjianz.com/rss-research/icon-jimmy.png</ns0:icon>
-    <item>
-      <title>📱 Gurman：苹果 2027 年要在几个月内连推四个 AI 新品类——智能眼镜、带摄像头的 AirPods、HomeView 机器人和安防中枢</title>
-      <description>&lt;figure&gt;&lt;img src="https://images.macrumors.com/t/WROXOxPkKC56dozAKl8QXHrolZ4=/2500x/article-new/2026/10/homeview-entertainment-feature-2.jpg" alt="苹果 HomeView 家庭屏幕摆在桌面上" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;现款 HomeView。传闻中的机器人版会换上约 9 寸屏幕，加一条可动机械臂和 360 度旋转底座（图：MacRumors）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;Mark Gurman 在 12 月 13 日的 Power On 通讯里给苹果 2027 年定了个调：几个月内连推&lt;strong&gt;四个全新设备品类&lt;/strong&gt;，全部围绕 AI。Gurman 自己的说法是，这种节奏对苹果来说“基本没有先例”。MacRumors 12 月 14 日整理了这份清单：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;智能眼镜&lt;/strong&gt;（内部代号 N50）：无显示屏，靠摄像头、麦克风和扬声器把周围环境喂给 Siri 和视觉智能（Visual Intelligence），需要配合 iPhone 使用。预计 6 月 WWDC 发布，年底出货。&lt;/li&gt;
-&lt;li&gt;带摄像头的 AirPods：把同样的“看得见”能力塞进耳机。&lt;/li&gt;
-&lt;li&gt;HomeView 机器人：一台桌面 AI 伴侣，屏幕像是浮在底座上方，定位是个人兼工作助理，苹果在考虑 WWDC 上预告。&lt;/li&gt;
-&lt;li&gt;家庭安防与传感器中枢：配合 HomeView 和 Apple Home Collection 使用。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;机器人版 HomeView 的细节，Bloomberg 12 月 8 日已经先放过一轮：屏幕从现款 7 寸方屏换成约 9 寸、更接近 iPad 比例的长方形，加一条能上下左右移动的机械臂，底座可 360 度旋转，外观配色沿用现款。苹果想让它通过界面和动作表现出“友好伙伴”式的性格，能插话、放媒体，FaceTime 时还能转过去给对方看房间里的东西。定价没定，内部讨论的区间从几百美元到 1,000 美元；现款 HomeView 是 299 美元。机械臂噪音和操作系统都有进展，AI 处理部分还在做。之前因为 iPhone Duo 软件挤占资源，有员工以为要拖到 2028 年，现在时间表又提前了。&lt;/p&gt;
-
-&lt;p&gt;眼镜这条线我们 11 月就在跟。当时的判断是：三星和 Google 的 Android XR 眼镜 12 月 10 日已经在美国开卖（395 美元起，同样无屏），Meta 的 Ray-Ban 系列更早占住了市场，苹果至少晚一年。Gurman 这次补了一句关键信息：带摄像头设备引发的隐私顾虑，已经让苹果重新思考眼镜的做法。这和上周 Apple Watch 的 Siri Recap、Live Rewind 在 watchOS 27.3 正式版前被撤下是同一个问题——“一直在看、一直在听”的设备，苹果自己也没想好怎么让用户放心。&lt;/p&gt;
-
-&lt;p&gt;同一期通讯里还有一条容易被忽略的后端消息：苹果计划在 2027 年升级私有云计算（Private Cloud Compute, PCC）服务器。目前苹果智能的大部分云端推理仍跑在 M2 Ultra 上，这颗芯片 2023 年 6 月就随 Mac Studio 发布了。苹果 6 月宣布 PCC 接入托管在 Google Cloud 上的 Nvidia GPU，自研 AI 服务器芯片 Baltra 据报今年早些时候延期，Gurman 没说明年的服务器用什么芯片。前端四个 AI 设备，后端还在用三年前的芯片，这个落差本身就说明问题。&lt;/p&gt;
-
-&lt;p&gt;Gurman 也没回避风险。他的两个疑问很直接：到明年秋天，苹果的 AI 模型够不够聪明，撑得起这些设备的设想？用户到底有多少需求？目前这些项目都遇到过开发问题，但没有一个被正式推迟。&lt;/p&gt;
-
-&lt;p&gt;CEO John Ternus 本人倒是很有信心。他 12 月在德国参加柏林欧洲开发者中心开幕时接受 OMR Podcast 采访，说自己“每天用好多次” Siri AI，在酒店搞不定咖啡机也是问 Siri 解决的；对“苹果在 AI 上很被动”的说法，他回应“我不认为我们是被动的”，“我们不想为了技术而发布技术”。只是 Siri AI 在欧盟和中国大陆至今都用不了，四款新设备如果都以 Siri 为核心，首发地区会不会又是一张很短的名单？&lt;/p&gt;
-
-&lt;p&gt;时间线可以先记下：2–3 月 iPhone 18e、MacBook Neo 等常规更新打头阵，6 月 WWDC 看眼镜和机器人会不会登台，秋季再看 iPhone 20 周年机型。2027 年苹果要发的东西，确实比过去任何一年都多。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"&gt;https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"&gt;https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/"&gt;https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.androidheadlines.com/2026/12/apple-smart-glasses-wwdc-2027-launch-roadmap.html"&gt;https://www.androidheadlines.com/2026/12/apple-smart-glasses-wwdc-2027-launch-roadmap.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/"&gt;https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">2df0f62d-8063-586d-bf82-4506326a2e27</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:28 +0000</pubDate>
-      <category>tech-products</category>
-      <link>https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/</link>
-      <enclosure url="https://images.macrumors.com/t/q2Y06RgtQ3e5H8J0E83j51QxwFE=/1920x/article-new/2026/02/Apple-Logo-Zoomed.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📱 mini-LED MacBook Pro 可能只剩最后一代：Gurman 称高端 14/16 寸将全面转向 OLED 触屏，PWM 频闪争议还没解决</title>
-      <description>&lt;figure&gt;&lt;img src="https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-XDR-Display.jpg" alt="搭载 PROLED XDR 显示屏的新款 MacBook Pro" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;10 月发布的 OLED 触屏 MacBook Pro（PROLED XDR）。部分用户反映其 240Hz PWM 调光引起不适（图：MacRumors）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;想买 mini-LED 屏 MacBook Pro 的人，可能只剩不到一年时间。Gurman 在 12 月 13 日的 Power On 里说，苹果可能从 2027 年秋季开始合并两条 MacBook Pro 产品线，&lt;strong&gt;不再推出不带触屏的高端 14 寸和 16 寸新机&lt;/strong&gt;。换句话说，M5 Pro/M5 Max 的 mini-LED 款大概率是这块屏幕在高端 MacBook Pro 上的最后一代。&lt;/p&gt;
-
-&lt;p&gt;先理一下现在的局面。苹果 10 月推出了 OLED 触屏版 MacBook Pro（苹果叫 PROLED XDR），芯片和 mini-LED 版一样是 M5 Pro 和 M5 Max，美国售价 14 寸 2,899 美元、16 寸 3,399 美元，比同配置 mini-LED 版贵 400 美元。两条线并行卖，用户可以自己选。按 Gurman 的说法，下一步是 2027 年底给 PROLED XDR 机型换上 M7 Pro 和 M7 Max（苹果跳过 M6 Pro/Max，就是为了让 M7 更早到来，支撑新的端侧 AI 功能），除芯片外没有其他大改；而 mini-LED 高端款不会跟着更新。&lt;/p&gt;
-
-&lt;p&gt;入门 14 寸 MacBook Pro 是另一回事：预计 2027 年下半年重新设计，换用更轻的 OLED 款机身和标准 M7 芯片，传闻还可能加入灵动岛和发光苹果标志。Gurman 没说这台会不会也换 OLED 屏，所以 mini-LED 在 Mac 笔记本上可能还会在低一档机型上多活一阵。&lt;/p&gt;
-
-&lt;p&gt;真正让这条消息有争议的，是 OLED 版的频闪（PWM）问题。MacRumors 12 月 7 日报道，PROLED XDR 屏幕以 240Hz 进行 PWM 调光，论坛和 Reddit 上陆续有用户反映眼疲劳、头痛甚至头晕，有人接到苹果支持人员的回访电话询问症状，说明苹果在调查。iPhone 17 及以后机型有“显示脉冲平滑”开关可以关掉 PWM，macOS 目前没有对应选项。如果问题出在硬件层面，要彻底解决可能得等第二代 PROLED XDR。&lt;/p&gt;
-
-&lt;p&gt;这就是读者反弹最大的地方。MacRumors 评论区里，有人说自己就是因为 PWM 才特意选 mini-LED；有人认为取消 mini-LED 等于变相涨价 400 美元；也有人建议苹果干脆把屏幕做成定制选项。苹果会不会给 OLED 版降价来弥补便宜选项消失，目前没有任何消息。&lt;/p&gt;
-
-&lt;p&gt;从显示技术角度看，这个选择并不意外。mini-LED 的优势在于高亮度和无频闪，但分区背光会有光晕，机身也更厚；OLED 有逐像素控光、更薄更轻，触屏方案也更好做。苹果在 iPad Pro 上走过同样的路：2024 年 M4 iPad Pro 直接放弃 mini-LED 换双层串联 OLED。区别在于，Mac 用户盯着屏幕的时间通常比 iPad 长得多，对频闪也更敏感。&lt;/p&gt;
-
-&lt;p&gt;实际建议很简单：对 PWM 敏感、又需要高亮 HDR 的人，现在这代 M5 Pro/M5 Max mini-LED 款可能是最后的稳妥选择，年底各渠道降价时值得留意；能接受 OLED 的人，可以等 macOS 会不会加入类似 iPhone 的 PWM 开关再做决定。另外，外接显示器这一侧，Studio Display XDR 仍然是 mini-LED，不受这次变化影响。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/"&gt;https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/"&gt;https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"&gt;https://www.macrumors.com/2026/12/13/new-macs-next-year-report/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">807c3f96-1d1b-565b-90c6-6bb110c35e64</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:30 +0000</pubDate>
-      <category>tech-products</category>
-      <link>https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/</link>
-      <enclosure url="https://images.macrumors.com/t/A2tH7BZbk09SRZ8h2fOxPwVirEI=/1600x/article-new/2025/10/14-inch-MacBook-Pro-Keyboard.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📱 20 周年 iPhone 传闻汇总：2027 年或有四款 Pro，陶瓷零件已上测试线，顶配回归钛金属并全球取消 SIM 卡槽</title>
-      <description>&lt;figure&gt;&lt;img src="https://images.macrumors.com/t/FywzQnaWyiH-guHncrSr6CrQ1XE=/2000x/article-new/2026/11/Titanium-iPhone-15-Pro.jpg" alt="钛金属 iPhone 15 Pro 边框特写" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;iPhone 15 Pro 的钛金属边框。传闻 20 周年 iPhone 的顶配版会回归钛金属（图：MacRumors）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;20 周年 iPhone 的传闻这周密集起来。12 月 10 日到 15 日，韩国 ETNews 和微博博主“定焦数码”等来源给出了几条新信息，拼起来大致是：苹果 2027 年秋天可能一口气发四款 Pro 机型，周年纪念款已经在用陶瓷内部零件做测试，顶配回归钛金属，而且可能全系取消实体 SIM 卡槽。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;四款 Pro，两种设计。&lt;/strong&gt;Ice Universe 11 月最早提出苹果在开发两种设计、共四款机型；ETNews 12 月 10 日援引业内人士证实了这个计划。数码闲聊站也说苹果测试了两款四曲面 OLED 机型和两款直屏机型。按 MacRumors 的整理，直屏的两款可能叫 iPhone 19 Pro 和 19 Pro Max，四边玻璃都弯过去的那两款才叫 iPhone 20 Pro。ETNews 的解释是内存和零部件涨价：苹果想给不愿为四曲面屏多付钱的高端用户留一个选择。2017 年 iPhone 8 和 iPhone X 同场发布就是先例。直屏款原本被看作四曲面 OLED 做不出来时的后备方案，现在看是有意为之的双层策略。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;陶瓷和钛金属。&lt;/strong&gt;定焦数码 12 月 15 日称，苹果已在测试产线上组装出带陶瓷内部零件的周年纪念机测试机，但具体是哪些部件没说，也不确定是否通过了工程验证测试（EVT），只有通过才会量产。他强调陶瓷用在内部，外界传的“陶瓷后盖”是误解。11 月他还说过供应商以异常小的批量生产这些零件，指向一款限量版。同一天他又提到，苹果现在倾向于玻璃后盖配钛金属相机台面，放弃此前考虑的整个背面都用弧形玻璃；钛中框部件会用激光 3D 打印，2027 年的钛粉订单在增加，号称刚性提升 30% 以上、关键部件抗冲击性提升 80%。钛金属版据称会放在产品线最顶端。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;全系 eSIM。&lt;/strong&gt;同样来自定焦数码：所有 Pro 版本可能首次在全球都只支持 eSIM。现在 iPhone 18 Pro 只在 12 个国家和地区取消了卡槽，欧洲、澳大利亚和亚洲大部分市场还保留；iPhone Air 和 iPhone Duo 已经全球 eSIM。取消卡槽能腾出空间给电池，也能让苹果少做几个地区版本。如果真成，中国大陆用户要面对的问题会很具体：运营商 eSIM 支持到时候跟不跟得上？&lt;/p&gt;
-
-&lt;p&gt;这些消息和 12 月 2 日韩国博主 yeux1122 的说法能对上：周年机型放弃完全无边框，保留更小的灵动岛；Gurman 8 月也说苹果放弃了更激进的全玻璃设计。四曲面屏还在，但“整块玻璃”的理想已经打了折扣。&lt;/p&gt;
-
-&lt;p&gt;标准版就冷清多了。定焦数码另一条微博说，2028 年春季的 iPhone 20 和 20e 可能除了新配色几乎不改设计。MacRumors 指出，iPhone 18 已经和 iPhone 17 长得差不多，如果属实，iPhone 20 会是标准版连续第四代沿用同一背部设计。苹果把所有设计精力压在 Pro 线上，分界越来越清楚。&lt;/p&gt;
-
-&lt;p&gt;要提醒的是，以上几乎都来自供应链和微博爆料，相互之间也有出入（比如“iPhone 20 Pro”这个名字到底给几款机型）。离发布还有九个多月，EVT 结果和 ETNews 后续报道会是下一批值得看的信号。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/"&gt;https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/"&gt;https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/"&gt;https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/11/iphone-19-pro-iphone-20-pro-launch-2027/"&gt;https://www.macrumors.com/2026/12/11/iphone-19-pro-iphone-20-pro-launch-2027/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/iphone-20-rumored-to-feature-no-design-changes/"&gt;https://www.macrumors.com/2026/12/15/iphone-20-rumored-to-feature-no-design-changes/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">513f65f5-303f-5158-8263-37b979e9073f</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:30 +0000</pubDate>
-      <category>tech-products</category>
-      <link>https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/</link>
-      <enclosure url="https://images.macrumors.com/t/FywzQnaWyiH-guHncrSr6CrQ1XE=/2000x/article-new/2026/11/Titanium-iPhone-15-Pro.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📱 iOS 27.4 beta 1：Safari 能拍照搜图，代码里藏着 Apple Music 和 App Store 的对话式 AI 搜索</title>
-      <description>&lt;figure&gt;&lt;img src="https://images.macrumors.com/t/XkN66qDJJhEUuqSNZ_sI8CTg_IY=/2000x/article-new/2026/12/safari-image-search.jpg" alt="iOS 27.4 beta 中 Safari 地址栏的图片搜索入口" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;iOS 27.4 beta 1 里 Safari 新增的图片搜索入口（图：MacRumors）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;iOS 27.3 正式版 12 月 14 日才推送，第二天苹果就把 iOS 27.4 和 iPadOS 27.4 的第一个开发者 beta 发了出来，watchOS、tvOS、visionOS 27.4 和 macOS Golden Gate 27.4 的 beta 1 也一起上线。12 月的 beta 历来以修 bug 为主，这次也一样，表面上能看到的新东西不多，但代码里藏了一个更有意思的方向：&lt;strong&gt;Apple Music 和 App Store 的对话式 AI 搜索&lt;/strong&gt;。&lt;/p&gt;
-
-&lt;p&gt;先说已经能用的几项：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Safari 图片搜索&lt;/strong&gt;：智能搜索栏里多了一个相机图标，点开直接拍照搜索；点地址栏时左侧还会出现“+”按钮，可以拍照、上传照片或文件。文件会自动上传给 Google 或你设定的搜索引擎（有读者实测目前只对 Google 生效）。更新后第一次打开 Safari 会询问是否开启，之后可在“设置 &amp;gt; Safari”里用“立即上传附件”开关调整。说白了就是把 Google Lens 那套搬进了系统浏览器入口。&lt;/li&gt;
-&lt;li&gt;Siri AI 声音选项：爱尔兰、南非和澳大利亚英语的 Siri AI 声音新增语速和表现力调节。&lt;/li&gt;
-&lt;li&gt;iPhone Duo 壁纸新增“动态”选项，可随浅色/深色模式自动切换。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;代码里还没上线的两个功能叫 Ask Music 和 Ask the App Store。根据 MacRumors 在 beta 中发现的说明文字，Ask Music 由 AI 驱动，可以帮你发现新音乐、创建电台、建立和管理歌单、查演唱会，并直接在资料库里执行操作；推荐会参考你的收听记录、喜欢的流派和艺人。它和现有搜索并存，由系统判断哪种查询更适合用对话式结果。Ask the App Store 的描述类似，用来发现、了解和对比 App 与游戏。&lt;/p&gt;
-
-&lt;p&gt;隐私条款写得也比较细：部分处理可能交给“受信任的第三方服务商”；提问、回答和对话交互会关联到你的 Apple 账户并保存一段时间，用于防欺诈和分析，到期删除，除非你主动选择“改进应用内对话”；对话长度、类型这类非个人信息会被保留。iOS 上可在“设置 &amp;gt; App &amp;gt; 音乐 &amp;gt; 对话”关闭，回到传统搜索。目前两个 App 里都还看不到这个“对话”开关，大概率要等后续 beta。&lt;/p&gt;
-
-&lt;p&gt;为什么值得关注？Siri AI 随 27.3 上线后，苹果开始把对话式交互往各个自家 App 里铺。音乐和应用商店是两个高频场景，Spotify 早就有 AI DJ 和 AI 歌单，Google Play 也在做对话式搜索，苹果在跟进。比较尴尬的是“第三方服务商”这一条：结合 Gurman 说苹果云端推理仍主要跑在 M2 Ultra 上、明年才升级服务器，这类功能背后有多少是苹果自己的模型，值得追问。&lt;/p&gt;
-
-&lt;p&gt;还有几项预期中的内容这次没出现：Safari 用苹果智能自动修复弱密码或泄露密码（之前已经预告），以及 2026 年 9 月批准的 Emoji 18.0 新表情（裂开的脸、帝王蝶、腌黄瓜等）。按苹果惯例，x.4 版本一般在 3 月前后正式发布，正好赶上 iPhone 18e 和 MacBook Neo 等春季新品。&lt;/p&gt;
-
-&lt;p&gt;要不要装？beta 1 改动很少，对普通用户没什么吸引力，等公测版再说就好。如果你在欧盟或中国大陆，Siri AI 本身仍不可用，Ask Music 这类功能首发范围会不会也同样受限，目前还不清楚。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/"&gt;https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/guide/ios-27-4-beta-features/"&gt;https://www.macrumors.com/guide/ios-27-4-beta-features/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"&gt;https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"&gt;https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">b402dd46-af09-5b42-b0c7-fda955d51574</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:30 +0000</pubDate>
-      <category>tech-products</category>
-      <link>https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/</link>
-      <enclosure url="https://images.macrumors.com/t/nr15wnQE7m5Q5zm5vBRlNoNfY7E=/2507x/article-new/2026/12/iOS-27.4-General-Feature.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📚 ICLR 2027 出结果前夜:2026 年回顾里的 27.4%、幻觉引用 desk reject 与那次身份泄露</title>
-      <description>&lt;p&gt;ICLR 2027 的最终结果明天(12 月 16 日)出。在你刷新 OpenReview 之前,有一份材料值得先读:ICLR 官方 3 月 31 日发布的《ICLR 2026 审稿流程回顾》。它把去年的数字摊开了,也解释了为什么有些论文被拒得很冤。&lt;/p&gt;
-
-&lt;p&gt;先看数字。ICLR 2026 收到 19,525 篇有效投稿,779 篇因程序或内容违规被 desk reject,5,042 篇被撤回,13,763 篇最终有录用或拒稿决定。共有 18,054 名审稿人写了 76,139 条审稿。录用 5,355 篇、拒绝 8,408 篇。官方给出的录用率是 27.4%——这是 5,355 除以全部有效投稿算出来的;如果只算有决定的 13,763 篇,是约 38.9%。页面没说明该用哪个分母,所以跟别人比录用率之前,先问清楚分母。&lt;/p&gt;
-
-&lt;p&gt;然后是对作者最有杀伤力的两条规则。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;参考文献幻觉会被直接 desk reject。&lt;/strong&gt;ICLR 用自动检查器找“引用了不存在的文献或书目信息严重错误”的论文,标记后先交给领域主席(AC)做第一轮人工判断,再由大会主席手动复核,每篇被标记的论文至少经过三个人看。确认存在幻觉引用的,直接 desk reject,但保留申诉渠道。官方说这是 desk reject 率偏高的部分原因。如果你的论文用过 LLM 辅助整理参考文献,投之前把每一条都点开核对一遍,没有任何借口。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;LLM 生成的审稿也被盯上了。&lt;/strong&gt;两个 LLM 内容检测器扫了所有审稿;被两个检测器同时判为“完全由 LLM 生成”的审稿,会通知 AC,作为审稿质量的参考信号;被反复标记低质量的审稿人会被移出审稿池。这对你的意义是:如果收到一条明显是模板化的审稿,可以在 rebuttal 里礼貌地具体指出它哪里没读论文,并让 AC 注意。这和 12 月 2 日那篇数据分析的结论一致——有证据的回应比笼统辩护有效。&lt;/p&gt;
-
-&lt;p&gt;还有一件事,是整个回顾里最像事故报告的部分:讨论期间有人利用 OpenReview API 漏洞,泄露了一部分投稿的作者、审稿人和 AC 身份,随后出现串通、威胁和骚扰,审稿人感到被施压改分。主席团的处理是把所有评分重置到 rebuttal 之前的状态、冻结讨论、重新分配 AC、延长 meta-review 时间;官方称最终的录用趋势与往年相似。相关人员被封禁,其投稿被 desk reject。&lt;/p&gt;
-
-&lt;p&gt;如果明天的结果不如意,有一点要提前想清楚:ICLR 的投稿无论拒稿还是撤回,都会连同作者署名保持公开。这意味着改投时,审稿记录是别人能看到的。改投前把当时的审稿意见当成清单逐条处理,比换个会议碰运气管用。&lt;/p&gt;
-
-&lt;p&gt;本栏目会在 12 月 16 日之后跟进 ICLR 2027 的录用统计和被拒后改投策略。&lt;/p&gt;
-
-&lt;p&gt;来源:&lt;a href="https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/"&gt;A Retrospective on the ICLR 2026 Review Process&lt;/a&gt;;&lt;a href="https://iclr.cc/Conferences/2027/Dates"&gt;ICLR 2027 日程&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/"&gt;https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://iclr.cc/Conferences/2027/Dates"&gt;https://iclr.cc/Conferences/2027/Dates&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">6c61f5af-ada6-5761-ac38-7bfa68c084d1</guid>
-      <pubDate>Tue, 15 Dec 2026 12:09:08 +0000</pubDate>
-      <category>phd-survival</category>
-      <link>https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/</link>
-      <enclosure url="https://blog.iclr.cc/wp-content/uploads/ICLR-Logo.svg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📚 CS 博士去哪儿了:Taulbee 2025 的硬数据——61.7% 进工业界,新科博士直接当助理教授只占 17%</title>
-      <description>&lt;p&gt;这个栏目从 11 月底就在找“ML/CS 博士到底去了哪儿”的可靠数字,前几次只找到个人复盘和英国的 HEPI 调查。其实答案一直摆在那里:美国计算研究协会(CRA)每年的 Taulbee Survey。2025 年版(覆盖 2024-25 学年授予的学位)的博士章节数字很全,值得每个准备明年上市场的人看一遍。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;先看供给:人越来越多。&lt;/strong&gt;在连续六年都报数的 63 个单位里,2025 年授予 CS 博士 1,351 个,比上一年多 16.1%,比 2020 年多 50.6%;在读博士总数 10,056 人,也是新高。报告单位自己预估下一年还要授予约 2,001 个计算类博士(全样本 86 个单位,口径和 1,351 不同,不能直接比,但方向很清楚)。2025 年新入学博士减少了 15%,但这批人要五六年后才毕业,帮不了你。&lt;/p&gt;
-
-&lt;p&gt;去向方面,全样本里 2,093 个美国授予的计算类博士,已知去向的 1,515 人中:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;工业界 935 人,61.7%&lt;/li&gt;
-&lt;li&gt;学术界 488 人,32.2%(含博后、教职等)&lt;/li&gt;
-&lt;li&gt;政府 2.9%,自雇/其他 2.4%&lt;/li&gt;
-&lt;li&gt;失业 11 人,0.7%&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;按纵向样本看,工业界占比从 2022 年的 63.1% 掉到 2023 年 60.0%、2024 年 54.8%,2025 年又弹回 61.4%;学术界正好反过来,2024 年冲到 40.1%,2025 年回落到 33.1%。2024 年那一波,和大厂裁员、冻结招聘的时间线基本对得上——工业界不招,大家就先去做博后躲一躲。2025 年回暖了。报告只说 AI/ML 方向仍是新博士里最大的专业,没给出具体百分比。&lt;/p&gt;
-
-&lt;p&gt;想走学术路线的,这组数字更扎心:2025 年报告了来源的 218 个新聘助理教授里,38% 来自博后,34% 是从别的学校跳槽来的,刚毕业的博士只占 17%。报告原话是博后已经成了进入终身轨的“关键跳板”。反过来,博后岗位 75% 招的是新科博士。所以如果你瞄准教职,现实的计划表应该是“博士→博后一两年→教职”,而不是毕业直接上岗。&lt;/p&gt;
-
-&lt;p&gt;不过招聘方那边的信号也不全是坏的。2025 年各系尝试招 388 个助理教授,招到 303 个,成功率 78%;没招满的单位里,46% 说主因是“offer 被拒”,只有 21% 说“找不到合格的人”。换句话说,好候选人手里往往不止一个 offer,院系在抢人。各单位预计明年助理教授招聘还要增加约 11.5%,但 2025 年终身轨助理教授总数同比降了 6.6%,是这个窗口里各级职称第一次同时下降。&lt;/p&gt;
-
-&lt;p&gt;还有个小数字:已知工作地点的美国博士里,92.9% 第一份工作留在美国,去中国的 1.6%,去欧盟的 1.4%。&lt;/p&gt;
-
-&lt;p&gt;这份数据有几处需要打折扣。第一,2,093 人里有 578 人去向未知,接近三成,失业率 0.7% 很可能被低估——找不到工作的人最不愿意回问卷。第二,这是全计算机领域,没有按 ML 方向单独拆就业去向;“工业界”也不区分 research scientist 和普通 SWE。第三,它测的是第一份工作,不是你想要的那份工作。&lt;/p&gt;
-
-&lt;p&gt;拿它来干什么?跟导师谈“我想去工业界”的时候,不用再心虚——六成同行都这么走。准备教职的人,提早一年把博后选项放进计划,而不是当作失败的备胎。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://datavisualization.cra.org/TaulbeeReports/2025/doctoral.html"&gt;https://datavisualization.cra.org/TaulbeeReports/2025/doctoral.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://datavisualization.cra.org/TaulbeeReports/2025/faculty_ga.html"&gt;https://datavisualization.cra.org/TaulbeeReports/2025/faculty_ga.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://datavisualization.cra.org/TaulbeeReports/2025/"&gt;https://datavisualization.cra.org/TaulbeeReports/2025/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">f7f2cf54-3191-5928-9bfc-24ff28d75cce</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:50 +0000</pubDate>
-      <category>phd-survival</category>
-      <link>https://datavisualization.cra.org/TaulbeeReports/2025/doctoral.html</link>
-      <enclosure url="https://surveygizmolibrary.s3.amazonaws.com/library/760174/CRATaulbeeSurveyLogo.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📚 冒名顶替感压不下去,那就换个方向:1,225 名博士生的数据显示,自我同情比“自信起来”更管用</title>
-      <description>&lt;p&gt;12 月 3 日我们写过冒名顶替综合征(Impostor Phenomenon, IP)在博士生里有多普遍。当时留了个尾巴:知道自己“像个骗子”之后,能做什么?这篇补上。两份材料:一份是 2025 年 11 月 25 日发在 &lt;em&gt;Frontiers in Psychology&lt;/em&gt; 的横断面研究,一份是阿姆斯特丹大学(UvA)Luisa Solms 的博士论文和干预训练。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;研究一:Clarke &amp; Hartley,1,225 名美国博士生。&lt;/strong&gt;亚利桑那大学的 Brian Clarke 团队 2023 年 5-6 月通过公立大学邮件列表发问卷,样本覆盖全美 50 个州,五年级及以上的人最多(29.2%)。他们用 CIPS-10 测冒名顶替,用自我同情量表简版(Self-Compassion Scale Short Form)测自我同情(Self-Compassion),再测焦虑、抑郁和孤独。&lt;/p&gt;
-
-&lt;p&gt;核心结果是分层回归:只放冒名顶替一个变量,它能解释焦虑方差的 21.8%;再加上自我同情,解释量升到 32.0%,自我同情单独多贡献了约 10 个百分点。抑郁、孤独也是同样的模式。更有意思的是,加入自我同情后,冒名顶替本身的系数缩水了 47%-75%;对孤独来说,冒名顶替的影响几乎消失(按作者 p&lt;0.001 的门槛已不显著)。换个说法:同样觉得自己不配,对自己狠的人和对自己宽容的人,心理状态差得很远。&lt;/p&gt;
-
-&lt;p&gt;还有一个反直觉的细节:焦虑和抑郁在“低→中等”冒名顶替之间涨得最猛,从中等到高反而平缓。所以不必等到崩溃才处理,轻度的“我是不是混进来的”就值得当回事。&lt;/p&gt;
-
-&lt;p&gt;这篇有明显的局限,作者自己也承认:横断面设计,只能说相关,不能说因果;样本 57% 是女性、59% 是白人,工程类博士只有 2.5%,对 CS/ML 博士的代表性有限。文中报告 57.31% 的人超过中重度抑郁切分点,这个比例对应的人数恰好和样本中的女性人数一样都是 702,有可能是笔误,引用时要小心。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;研究二:UvA 的 Solms,把它做成了训练。&lt;/strong&gt;Solms 用问卷、日记研究和访谈追踪 UvA 博士生,发现最有用的资源是“心理资本”(希望、自信、乐观、韧性的组合):心理资本高的人投入度更高、倦怠更少、请病假也更少。她据此设计了一套训练心理资本和自我同情的课程,参与者结束后报告工作压力下降、更愿意求助,其中自我同情那部分被认为最关键。她的原话很朴素:“对自己,就像你平时对别人那样支持。”新闻稿没有给出样本量和效应大小,这一点要打折扣。&lt;/p&gt;
-
-&lt;p&gt;落到日常,可以照 Solms 的三步来:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;承认难。投稿被拒、实验跑崩时,先说一句“这确实挺难的”,不要马上跳到“是我太菜”。&lt;/li&gt;
-&lt;li&gt;承认普遍。上周 ICLR 首轮审稿出来,X 上一堆人在晒离谱评审。这不是只有你遇到的事。&lt;/li&gt;
-&lt;li&gt;换成对实验室师弟说话的语气。你不会对一个一年级学生说“你根本不配在这”,那也别对自己说。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Solms 也提醒,自我同情是能学的技能,但需要练习的空间。所以真正能落实的一步,可能是在组会或者和导师的 1:1 里,把“努力和挫折”也当成能聊的话题,而不是只汇报结果。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1669075/full"&gt;https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1669075/full&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.uva.nl/en/news/2025/self-compassion-makes-phd-candidates-stronger"&gt;https://www.uva.nl/en/news/2025/self-compassion-makes-phd-candidates-stronger&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">1701a7f6-98ad-5695-9cf7-42e4d319cf94</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:50 +0000</pubDate>
-      <category>phd-survival</category>
-      <link>https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1669075/full</link>
-      <enclosure url="https://cdn.sanity.io/images/0ope76lk/production/395c33327196734e1146af4706742cffb9a823fc-1619x1080.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📚 ICLR 2027 放榜日,被拒论文的下一站 ICML 2027 已经换了规则:20 美元投稿费、两阶段拒稿、挂名三篇就得审稿</title>
-      <description>&lt;p&gt;按 ICLR 官网日程,ICLR 2027 最终决定在今天(12 月 16 日)公布;截至写稿时还没看到官方录用统计。昨天那篇 ICLR 2026 回顾说过,今年投稿量又是一个台阶——《泰晤士高等教育》11 月 9 日报道称 ICLR 2027 收到超过 62,000 份摘要,约为去年 19,500 篇有效投稿的三倍(两个口径不完全可比)。这意味着今天会有大批论文被拒,而最常见的下一站是 ICML 2027:摘要截止 2027 年 1 月 14 日,全文 1 月 22 日(AoE),中间只有五周。&lt;/p&gt;
-
-&lt;p&gt;问题是 ICML 今年的规则改了不少,很多人还是按去年的习惯在准备。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;一、每篇 20 美元投稿费(12 月 15 日刚宣布)。&lt;/strong&gt;ICML 主席团和理事会决定对每篇投稿收 20 美元,钱全部交给 OpenReview 维持运营,这是 OpenReview 和几大 AI 会议商定的新资助框架。所有作者都来自世界银行定义的低收入经济体可全免;全来自低收入或中低收入经济体的减为 10 美元。OpenReview 会提供一次付多篇的界面,方便导师替几个学生的论文一起付。钱不多,但别等到截止前一晚才发现要问导师要卡。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;二、两阶段审稿:AC 先筛一刀。&lt;/strong&gt;分配审稿人之前,AC 会把“明显不会被接收”的论文标为第一阶段拒稿,需要 SAC 确认。这对改投论文的影响很直接:你的标题、摘要和引言第一页要在三分钟内让 AC 看懂贡献是什么。ICLR 审稿里那些“动机不清楚”“和 X 的区别是什么”的意见,现在就要在第一页解决,而不是藏到附录里。&lt;/p&gt;
-
-&lt;p&gt;三、选贡献类型。投稿时要选 Contribution Type:General、Theory、Application-driven、Concept and Feasibility、Negative Results、Datasets/Evaluations and Benchmarks、Position Papers,不同类型对应不同的审稿标准。如果你的论文在 ICLR 被批“没有新方法”,而它本质上是一个 benchmark 或负面结果,换个类型可能比补实验更有效。&lt;/p&gt;
-
-&lt;p&gt;四、审稿义务和投稿上限。每人最多挂名 20 篇;挂名 3 篇及以上的作者必须进 program committee 审稿;有合格作者的论文必须指定一位互惠审稿人,每位最多为 6 篇论文担任;没发表过主流 ML 会议的“新作者”,最多挂两篇。翻译成博士生的现实:如果你同时挂着三篇,一二月写论文、三月左右审稿,这段时间刚好和求职面试撞车,提前把时间算进去。&lt;/p&gt;
-
-&lt;p&gt;五、AI 使用。所有论文必须附 AI 使用声明,说明生成式 AI 怎么用、结果怎么验证;官方明确说“用了 AI”本身不加分也不扣分。审稿人只能用合规的 LLM 帮助理解论文、润色文字,不能把判断和批评交给模型。&lt;/p&gt;
-
-&lt;p&gt;改投时还有一件事:ICLR 2027 的项目主席在 9 月的博客里写明,审稿结束后所有论文都会去匿名。你在 OpenReview 上的旧审稿意见,ICML 审稿人大概率搜得到。与其祈祷对方没看见,不如把上一轮的主要批评在新版本里正面回应掉。&lt;/p&gt;
-
-&lt;p&gt;最后借一条 ICLR 首轮审稿吐槽里流传最广的判断标准(机器之心整理的 UT Austin Jiaxin Pei 等人的讨论):面对一条审稿意见,问自己“修好这个问题,论文的核心结论会变吗?”如果不会,它只是局限(limitation),写进 limitations 一节就够了;如果会,那才是这五周里真正该花时间的地方。AI 生成的审稿特别擅长列一百条局限,你没必要每条都补实验。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/"&gt;https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://blog.icml.cc/2026/11/24/new-peer-review-policies-for-icml-2027/"&gt;https://blog.icml.cc/2026/11/24/new-peer-review-policies-for-icml-2027/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://eu.36kr.com/zh/p/4060588302029697"&gt;https://eu.36kr.com/zh/p/4060588302029697&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://blog.iclr.cc/?p=1150"&gt;https://blog.iclr.cc/?p=1150&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.timeshighereducation.com/node/745948"&gt;https://www.timeshighereducation.com/node/745948&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">033b80fd-668c-5204-b446-3c64e21b9102</guid>
-      <pubDate>Wed, 16 Dec 2026 18:02:50 +0000</pubDate>
-      <category>phd-survival</category>
-      <link>https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/</link>
-      <enclosure url="https://img.36krcdn.com/hsossms/20261108/v2_f2b9b0a8f9fd4488a35000c051d30171@000000@ai_oswg695331oswg2304oswg1728_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🔬 MSL 开源 code-proof：用 Muse Wonder Full 在 Lean 里证明 Apache 补丁，内部 6.2 万行 C++ 翻成 25 万行 Lean 后挖出高危 bug</title>
-      <description>&lt;p&gt;12/14，research.meta.ai 发了一篇 16 分钟长文 &lt;a href="https://research.meta.ai/blog/code-proof-for-everybody"&gt;Code Proof For Everybody&lt;/a&gt;，署名 MSL。作者名单第一位是 Peter O'Hearn：分离逻辑（Separation Logic）的奠基人之一，2013 年随 Monoidics 被收购进入 Facebook，后来做出了静态分析器 Infer。同列的还有 Mark Harman、David Pichardie（参与过基于 CompCert 的验证静态分析器 Verasco）、Azalea Raad 等十余人。换句话说，这是 Meta 形式化方法老兵和 MSL 模型的一次合体，交付物是三个开源仓库：&lt;strong&gt;Leanified Hoare Logic（LHL）&lt;/strong&gt;、C 语言验证器 ProofCert，以及打包好的 agent 技能 code-proof；技术报告挂在 arXiv 2612.19763。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://research.meta.ai/articles/code-proof-for-everybody/images/hoare-triple-diagram-light-v4.webp" alt="Hoare 三元组示意图：前置条件、代码、后置条件" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;LHL 的规格就是 Hoare 三元组 {P} C {Q}（图源：Meta research 博客）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;LHL 本身刻意做得很小。它把 Hoare 1969 年的公理化程序逻辑深嵌入（deep embedding）到 Lean 里：while 循环、赋值、数组被表示成 Lean 项，状态是变量到值的映射，条件是状态集合，再用 Lean 写一套操作语义。一个三元组的含义是"所有能终止的执行，只要开头满足前置条件，结尾就满足后置条件，而且中途没有运行时错误"——标准的部分正确性（Partial Correctness），终止性要另证。&lt;/p&gt;
-
-&lt;p&gt;真正有意思的是 code-proof 里的三种模式，它们对应三种不同的信任来源：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Cert&lt;/strong&gt;：用 ProofCert 在 CompCert 的 C 语义上证明，目前只支持顺序 C，并发在做。已证过 Apache 补丁和其他 CVE 补丁、Karatsuba 乘法、Dijkstra 最短路、堆排序，以及 fastLZ 压缩/解压与参考规格一致且无未定义行为。&lt;/li&gt;
-&lt;li&gt;Flight：对没有完整形式语义的语言（如 C++），让 LLM 现场为这段程序生成语义，再拿编译器一致性测试去校验，号称覆盖 14 种语言，还带变异测试工具 muta-assist 和逐函数对 ARM64 机器码的精化证明。内部"Project Z"约 6.2 万行 C++ 被翻成约 25.2 万行 Lean，找出多个高危 bug（集中在 range 逻辑），并证明了"每个 range 在删除前都已复制给新 owner"，也就是不会出现灾难性数据丢失。&lt;/li&gt;
-&lt;li&gt;Breeze：直接把代码和候选规格一起翻进 LHL，Meta 自己叫它"vibe translation"。用在"Project J"——一个内部 hill-climbing 编码 agent 生成的代码库，第一轮就找出数百个 bug，修 bug 时又引入新 bug；Breeze 找不到问题后再换 Flight 精证。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;门面案例是 Apache。2.4.49 的路径穿越漏洞 CVE-2021-41773 在 2.4.50 被修，但修得不全（CVE-2021-42013），2.4.51 才补上。MSL 用 Muse Code + Muse Wonder Full 对 2.4.51 的请求路径处理代码做证明，Lean 检查通过的定理是：alias 匹配成功时，构造出的路径等于该 alias 配置的目录加一段不含 &lt;code&gt;.&lt;/code&gt; 或 &lt;code&gt;..&lt;/code&gt; 的后缀。这条性质恰好是 2.4.50 那次补丁没守住的东西——补丁能挡住已知 exploit，底层性质却可能仍未成立。但范围要看清：定理只管代码拼出来的路径字符串，符号链接等文件系统解析不在其中。耗时、token 成本、人工投入、引理数量，文章都没给。&lt;/p&gt;
-
-&lt;p&gt;附录还有个反主流的小实验。证明快速排序，直接语义推理用了约 138 万 token，走 Floyd 1967 年以来的验证条件生成（VCGen，Dafny、Verus 都靠它）约 108 万，后者只省约 22%。Meta 的结论是：有了能干活的模型，纯语义推理本身就够用，而 VCGen 一旦离开"顺序、无动态分配、无并发"的舒适区就不那么规范。这是在给"让 agent 直接在语义上做证明"背书，而不是延续 SMT 自动化那条老路。&lt;/p&gt;
-
-&lt;p&gt;放回我们追踪的线索里看。JiTTests 那条线是用 LLM 生成测试来拦回归，能抓到 bug 但给不了"对所有输入成立"的保证；code-proof 是同一批人往上走了一层。Breeze 拿来审 agent 生成的代码库，等于把形式化验证当作编码 agent 的护栏，这和 Muse Code 的产品方向天然契合。11/22 Wang 在 Superintelligence is Arriving 里拿 Lean 版黎曼猜想证明当论据，现在 MSL 自己也把 Lean 当成代码可信度的公共底座。&lt;/p&gt;
-
-&lt;p&gt;我的判断：最值得盯的是 Flight，不是 Apache。seL4、CompCert 的可信度来自人手写并长期审查的语义；Flight 的语义是模型生成、靠采样的一致性测试校验，测试漏掉的语义偏差就会变成证明里的盲区——Meta 自己也承认 Flight 的项目级假设需要费时的人工复核，muta-assist 只是补充，替代不了独立审查。"证明"二字在这里的分量，取决于那层语义有多可信。下一步可看的是：ProofCert 何时支持并发，Flight 的语义错配率有没有公开数字，以及 code-proof 会不会进入 Muse Code 的默认工作流。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://research.meta.ai/blog/code-proof-for-everybody"&gt;https://research.meta.ai/blog/code-proof-for-everybody&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://alphasignal.ai/news/meta-opens-ai-toolkit-that-proves-production-code-can-t-be-hacked"&gt;https://alphasignal.ai/news/meta-opens-ai-toolkit-that-proves-production-code-can-t-be-hacked&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">3550a988-dd43-54e4-b146-2702883a14bb</guid>
-      <pubDate>Wed, 16 Dec 2026 18:03:31 +0000</pubDate>
-      <category>meta-news</category>
-      <link>https://research.meta.ai/blog/code-proof-for-everybody</link>
-      <enclosure url="https://research.meta.ai/articles/code-proof-for-everybody/hero/blog-header-light-v1.webp" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🔬 TorchTitan 上 Vera Rubin：Meta 与 NVIDIA 把 816B MoE 预训练吞吐做到 GB300 基线的 4 倍，一半来自软件，对照并不干净</title>
-      <description>&lt;p&gt;12/10，Meta PyTorch 团队和 NVIDIA 在 PyTorch 博客联合发布了一组 TorchTitan 训练数据：在部署于 Meta 的早期版 Vera Rubin NVL72 机柜上，一个照着 Muse Spark Open 预训练配置搭的 816B MoE 负载，单卡训练吞吐最高达到 GB300 NVL72 初始基线的 4 倍。StorageReview、The Register、CryptoBriefing 随后跟进。NVIDIA AI 与 HPC 框架和库副总裁 Ujval Kapasi 的说法是"these early results are just the start"。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.storagereview.com/wp-content/uploads/2026/12/StorageReview-Vera-Rubin-NVL72-TorchTitan-4x.png" alt="Vera Rubin NVL72 上 TorchTitan 相对 GB300 基线的训练吞吐对比" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;GB300 基线、GB300 优化后与 Vera Rubin 优化后的单卡吞吐（图源：StorageReview）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;先看实验设置。序列长度 32K，每步约 210 万 token；单机柜 64 卡（16 节点 × 4 卡），FSDP2 分片 + 上下文并行 + 专家并行；跑的是 PyTorch 2.16 nightly，取短时运行的稳态吞吐。基线是 GB300 上最初的 MXFP8 TorchTitan 配置。&lt;/p&gt;
-
-&lt;p&gt;4 倍怎么来的？拆开看是两个 2 倍：先在 GB300 上做软件协同优化，吞吐翻倍；再搬到 Vera Rubin 上继续优化，又翻一倍。BF16 在 Vera Rubin 上约 3 倍。用到的手段包括：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;MXFP8 训练：MoE 和部分线性层用低精度，主权重保持 FP32；&lt;/li&gt;
-&lt;li&gt;FlashAttention 4 kernel；&lt;/li&gt;
-&lt;li&gt;Dist-MoE：用 CuTe DSL 写、面向 SM100 及以后架构的无丢弃（dropless）MoE 实现；&lt;/li&gt;
-&lt;li&gt;经 NVLink-C2C 把优化器状态和激活卸载到 CPU 内存，checkpoint 也先暂存在 CPU 内存里。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;kernel 层的微基准更直观。Dist-MoE 每卡 TFLOPs/s，训练 64 卡 BF16 为 2370 vs GB300 的 1295（1.83x），MXFP8 为 3736 vs 2062（1.81x）；推理 16 卡 BF16 1.75x、MXFP8 1.64x、NVFP4 6100 vs 4265（1.43x）。作为参照，NVIDIA 在 MLPerf Inference v6.1 上报的是 Vera Rubin 在 DeepSeek-R1 上最高为 GB300 的 2.5 倍 token 吞吐。&lt;/p&gt;
-
-&lt;p&gt;问题在于对照不干净，而且原文自己列出了大部分保留意见：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;优化后的运行用的是&lt;strong&gt;强制均衡的专家路由&lt;/strong&gt;，基线用的是学习到的路由，这一项贡献了多少没有量化。对一个 256 选 8 的 MoE（11/27 记录的 Spark Open 结构）来说，真实路由的负载不均正是 EP 的主要痛点，强制均衡等于把最难的部分拿掉了；&lt;/li&gt;
-&lt;li&gt;没有"Vera Rubin + 基线软件"这一格，所以后一个 2 倍里硬件和软件各占多少分不出来；&lt;/li&gt;
-&lt;li&gt;没有报 MFU，卸载收益没拆开，checkpoint 隐藏没测，异步 checkpoint 还在待办；&lt;/li&gt;
-&lt;li&gt;只测单机柜，ConnectX-9 / Quantum-X800 这些柜间网络完全没上场，数据加载与存储吞吐也没覆盖；&lt;/li&gt;
-&lt;li&gt;两套 recipe 还在 TorchTitan 的草稿 PR 里，只有部分通用改进进了上游。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;另外，CPU 卸载这一招并非 Vera Rubin 独有。GB300 的 Grace CPU 同样通过 NVLink-C2C 连 GPU，所以真正值得追问的是：卸载在两代平台上各值多少。&lt;/p&gt;
-
-&lt;p&gt;我更看重的是前一个 2 倍。它说明 Meta 自家的 TorchTitan 在 GB300 上，对自家旗舰开放权重模型这种负载，原先留了一半性能在桌上。CryptoBriefing 的跟进稿里有句"PyTorch is better known for being popular than for being fast"，说得刻薄，却点中了 Meta 这一年在 PyTorch 栈上的动作：Helion 写高层 kernel、TLX 抠 Blackwell 最热的 kernel、AutoParallel 自动切分、TorchTPU 和 SGLang megakernel 把 Spark Open 搬上 TPU v7，现在又是 Vera Rubin 首发数据。多硬件路线的每一块都拿 Muse Spark Open 当标尺，开放权重模型在这里兼做了基础设施的公共 benchmark。&lt;/p&gt;
-
-&lt;p&gt;时间点也值得记一笔。Dave Brown 接手 Meta Compute 基础设施的交接期到 2027 Q1；同一篇报道还提到 AMD Helios 机柜已在 Meta 装机测试。下一个看点是 Helios 上的同口径 TorchTitan 数字会不会出来，以及 NVIDIA 是否给出带学习路由、多机柜的端到端结果。没有这两样，"4 倍"更适合当作软件栈进展的信号，而不是 Vera Rubin 的采购依据。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.storagereview.com/news/meta-nvidia-vera-rubin-nvl72-torchtitan-4x-training-throughput-muse-spark-open"&gt;https://www.storagereview.com/news/meta-nvidia-vera-rubin-nvl72-torchtitan-4x-training-throughput-muse-spark-open&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://cryptobriefing.com/meta-nvidia-pytorch-training-speedup-muse/"&gt;https://cryptobriefing.com/meta-nvidia-pytorch-training-speedup-muse/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245"&gt;https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">fe38e741-5d82-5c2d-aad1-28731e7267dd</guid>
-      <pubDate>Wed, 16 Dec 2026 18:03:32 +0000</pubDate>
-      <category>meta-news</category>
-      <link>https://www.storagereview.com/news/meta-nvidia-vera-rubin-nvl72-torchtitan-4x-training-throughput-muse-spark-open</link>
-      <enclosure url="https://www.storagereview.com/wp-content/uploads/2026/12/StorageReview-Vera-Rubin-NVL72-TorchTitan-4x.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🔬 Muse 登陆印度：iOS 与 WhatsApp 先行、UPI 付款、近 20 家本地连接器，Android 要等，对手 agent 两天前刚被 WhatsApp 请走</title>
-      <description>&lt;p&gt;12/16（周三），Muse 在印度上线。Reuters 首发（Investing.com 转载），TNW 同日跟进。这是继 9/8 美国首发之后三个多月，Meta 个人 agent 的又一个大市场，也是迄今人口最多的一个。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://content-media.investing.com/news/moved_LYNXMPEM8S0SY_L.jpg" alt="Meta 标志" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Muse 印度上线首日只有 iOS 和 WhatsApp 两个入口（图源：Reuters / Investing.com）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;先看具体配置：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;入口&lt;/strong&gt;：iOS 应用 + WhatsApp 内置，Android"稍后"，没给日期。印度 Android 份额超过 90%，WhatsApp 在印度有 5 亿多用户——首发实际上就是"WhatsApp 优先"。&lt;/li&gt;
-&lt;li&gt;价格：免费档 + Power 每月 1,599 卢比（约 17 美元）+ Maximum 每月 8,999 卢比（约 98 美元）。美国对应档位是 20 和 100 美元，几乎没有按购买力打折。参照物是 OpenAI：Dots 捆绑在 ChatGPT Plus 里，印度价 1,999 卢比。&lt;/li&gt;
-&lt;li&gt;连接器：近 20 家本地公司。餐饮生鲜 Zomato、Swiggy、Blinkit、JioMart、BigBasket；出行娱乐 MakeMyTrip、Ixigo、Paytm Travel、BookMyShow、District；购物 Tira、Aditya Birla；生活服务 Urban Company、Uber Parcel；健康 cult.fit、Ultrahuman、Practo、Orange Health Labs。全球连接器照旧（Gmail、Google Drive、GitHub、Canva、Asana、Spotify 等）。&lt;/li&gt;
-&lt;li&gt;支付：支持 UPI。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;连接器名单读起来像是印度"超级 app 经济"的缩影：外卖、十分钟送达、票务、上门服务。这和英国首发押零售（M&amp;amp;S、Currys、Ocado）、法国押 Carrefour 和 Fnac 不同，印度版押的是高频、小额、本地履约。UPI 是关键一环——美英靠 Stripe Link、Shop Pay，印度如果还要绑卡，转化会很难看。Forter 的数据显示 Muse 在美国 agent 订单均价 229 美元，印度这些场景的客单价会低一两个数量级，交易抽成的模型在这里能不能跑通，是个实打实的问题。&lt;/p&gt;
-
-&lt;p&gt;时间点不是巧合。两天前（12/14，周一），WhatsApp 对第三方通用 AI 助手的禁令在美国、印度、台湾和亚太大部分市场正式执行，Instinct 当天被移出，Twin 拿到 30 天退出期。TNW 的标题直接是"Meta launches Muse agent in India days after barring rivals from WhatsApp"。在印度，对手前脚离开 WhatsApp，Muse 后脚以内置身份进来，而印度目前没有类似英国 CMA 或欧委会的干预。TNW 稿中也没有提到印度竞争委员会（CCI）有任何动作——CCI 2024 年刚因 WhatsApp 隐私政策对 Meta 罚过 21.3 亿卢比，这件事后续值得看。&lt;/p&gt;
-
-&lt;p&gt;地域版图也需要补记。按 TNW 和 VOCO News 的汇总，欧盟 12/7 之后，Muse 已扩展到巴西、韩国、台湾、香港，以及海湾六国（巴林、科威特、阿曼、卡塔尔、沙特、阿联酋），本栏此前没有记录这些站点。12/2 时我们记下的是 Emergent 转述印度负责人说"2027"，当时就标了低可信，现在看确实不准。&lt;/p&gt;
-
-&lt;p&gt;增长数字口径照旧混乱。Investing.com 称上线两个月北美用户超 2000 万，TNW 沿用"10 月前美加 1000 万人设置"；VOCO 引 TechCrunch 12/10 转述的 Sensor Tower 数据：下载超 3500 万、日活约 690 万，北美等成熟市场增长在放缓。如果日活/下载约 20% 属实，北美放缓之后，Meta 需要新的大市场来撑增长曲线，印度就是最现成的那一个。&lt;/p&gt;
-
-&lt;p&gt;Zuckerberg 对分析师说过，运行成本是全球铺开的瓶颈。印度用户规模巨大、ARPU 低，对算力的要求却和美国用户一样——一次多步 agent 任务的 token 消耗不会因为在班加罗尔就变少。先上 iOS、Android 往后放，我的猜测是在用设备门槛控制早期用量——印度 iPhone 用户少，但付费意愿高得多。下一步可看的：Android 上线日期、印度区训练数据默认开关（报道均未提），以及 CCI 是否对 WhatsApp 第 4.7 段出手。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076"&gt;https://investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://thenextweb.com/news/meta-muse-ai-agent-india-launch-whatsapp"&gt;https://thenextweb.com/news/meta-muse-ai-agent-india-launch-whatsapp&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/219519/"&gt;https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/219519/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">60a4fa68-9169-592c-af44-bc5821765f56</guid>
-      <pubDate>Wed, 16 Dec 2026 18:03:32 +0000</pubDate>
-      <category>meta-news</category>
-      <link>https://investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076</link>
-      <enclosure url="https://content-media.investing.com/news/moved_LYNXMPEM8S0SY_L.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🔬 WhatsApp 第三方 agent 禁令 12/14 在美印台执行，以色列竞争法庭两天后单方叫停：Muse 还没进以色列，Meta 照样被认定可能滥用垄断</title>
-      <description>&lt;p&gt;12/14（周一），WhatsApp Business 条款第 4.7 段——禁止通用 AI 助手把 WhatsApp Business API 当主要分发渠道——在美国、印度、台湾和亚太大部分市场正式执行。两天后的 12/16 上午，以色列耶路撒冷竞争法庭（Competition Tribunal）法官 Dana Cohen-Lekach 在 Meta 尚未答辩、未开庭的情况下，部分批准了以色列竞争管理局（Israel Competition Authority）的紧急申请，禁止 Meta 和 WhatsApp 在以色列切断任何 AI agent。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742952" alt="WhatsApp 与 Meta 相关配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;以色列竞争法庭 12/16 发出单方临时禁令（图源：The Jerusalem Post）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;先说执行这一侧。按 VOCO News 12/14 的报道与 Jfeed 12/11 的报道：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Instinct 12/14 当天被移出 WhatsApp。创始人兼 CEO Noah Shinn 说欧洲、巴西、土耳其用户不受影响，其他地区用户的记忆、已连账户和进行中的任务可以迁走。Instinct 12/9 已在美国经 Google Messages 的 RCS 上线，同时发了 Android 应用、开始 iOS 早期测试，Telegram 和 Signal 上也能用；Shinn 还透露可能对交易抽 20-30% 佣金。&lt;/li&gt;
-&lt;li&gt;Twin 拿到 30 天退出期。CEO Hugo Mercier 在 X 上说："Rather than building a better AI assistant, Meta is trying to kill the competition."&lt;/li&gt;
-&lt;li&gt;Meta 发言人的回应只有一句："general-purpose AI assistants are not permitted to use the WhatsApp Business API." 为什么有些国家豁免，没解释。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;豁免名单其实就是监管地图：欧盟（欧委会 6/9 临时措施，意大利 AGCM 2025 年 12 月更早出手）、巴西、土耳其，加上 12/14 刚发临时令的英国 CMA（详见昨日条目）。以色列是新加入的一个，FourWeekMBA 把它算作第六个对这项政策出手的监管方。&lt;/p&gt;
-
-&lt;p&gt;以色列这一步走得快。管理局周日（12/13）提交紧急申请，周二晚首次审查，周三上午就出裁定。法官援引《经济竞争法》第 29 条和第 29A 条——无理拒绝提供服务、滥用垄断地位——理由是需要"to prevent significant harm to the public and competition in the relevant market"。禁令内容：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;不得断开 AI agent 或干扰其连接；&lt;/li&gt;
-&lt;li&gt;不得施加更不利的使用条款；&lt;/li&gt;
-&lt;li&gt;不得提高使用费；&lt;/li&gt;
-&lt;li&gt;不得采取任何其他妨碍 agent 在以色列运营的步骤。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;管理局另有一项请求因证据不足被驳回，报道没说是哪项。Meta 须在下周一（12/21）前提交书面答辩，Facebook Israel 须在周四前确认已把裁定转交母公司，12/24 在耶路撒冷地区法院开庭。禁令持续到另行通知。&lt;/p&gt;
-
-&lt;p&gt;以色列案有个细节最值得注意：&lt;strong&gt;Muse 尚未在以色列正式上线&lt;/strong&gt;。英国和欧盟案的核心叙事是自我优待（Self-Preferencing）——Muse 内置在 WhatsApp 里、不走 Business Platform，对手却被挡在门外。以色列管理局用的是"拒绝交易 + 垄断地位"，即便 Meta 在当地没有自家 agent 受益，切断第三方本身就构成竞争损害。这个法律框架对 Meta 更不利，因为"我们没有在这里推自己的产品"不再是有效抗辩。&lt;/p&gt;
-
-&lt;p&gt;另一面，印度、美国、台湾执行得干干净净，Muse 在印度 12/16 同日以 WhatsApp 内置身份上线。两种结果的差别完全取决于当地监管是否已经介入，Meta 显然是按辖区逐个守、逐个退。VOCO 还提到 WhatsApp 在试一个实验功能：用户可以用自己的 API key 在应用内接入 agent。如果这条路做成，Meta 可能会以此论证"第三方 agent 仍有入口"，同时把 Business API 这条带营收、带规模的渠道留给自己。&lt;/p&gt;
-
-&lt;p&gt;对第三方 agent 来说，出路已经很清楚：RCS、Telegram、Signal、自有 app，多入口分散风险。Instinct 抢在禁令前一周上 RCS，就是这个逻辑。但 WhatsApp 在印度、巴西、以色列这类市场几乎就是默认通讯层，换渠道意味着重新获客。接下来要看三件事：12/21 Meta 是否把英国加进第 4.7 段豁免国、12/24 以色列庭审是否维持禁令、印度 CCI 会不会成为第七个。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://jpost.com/israel-news/article-918405"&gt;https://jpost.com/israel-news/article-918405&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/219519/"&gt;https://news.vocofm.com/en/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/219519/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.jfeed.com/tech/meta-instinct-whatsapp-israel"&gt;https://www.jfeed.com/tech/meta-instinct-whatsapp-israel&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://fourweekmba.com/ai-israel-is-6th-regulator-to-fight-metas-whatsapp-ai-block/"&gt;https://fourweekmba.com/ai-israel-is-6th-regulator-to-fight-metas-whatsapp-ai-block/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">279b6917-f9b6-5193-b7db-b4f5f6a75e5c</guid>
-      <pubDate>Wed, 16 Dec 2026 18:03:32 +0000</pubDate>
-      <category>meta-news</category>
-      <link>https://jpost.com/israel-news/article-918405</link>
-      <enclosure url="https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742952" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 100 个囚犯各翻一半抽屉，全员找到自己号码才能活命：乱翻的成功率小数点后有 30 个零，换个「顺藤摸瓜」的笨办法却能到 31%，而且这已经是最优解</title>
-      <description>&lt;p&gt;100 个囚犯，每人只能翻 100 个抽屉里的一半，必须所有人都翻到自己的号码才能一起活命。各凭运气的话，全员通过的概率大约是 0.0000000000000000000000000000008。可是只要事先约好一个看起来很笨的规则，成功率能一下子拉到 31% 左右。而且有人证明了：这已经是最好的办法。&lt;/p&gt;
-
-&lt;p&gt;先把规则讲清楚。这是 Philippe Flajolet 和 Robert Sedgewick 教科书里的版本：100 名囚犯编号 1 到 100，房间里有一个带 100 个抽屉的柜子，典狱长把 1 到 100 的号码随机放进抽屉，一个抽屉一个号码。囚犯一个一个进屋，每人可以打开 50 个抽屉，看完要关好、原样离开，出来之后不能和其他人交流。只要有一个人没找到自己的号码，全体处决。开始之前，大家可以商量策略。&lt;/p&gt;
-
-&lt;p&gt;直觉上这根本没法玩。每个人单独找到自己号码的概率是 1/2，100 个人都成功，就是 (1/2)^100，小数点后要数 30 个零。商量又有什么用？每个人进屋时掌握的信息完全一样，怎么协调都改变不了「每人一半机会」这个事实。&lt;/p&gt;
-
-&lt;p&gt;问题恰恰出在「独立」这两个字上。每个人的成功率确实还是 1/2，没法提高，但可以让大家的成败绑在一起：要成功一起成功，要失败一起失败。&lt;/p&gt;
-
-&lt;p&gt;策略是这样的：每个人先打开写着自己编号的那个抽屉。里面的号码是几，下一步就去开几号抽屉。一直这么跟下去，直到找到自己的号码，或者 50 次用完。&lt;/p&gt;
-
-&lt;p&gt;为什么这招管用？把「抽屉编号 → 里面的号码」看成一个映射，100 个号码的随机摆放就是一个随机排列（permutation），而任何排列都能拆成若干个环（cycle）。比方说 1 号抽屉里是 7，7 号里是 5，5 号里是 1，这就是一个长度为 3 的环。从自己编号的抽屉出发一路跟下去，走的必然是包含自己编号的那个环，而环的终点，正好就是装着自己号码的抽屉。所以一个人能不能成功，只取决于他所在的环长度是否不超过 50。&lt;/p&gt;
-
-&lt;p&gt;这样一来，全员存活的条件变成：整个排列里，最长的环不超过 50。100 个元素的随机排列里，出现长度为 l（l &amp;gt; 50）的环的排列恰好有 100!/l 个，而同一个排列里最多只能有一个这么长的环。所以失败的概率是 1/51 + 1/52 + … + 1/100，约等于 0.688。成功率约 &lt;strong&gt;31.18%&lt;/strong&gt;。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/100_prisoners_problem_qtl1.svg/500px-100_prisoners_problem_qtl1.svg.png" alt="一名胸前写着 63 号的囚犯站在一面挂满编号小抽屉的柜子前，几个抽屉已被拉开，露出 60、26、89、67 等号码" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;63 号囚犯面对 100 个抽屉，只能拉开其中 50 个。他该从哪个开始？（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;更奇怪的是，人数增加并不会让这个数字掉下去多少。2n 个囚犯的成功率是 1 −（1/(n+1) + … + 1/(2n)），随 n 增大单调下降，极限是 1 − ln 2，约 30.69%。一千个人、一百万个人，成功率都不会低于 30%。&lt;/p&gt;
-
-&lt;p&gt;一个容易漏掉的细节：每个囚犯失败的概率依然是 1/2，策略并没有改变这一点。它做的是把失败集中起来。只要存在一个长于 50 的环，这个环上的 51 个以上的人会一起失败；没有这样的环，所有人一起过关。好比把一百次抛硬币改成了一次大抛，只是这次硬币偏向坏的一面，大约七成。&lt;/p&gt;
-
-&lt;p&gt;这道题的来历也有意思。2003 年，计算机科学家 Anna Gál 和 Peter Bro Miltersen 在 ICALP 会议论文里提出了一个原型（用红蓝纸条和空盒子，研究数据结构的下界），当时他们以为人数一多，成功率注定趋近于零。奥胡斯大学的同事 Sven Skyum 指出了这个跟随环的思路，两位作者把它留作「读者练习」，那篇论文还拿了最佳论文奖。之后 Peter Winkler 等人把它改写成了囚犯版本。2006 年，Eugene Curtin 和 Max Warshauer 在《Mathematical Intelligencer》上证明：没有任何策略能超过这个成功率。&lt;/p&gt;
-
-&lt;p&gt;典狱长如果偷听到了策略怎么办？他可以故意摆出一个 100 长度的大环，让所有人必死。对策也简单：囚犯事先私下约定一个随机的抽屉重新编号方式，典狱长不知道这个编号，就没办法针对。&lt;/p&gt;
-
-&lt;p&gt;还有一个变体：允许第一个人进屋后把所有抽屉都看一遍，然后交换其中两个抽屉的内容。这时成功率是 100%。任何长于 50 的环，只要在合适的位置交换一次，就能断成两个都不超过 50 的环。一次交换，从三成变成必然。&lt;/p&gt;
-
-&lt;p&gt;这道题现在几乎是程序员面试和数学科普的保留节目，Veritasium 在 2023 年专门拍过一期视频。它好玩的地方在于，你的直觉说「每个人都是独立的一半机会」，这句话本身没错。错在后半句以为「所以全体只能是 (1/2)^100」。概率论里，独立性往往是你选出来的，并不是事情本来如此。&lt;/p&gt;
-
-&lt;p&gt;和本栏之前写过的帕隆多悖论（两个必输的游戏交替玩反而能赢）放在一起看，正好是一对：都是靠改变各次结果之间的相关性，把看似注定的结局掰了回来。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/100_prisoners_problem"&gt;https://en.wikipedia.org/wiki/100_prisoners_problem&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">10efc4fb-55f7-57eb-9eed-08787e1633db</guid>
-      <pubDate>Wed, 16 Dec 2026 18:06:18 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/100_prisoners_problem</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/100_prisoners_problem_qtl1.svg/500px-100_prisoners_problem_qtl1.svg.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 美英两国在太平洋西北角陈兵对峙，起因是一头偷吃土豆的猪：1859 年「猪战争」唯一的阵亡者就是它，最后由德国皇帝裁决了边界</title>
-      <description>&lt;p&gt;1859 年，美国和大英帝国在太平洋西北角对峙了好几个月，岸上 461 名美军守着 14 门炮，海面上五艘英国军舰带着 167 门炮和 2,140 名官兵。这场危机的起因是一头猪，而它最后也成了整场「战争」唯一的死者。&lt;/p&gt;
-
-&lt;p&gt;这个地方叫圣胡安岛（San Juan Island），在今天美国华盛顿州西雅图以北、加拿大温哥华岛东侧。麻烦的根源是 1846 年 6 月签订的《俄勒冈条约》（Oregon Treaty）。条约规定边界沿北纬 49 度一路向西，到海边后改为沿「分隔大陆与温哥华岛的海峡中线」走。问题是，那里有两条海峡：靠温哥华岛一侧的哈罗海峡（Haro Strait）和靠大陆一侧的罗萨里奥海峡（Rosario Strait），圣胡安群岛恰好夹在中间。美国说边界是哈罗海峡，岛归美国；英国说是罗萨里奥海峡，岛归英国。两边都觉得条约站在自己一边。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/The_Pig_War_Map.svg/960px-The_Pig_War_Map.svg.png" alt="圣胡安群岛及周边海域地图，左侧为温哥华岛和维多利亚，右侧为美国大陆，群岛两侧和中间画有几条不同颜色的边界线" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;争议海域：圣胡安群岛（粉色）夹在温哥华岛（左）和美国大陆（右）之间。群岛东侧贴近大陆的红线一带是罗萨里奥海峡，英国主张边界走这里；西侧贴近维多利亚的一带是哈罗海峡，美国主张边界走这里，也是今天实际的国界（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;有争议的地方，最先到的往往是做生意的。英国的哈德逊湾公司（Hudson's Bay Company）1853 年 12 月在岛南端办了贝尔维牧羊场（Belle Vue Sheep Farm），羊群从 1,369 只涨到 4,500 多只。同一时期，华盛顿领地也宣称这些岛归自己管。到 1859 年春天，已有 18 个美国人在公司的牧场上圈地定居，很多是淘金没淘着的人。&lt;/p&gt;
-
-&lt;p&gt;1859 年 6 月 15 日，美国定居者莱曼·卡特勒（Lyman Cutlar）发现一头猪在他的菜园里拱土豆，一枪把它打死了。猪的主人是哈德逊湾公司的牧场经理查尔斯·格里芬（Charles Griffin）。关于赔偿，各方说法不一，流传最广的版本是卡特勒愿意赔 10 美元，格里芬开价 100 美元。英国当局随后扬言要逮捕卡特勒、把美国定居者赶走，定居者转头向美军求援。&lt;/p&gt;
-
-&lt;p&gt;接下来的事情越闹越大。美军俄勒冈军区司令威廉·哈尼准将（William S. Harney）一向反英，他派第九步兵团 D 连上岛，带队的是上尉乔治·皮克特（George E. Pickett），7 月 27 日在格里芬湾登陆。人数有 64 和 66 两种记载。没错，就是后来南北战争葛底斯堡战役里那次著名冲锋的皮克特。&lt;/p&gt;
-
-&lt;p&gt;英国这边，殖民地总督詹姆斯·道格拉斯（James Douglas）派杰弗里·霍恩比上校（Geoffrey Phipps Hornby）率舰前往，旗舰是 31 门炮的蒸汽巡防舰「护民官号」（HMS Tribune），命令是赶走皮克特，最好别开火。美方也在增兵：8 月 10 日，西拉斯·凯西中校（Silas Casey）带着 171 人赶到；到 8 月 31 日，岛上美军已有 461 人、14 门野战炮，外加从「马萨诸塞号」上卸下来的 8 门 32 磅舰炮，筑进了一座土垒。英方到 8 月底则集结了五艘军舰。&lt;/p&gt;
-
-&lt;p&gt;真正踩刹车的，是太平洋舰队司令罗伯特·兰伯特·贝恩斯少将（Robert Lambert Baynes）。他到场后看了看局面，告诉道格拉斯总督，他不会「为了一场关于一头猪的口角，把两个大国卷入战争」。&lt;/p&gt;
-
-&lt;p&gt;华盛顿那边，总统布坎南听说此事也吓了一跳，派出陆军总司令温菲尔德·斯科特（Winfield Scott）去灭火。斯科特从纽约出发，取道巴拿马，走了六周，10 月才到。他通过信使和道格拉斯谈妥：双方各撤增援，只留一个连和一艘军舰。哈尼后来挨了训斥，被调离。&lt;/p&gt;
-
-&lt;p&gt;最妙的是后续安排：联合军事占领（joint military occupation）。1860 年 3 月 21 日，英国皇家海军陆战队在岛北端加里森湾建起「英国营」（English Camp）；美军留在岛南端，叫「美国营」（American Camp）。两支军队在一座小岛上一南一北住了 12 年，一枪没开。&lt;/p&gt;
-
-&lt;p&gt;最后给出裁决的是一位德国皇帝。1871 年英美签订《华盛顿条约》，把这个边界问题交给德意志皇帝威廉一世仲裁。威廉一世组织了一个三人委员会，在日内瓦开了将近一年的会。1872 年 10 月 21 日，委员会裁定：边界走哈罗海峡，圣胡安群岛归美国。同年 11 月 25 日，英国海军陆战队撤出英国营；最后一批美军 1874 年 7 月离开。&lt;/p&gt;
-
-&lt;p&gt;今天两座营地都属于美国国家公园管理局的圣胡安岛国家历史公园（San Juan Island National Historical Park）。英国营那根 80 英尺高的旗杆是英国 1998 年送的，上面挂着英国国旗，公园巡护员每天升降。在没有外交地位的地方，美国政府雇员天天给另一个国家升旗，这样的地方极少。&lt;/p&gt;
-
-&lt;p&gt;这件事讲起来像笑话，但它其实是一次相当成功的危机管理：一边有个想打仗的将军，另一边有个决定不打的海军将领，中间隔着一头死猪。要是贝恩斯少将当年换一个人，北美西海岸的地图可能就不是现在的样子了。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"&gt;https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.historylink.org/File/5037"&gt;https://www.historylink.org/File/5037&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/San_Juan_Island_National_Historical_Park"&gt;https://en.wikipedia.org/wiki/San_Juan_Island_National_Historical_Park&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ca79e919-49d6-55f1-9d12-57d6effb705e</guid>
-      <pubDate>Wed, 16 Dec 2026 18:06:18 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/The_Pig_War_Map.svg/960px-The_Pig_War_Map.svg.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 有一种寄生虫会把鱼的舌头弄死，然后自己趴上去当舌头：缩头鱼虱进门时是雄性，到了鱼嘴里变成雌性，一住就是三年</title>
-      <description>&lt;p&gt;有一种寄生虫，会把鱼的舌头弄死，然后自己趴在原来舌头的位置上，替那条鱼当舌头，一当就是好几年。那条鱼照样吃东西、照样游，好像并不怎么在意嘴里换了个「器官」。&lt;/p&gt;
-
-&lt;p&gt;它叫缩头鱼虱（Cymothoa exigua），英文俗名很直白：tongue-eating louse，「吃舌虱」。它不是昆虫，是等足目（Isopoda）的甲壳动物，和潮湿墙角的鼠妇、深海里的大王具足虫是远亲。雌性体长 8 到 29 毫米，雄性 7.5 到 15 毫米左右，最大也就一寸来长。它主要分布在东太平洋，加利福尼亚湾以南一路到厄瓜多尔的瓜亚基尔湾，水深 2 到 60 米。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/960px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG" alt="一只手捏着一条小鱼，鱼张开的嘴里露出一只等足类寄生虫的头部和步足" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;一条 Lithognathus mormyrus（鲷科鱼类）嘴里的缩头鱼虱类寄生虫。从外面看，就像鱼嘴里长出了一个带腿的舌头（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;它的生活史像一部小型恐怖片。它们从鳃钻进鱼体，进去的时候全是雄性。缩头鱼虱和这个科的很多亲戚一样，是雄性先熟的雌雄同体（protandrous hermaphrodite）：先当雄性，长到大约 10 毫米时变成雌性。也有说法是第二只雄性进入同一条鱼时，先来的那只就会变性。到底是什么触发的，目前还不清楚。&lt;/p&gt;
-
-&lt;p&gt;变成雌性的那只从鳃移到嘴里，用前面几对带钩的步足（pereopod）抓住舌头，切断供血的血管。舌头失去血液，慢慢坏死、萎缩、脱落。然后它用钩爪把自己牢牢固定在舌头残根和口腔底部，正式「上岗」。&lt;/p&gt;
-
-&lt;p&gt;描述这个过程的经典论文是 Richard Brusca 和 Matthew Gilligan 1983 年发表在《Copeia》上的研究，题目就叫《一种寄生性等足类对海鱼（Lutjanus guttatus）的舌头替换》。宿主是斑点玫瑰笛鲷（spotted rose snapper），东太平洋常见的食用鱼。后来的记录显示，它至少能寄生两目四科的 8 种鱼，以笛鲷为主，也有石首鱼、仿石鲈和银汉鱼。&lt;/p&gt;
-
-&lt;p&gt;「替换器官」到底替换到什么程度？这一点要说得谨慎些。科普媒体 IFLScience 称它是已知唯一一种在功能上取代宿主身体结构的动物寄生虫。维基百科的措辞保守得多，只说它被「认为」在功能上替代了舌头。它吃什么也有不同记载：有的说吸鱼的血，有的说吃鱼嘴里的黏液。宿主的状况大体还行，单只寄生时鱼似乎没受多大影响，但 Ruiz-Luna 等人观察到，嘴里有两只以上寄生虫的鱼往往偏瘦。缩头鱼虱在鱼嘴里能活大约三年。&lt;/p&gt;
-
-&lt;p&gt;对吃鱼的人来说，它主要是个惊吓。2005 年，英国一家超市卖出的一条红笛鲷嘴里发现了疑似缩头鱼虱的东西，一度引发「是不是扩散到大西洋了」的猜测，后来认为它是跟着进口鱼从加利福尼亚湾来的，属于孤例。波多黎各也有人在买来的笛鲷里吃出了这种虫，起诉超市说自己中毒，但等足类对人无毒，官司最后撤了。它不会寄生人，被从宿主身上拿下来时可能咬人一口，仅此而已。&lt;/p&gt;
-
-&lt;p&gt;2020 年 8 月，莱斯大学（Rice University）的生物学家 Kory Evans 在把一批隆头鱼（wrasse）的 X 光片数字化时，在一条鱼的嘴里看到一只等足类寄生虫的清晰轮廓，「它实际上已经成了新的舌头」。他把图发到推特上，又让这种生物火了一次。&lt;/p&gt;
-
-&lt;p&gt;缩头鱼虱所在的缩头鱼虱科（Cymothoidae）有 383 种，其中专门寄生在鱼嘴里的约有 100 种，分属 8 个属。它们的分类和宿主专一性至今都没搞清楚。在巴西，研究者 2007 年描述过一种寄生在鱼口腔里的新种 Cymothoa spinipalpa；Parker 和 Booth 2013 年的研究则发现，Cymothoa borbonica 会让大斑鲳鲹（Trachinotus botla）长得更慢。吃舌头这种事，海里不止一个物种在干，缩头鱼虱只是名气最大、做得最彻底的那个。&lt;/p&gt;
-
-&lt;p&gt;说到底，它干的事情在寄生虫里并不罕见：找一个稳定的位置，吸宿主的资源，尽量别把宿主弄死。罕见的是位置选得这么刁钻。舌头没了，宿主还得靠它吃饭，寄生虫占了这个位置，等于把自己变成了宿主生活中离不开的一部分。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cymothoa_exigua"&gt;https://en.wikipedia.org/wiki/Cymothoa_exigua&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.iflscience.com/plants-and-animals/tongue-eating-isopods/"&gt;https://www.iflscience.com/plants-and-animals/tongue-eating-isopods/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.2307/1444352"&gt;https://doi.org/10.2307/1444352&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">967d7856-b868-5bf6-8991-94ddc862aee0</guid>
-      <pubDate>Wed, 16 Dec 2026 18:06:18 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/Cymothoa_exigua</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/960px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 「38 个邻居眼睁睁看着她被杀，没人报警」：撑起「旁观者效应」半个世纪的吉诺维斯案，数字来自警察局长的一顿午饭，《纽约时报》后来自己承认报道有缺陷</title>
-      <description>&lt;p&gt;几乎每本心理学入门教材都讲过这个故事：1964 年纽约一名年轻女子在街头被刺死，38 个邻居在窗口看着，没有一个人报警。它催生了一个心理学术语「旁观者效应」（bystander effect）。问题是，这个故事的关键部分不是真的。连最早报道它的《纽约时报》，后来也承认自己的报道「有缺陷」。&lt;/p&gt;
-
-&lt;p&gt;先说确定发生了的事。1964 年 3 月 13 日凌晨，28 岁的酒吧经理凯蒂·吉诺维斯（Kitty Genovese）下班回家。她大约 3 点 15 分把车停在纽约皇后区丘园（Kew Gardens）的长岛铁路车站停车场，步行回奥斯汀街的公寓。凶手温斯顿·莫斯利（Winston Moseley）在楼前追上她，在背后刺了两刀。邻居罗伯特·莫泽（Robert Mozer）听到喊声，推开窗大喊「放开那个女孩！」，莫斯利跑了。大约十分钟后他又回来，在公寓楼后面的走廊里找到了受伤的吉诺维斯，再次行凶、强奸，还抢走了 49 美元。凌晨 4 点 15 分救护车把她接走，她死在去医院的路上。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Site_of_the_murder_of_Kitty_Genovese_in_alleyway_from_Kew_Gardens_LIRR_station_to_Lefferts_Boulevard.jpg/960px-Site_of_the_murder_of_Kitty_Genovese_in_alleyway_from_Kew_Gardens_LIRR_station_to_Lefferts_Boulevard.jpg" alt="纽约皇后区丘园长岛铁路车站旁的小巷，凯蒂·吉诺维斯遇害地点附近" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;今天的事发地点：丘园长岛铁路车站通往莱弗茨大道的小巷（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;两周后，1964 年 3 月 27 日，《纽约时报》头版刊出记者马丁·甘斯伯格（Martin Gansberg）的报道，标题是《37 人目睹谋杀却没有报警》，正文写的是 38 位「体面、守法的公民」眼睁睁看着凶手在半个多小时里三次行凶，只有一个人在女孩死后才打了电话。还引了一句邻居的话：「我不想惹麻烦。」&lt;/p&gt;
-
-&lt;p&gt;这个数字从哪来？来源是一顿午饭。纽约警察局长迈克尔·墨菲（Michael J. Murphy）和时报都市版主编亚伯·罗森塔尔（A.M. Rosenthal）吃饭时提到了这件事，说「皇后区那个案子够写进书里了」，38 这个数也是他给的。罗森塔尔派人去写，几个月后自己还出了一本书，书名就叫《三十八个证人》（Thirty-Eight Witnesses）。故事迅速成为美国社会冷漠的象征。&lt;/p&gt;
-
-&lt;p&gt;1968 年，心理学家约翰·达利（John Darley）和比布·拉塔内（Bibb Latané）在《人格与社会心理学杂志》上发表了著名实验：被试通过对讲机听到另一个人癫痫发作，他们以为听到的人越多，自己出手帮忙的可能性就越低、反应也越慢。他们把这叫做「责任分散」（diffusion of responsibility）。吉诺维斯案成了这个理论的招牌案例，在教科书里一讲就是几十年。&lt;/p&gt;
-
-&lt;p&gt;可惜，招牌本身是歪的。2007 年，英国心理学家瑞秋·曼宁（Rachel Manning）、马克·莱文（Mark Levine）和艾伦·柯林斯（Alan Collins）在《美国心理学家》（American Psychologist）上发表论文，题目是《吉诺维斯谋杀案与助人社会心理学：38 个证人的寓言》。他们查了法庭档案，结论是：没有证据表明有 38 个证人，没有证据表明证人看到了谋杀过程，也没有证据表明证人什么都没做。他们翻了十本本科社会心理学教材，十本都讲了这个故事，八本说邻居是在窗口看着的。&lt;/p&gt;
-
-&lt;p&gt;真实情况更乱，也更普通。凌晨三点，很多人是被叫声吵醒的，有人以为是醉汉吵架；第一次袭击被莫泽喊停，第二次发生在楼内走廊，从街边窗口根本看不见。助理检察官查尔斯·斯科勒（Charles Skoller）后来说，他们只找到「大约半打」真正看到了事情经过、能用得上的证人。一位当年 15 岁的邻居后来宣誓作证，他父亲当晚打了电话报警。邻居卡尔·罗斯（Karl Ross）确实犹豫过，他先打电话问朋友该怎么办，然后才报的警。&lt;/p&gt;
-
-&lt;p&gt;还有一个人被这个故事完全抹掉了。邻居索菲娅·法拉尔（Sophia Farrar）在第二次袭击后不久找到了奄奄一息的吉诺维斯，把她抱在怀里，低声对她说「救援就要到了」，一直守到救护车赶来。在流传了半个世纪的「38 个冷漠证人」版本里，几乎没人提到她。&lt;/p&gt;
-
-&lt;p&gt;疑点其实很早就有人提过。根据纪录片《目击者》（The Witness, 2015）的内容，1964 年就有记者发现报道和事实对不上，据说甘斯伯格的回应是：「那会毁了这个故事。」这部纪录片的主角是吉诺维斯的弟弟比尔·吉诺维斯（Bill Genovese），他多年一户户去找当年的邻居，想弄清那晚到底发生了什么。2016 年 3 月，莫斯利在狱中去世，终年 81 岁，服刑 52 年。《纽约时报》在讣告里承认，当年的报道严重夸大了证人数量和他们的感知。同年 10 月，报社在原文上加了编者按：后来的报道「对这篇报道的重要内容提出了质疑」。&lt;/p&gt;
-
-&lt;p&gt;那旁观者效应本身还成立吗？实验室里的结果大体还在，但真实世界给了一个不太一样的答案。2019 年，Richard Philpot、Mark Levine 等人在《美国心理学家》上分析了阿姆斯特丹、开普敦和兰卡斯特三座城市的 219 段监控录像（公共场所的冲突），发现 &lt;strong&gt;10 次冲突里有 9 次&lt;/strong&gt;至少有一个旁观者出手，通常还不止一个。而且旁观者越多，受害者得到帮助的概率越高。三座城市之间没有差别，哪怕开普敦市中心通常被认为没那么安全。录像没有声音，「冷静点」「我报警了」这类口头干预都没算进去，真实比例可能更高；另一方面，有批评者认为研究把安抚性的触碰也算作干预，定义偏宽。&lt;/p&gt;
-
-&lt;p&gt;一个被夸大的新闻，养活了一个理论半个世纪，还给几代学生留下了「人都很冷漠」的印象。讽刺的是，研究这件事的心理学家最后得出的结论恰好相反：大多数时候，人是会伸手的。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese"&gt;https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.bps.org.uk/research-digest/truth-behind-story-kitty-genovese-and-bystander-effect"&gt;https://www.bps.org.uk/research-digest/truth-behind-story-kitty-genovese-and-bystander-effect&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://ore.exeter.ac.uk/repository/handle/10871/37604"&gt;https://ore.exeter.ac.uk/repository/handle/10871/37604&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.lancaster.ac.uk/news/bystanders-will-intervene-to-help-victims-of-aggressive-public-disputes"&gt;https://www.lancaster.ac.uk/news/bystanders-will-intervene-to-help-victims-of-aggressive-public-disputes&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">02c44d72-512e-575a-8a88-87dd78016fde</guid>
-      <pubDate>Wed, 16 Dec 2026 18:06:18 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Site_of_the_murder_of_Kitty_Genovese_in_alleyway_from_Kew_Gardens_LIRR_station_to_Lefferts_Boulevard.jpg/960px-Site_of_the_murder_of_Kitty_Genovese_in_alleyway_from_Kew_Gardens_LIRR_station_to_Lefferts_Boulevard.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 欧洲画家用了两百年的棕色颜料，原料是磨碎的埃及木乃伊：伯恩-琼斯得知真相后给颜料管办了葬礼，伦敦最后一家颜料商 1964 年才因「木乃伊用完了」停产</title>
-      <description>&lt;p&gt;十八、十九世纪的欧洲画家调色板上，有一种好用的棕色颜料，透明度好，适合画阴影和肤色，名字叫「木乃伊棕」（Mummy Brown）。这个名字不是比喻。它的原料就是磨碎的古埃及木乃伊。英国最后一家生产它的颜料商，直到 1964 年才因为「找不到木乃伊了」而停产。&lt;/p&gt;
-
-&lt;p&gt;这件事要从药说起。中世纪到近代早期的欧洲，木乃伊粉（mumia）是药店里的正经药材，外敷内服都有，号称从牙疼到痢疾都能治。哈佛艺术博物馆的研究员说，16 世纪时这门生意相当兴旺。一个药材，变成颜料，中间只隔着一个研钵。&lt;/p&gt;
-
-&lt;p&gt;木乃伊什么时候开始进入画室，说不清楚。一份 1584 年的艺术论著（洛马佐 Lomazzo 的著作）暗示早在 12 世纪就有人这么用；能确认的最早记录是 1712 年，巴黎有家店名叫「À la momie」（木乃伊店），同时卖颜料、清漆和木乃伊粉。到了 18 世纪下半叶它已经很流行，1797 年的一本《颜料汇编》写道，它「是木乃伊的肉，肉最厚的部位最好」。配方大致是把木乃伊的肉与白沥青、没药（myrrh）一起研磨，有时还混入核桃油之类的干性油。用的不只是人，猫的木乃伊也在原料之列，西班牙加那利群岛关切人（Guanche）的木乃伊也被拿来用过。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Martin_Drolling_-_Interior_of_a_Kitchen_-_WGA6678.jpg/500px-Martin_Drolling_-_Interior_of_a_Kitchen_-_WGA6678.jpg" alt="马丁·德罗林 1815 年油画《厨房内景》，暖棕色调的室内场景" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;法国画家马丁·德罗林（Martin Drolling）1815 年的《厨房内景》，一般认为画面大量使用了木乃伊棕（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;画家为什么喜欢它？颜色在焦赭和生赭之间，透明，适合罩染。英国皇家学院画家本杰明·韦斯特（Benjamin West）就拿它做釉色。缺点也明显：耐久性差，单独用容易开裂、褪色，加油调和会好一点。颜料化学家乔治·菲尔德（George Field）1809 年收到画家威廉·比奇爵士（Sir William Beechey）送来的一批货，记下的第一印象是：一股「像大蒜和氨水的浓烈气味」。菲尔德的评价是，这东西不太靠得住。&lt;/p&gt;
-
-&lt;p&gt;被认为用过木乃伊棕的画家有一长串：德拉克洛瓦（Delacroix）、比奇、阿尔玛-塔德玛（Alma-Tadema）、伯恩-琼斯（Burne-Jones），还有前拉斐尔派的不少人，据说这是他们最爱的颜色之一。有人说德拉克洛瓦的《自由引导人民》里也有它。但这些都只是「据说」：要确认一幅画里有没有木乃伊棕，得取样化验，会损坏画作，所以几乎没有哪幅名画真正验过。&lt;/p&gt;
-
-&lt;p&gt;最有名的故事发生在 1881 年前后。英国画家爱德华·伯恩-琼斯一直以为「木乃伊棕」只是个名字，跟木乃伊没关系。有一次，画家阿尔玛-塔德玛说起自己刚在颜料商的作坊里看到一具木乃伊，正等着被磨成颜料。伯恩-琼斯听完立刻冲进画室，拿出他那管木乃伊棕，坚持要当场给它办一个「体面的葬礼」。他的妻子乔治安娜在回忆录里写：「在我们脚边的草地上挖了个洞，大家看着它被放了进去。」当时在场的还有他十几岁的外甥（乔治安娜的姐姐的儿子），后来写出《丛林之书》的鲁德亚德·吉卜林（Rudyard Kipling）。吉卜林在自传里也记下了这一幕：姨父「光天化日之下，手里拿着一管木乃伊棕走了下来」。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tube_of_mummy_brown_in_a_coffin.JPG/960px-Tube_of_mummy_brown_in_a_coffin.JPG" alt="一个粗糙的小木匣里躺着一支锈蚀的旧颜料管，管身贴着一张圆形小标签" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;一管装在小木棺里的木乃伊棕。颜料取自木乃伊，最后自己也进了棺材（图：Wikimedia Commons）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;但这门生意并没有因为一个画家的良心不安就停下。1904 年，伦敦颜料商 C. Roberson 还在《每日邮报》上登广告：「我们需要（一具）木乃伊来制作颜料。」需求一直有，只是原料越来越难弄。1964 年 10 月，《时代》周刊报道 Roberson 终于停产了这种颜料。总经理杰弗里·罗伯森-帕克（Geoffrey Roberson-Park）的原话是：「我们可能还有几条零散的胳膊腿放在什么地方，但已经不够做颜料了。我们几年前就卖掉了最后一具完整的木乃伊。」&lt;/p&gt;
-
-&lt;p&gt;如今在哈佛艺术博物馆的福布斯颜料收藏（Forbes Pigment Collection）里，还陈列着一管 20 世纪初从 Roberson 买来的木乃伊棕。这个收藏有 2,500 多种颜料，这一管大概是其中最让人不舒服的。&lt;/p&gt;
-
-&lt;p&gt;现在的美术用品店里仍然能买到叫「Mummy Brown」的颜料，放心，里面是高岭土、石英、针铁矿和赤铁矿，跟死人没关系了。名字留了下来，配方早已换过。那些挂在博物馆里的十九世纪油画，某一笔深褐色的阴影里到底有没有一点三千年前的埃及人，大多数恐怕永远没人知道了。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mummy_brown"&gt;https://en.wikipedia.org/wiki/Mummy_brown&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://daily.jstor.org/when-artists-painted-with-real-mummies/"&gt;https://daily.jstor.org/when-artists-painted-with-real-mummies/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.smithsonianmag.com/smart-news/ground-mummies-were-once-ingredient-paint-180950350/"&gt;https://www.smithsonianmag.com/smart-news/ground-mummies-were-once-ingredient-paint-180950350/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://harvardartmuseums.org/article/a-pigment-from-the-depths"&gt;https://harvardartmuseums.org/article/a-pigment-from-the-depths&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9484287f-1a88-57a0-af22-ba9fc9c37a67</guid>
-      <pubDate>Wed, 16 Dec 2026 18:06:18 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/Mummy_brown</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tube_of_mummy_brown_in_a_coffin.JPG/960px-Tube_of_mummy_brown_in_a_coffin.JPG" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 元旦起通勤变贵：过桥费 $9，没装 FasTrak 收 $10，Caltrain 和 Muni 也涨</title>
-      <description>&lt;p&gt;新年第一周，湾区好几样出行费用一起涨。趁放假前花十分钟理一下，尤其是还没办 FasTrak 的朋友。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;过桥费（1 月 1 日起）&lt;/strong&gt;：Bay Bridge、San Mateo、Dumbarton、Richmond 等七座州属大桥，小车价格按付款方式分三档：&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;FasTrak：$8.50 → $9.00&lt;/li&gt;&lt;li&gt;车牌账户（License Plate Account）：$8.50 → $9.25&lt;/li&gt;&lt;li&gt;邮寄账单（Invoice）：$8.50 → $10.00&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;以前三种付法一个价，现在收账单的人每次多掏 $1。一周过桥五次，一年下来比 FasTrak 用户多交五十来块，办个 tag 很快回本。拼车半价是 $4.50，工作日早 5–10 点、下午 3–7 点有效，车上要有 3 个人，两人拼车拿不到折扣。后面还会接着涨：FasTrak 价 2028 年 $9.50，2029 年 $10，2030 年 $10.50。&lt;/p&gt;
-&lt;p&gt;金门大桥不归这套管，它每年 7 月调价，现在 FasTrak 是 $10.25。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Caltrain（1 月 1 日起）&lt;/strong&gt;：单区票价不动，还是 $4；每多跨一区多加 $0.25。以 Menlo Park 坐到 SF（三个区）为例：单程 $8.50 → $9.00，day pass $17 → $18，月票 $204 → $216。两区月票是 $150 → $156。青少年票价和停车费不变。&lt;/p&gt;
-&lt;p&gt;还有个容易踩的坑：从 1 月 1 日起，&lt;strong&gt;月票用户每一趟都要 tap on 和 tap off&lt;/strong&gt;。习惯了上车就走的，记得改。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;SF Muni（1 月 4 日起）&lt;/strong&gt;：Clipper 单程优惠取消，成人 $2.85 → $3，和现金同价。一日票 $5.70 → $6，M 月票 $86 → $90，含市内 BART 的 A 月票 $104 → $108。老人和残障人士单程 $1.40 → $1.50。涨得最狠的是缆车，单程 $9 → $12，另外新出一个 $18 的 Cable Car Plus，一天内缆车和 Muni 随便坐。过年带亲戚游 SF，坐两趟以上直接买它。18 岁以下坐普通 Muni 仍然免费。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://thevoicesf.org/wp-content/uploads/2026/11/Muni-Fares-Jan-2027.jpg" alt="SF Muni 车辆" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Muni 新票价 1 月 4 日生效（图：The Voice of San Francisco）&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;建议这周顺手做两件事：查一下车有没有绑 FasTrak，通勤靠 Caltrain 的算算月票还划不划算。一周只去两三天办公室的，单买可能更省。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://mtc.ca.gov/about-mtc/authorities/bay-area-toll-authority/2026-toll-increase-high-occupancy-vehicle-hov-policy-updates"&gt;https://mtc.ca.gov/about-mtc/authorities/bay-area-toll-authority/2026-toll-increase-high-occupancy-vehicle-hov-policy-updates&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.caltrain.com/fares"&gt;https://www.caltrain.com/fares&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://thevoicesf.org/muni-fares-to-increase-starting-jan-4-2027/"&gt;https://thevoicesf.org/muni-fares-to-increase-starting-jan-4-2027/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.sfmta.com/getting-around/muni/fares"&gt;https://www.sfmta.com/getting-around/muni/fares&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.sparknify.com/post/20261208-pay-more-without-a-tag-en"&gt;https://www.sparknify.com/post/20261208-pay-more-without-a-tag-en&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">35908ab0-0286-5b3d-a8af-96b600e424a0</guid>
-      <pubDate>Wed, 16 Dec 2026 18:10:13 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://mtc.ca.gov/about-mtc/authorities/bay-area-toll-authority/2026-toll-increase-high-occupancy-vehicle-hov-policy-updates</link>
-      <enclosure url="https://thevoicesf.org/wp-content/uploads/2026/11/Muni-Fares-Jan-2027.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 元旦去哪儿走走：州立公园 First Day Hikes，Angel Island 和 Half Moon Bay 都有免费带队徒步</title>
-      <description>&lt;p&gt;跨年不想宿醉到下午的话，加州州立公园有个现成的安排：1 月 1 日（周五）的 First Day Hikes。State Parks 12 月 15 日公布，全州 66 个公园有 80 多场带队徒步。湾区附近挑两个好上手的。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Burleigh H. Murray Ranch（Half Moon Bay）&lt;/strong&gt;：上午 10 点到 12 点，讲解员带着沿 Mills Creek 慢走，往返约 2.5 英里，爬升很小，路上讲 19 世纪在这儿种地放牧的几户人家。在 Higgins Canyon Road 旁的停车场集合。免费，欢迎直接来，建议提前登记；下雨取消。这个得开车去。从 Menlo Park 过去走 84 或 92，冬天山路湿滑，留点余量。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Angel Island&lt;/strong&gt;：上午 10:45 到 12:45，Ayala Cove 码头的欢迎牌下集合，节奏很慢，边走边讲岛上的历史和动植物，有土路、不平路面和台阶。徒步免费、不用报名，船票自付。&lt;/p&gt;
-&lt;p&gt;这里有个关键细节：&lt;strong&gt;元旦当天只能从 Tiburon 坐 Angel Island Tiburon Ferry 上岛&lt;/strong&gt;（或自己开船），别跑去 SF 码头干等。建议坐 10:00 那班，回程州立公园推荐 3:20pm 那班，也是最后一班，先到先上。岛上水和厕所有限，带够水和午饭，狗不能上岛（服务犬除外）。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://www.parks.ca.gov/pages/21491/images/first_day_hikes_20261119.jpg" alt="California State Parks First Day Hikes 宣传图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;First Day Hikes 2027（图：California State Parks）&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;San Mateo 海边的 Gray Whale Cove 也在官方点名的场次里，主题是二战时期留下的碉堡，时间我没查到，感兴趣的上官网确认。&lt;/p&gt;
-&lt;p&gt;顺带提个醒：我 12 月 16 日查官网地图的后台数据，看到的条目还标着 “Past Hike (2024)”。在地图上点到某场活动时，先看清年份和状态，别照着旧时间出门。上面两场的具体时间来自 Project SF 12 月 2 日对官方页面的整理，出发前再核一次。&lt;/p&gt;
-&lt;p&gt;今年是强 El Niño 冬天，State Parks 特意提醒：出门前查天气和公园状态，备一个 Plan B；海边离浪和崖边远一点，别背对大海；积水路段不要硬开。穿防水、抓地好的鞋，分层穿衣。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/NewsRelease/1628"&gt;https://www.parks.ca.gov/NewsRelease/1628&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/FirstDayHikes"&gt;https://www.parks.ca.gov/FirstDayHikes&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/?page_id=468"&gt;https://www.parks.ca.gov/?page_id=468&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://projectsf.com/events/first-day-hikes-2027-angel-island-half-moon-bay/"&gt;https://projectsf.com/events/first-day-hikes-2027-angel-island-half-moon-bay/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9c5047b1-2857-5ed1-af9c-7665e83cfdba</guid>
-      <pubDate>Wed, 16 Dec 2026 18:10:13 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://www.parks.ca.gov/NewsRelease/1628</link>
-      <enclosure url="https://www.parks.ca.gov/pages/21491/images/first_day_hikes_20261119.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 San Jose 的 Christmas in the Park 免费开到 1/3：周末还能白坐老电车，Santa 只到平安夜</title>
-      <description>&lt;p&gt;想要节日气氛又不想花 $45 买灯光秀门票，去 downtown San Jose 的 Christmas in the Park。1980 年办起来的老传统，免门票、不用预约，11 月 27 日开到 1 月 3 日，圣诞和元旦当天也开。&lt;/p&gt;
-&lt;p&gt;地点是 Plaza de César Chávez（194 S. Market St），Market Street 上 San Fernando 和 San Carlos 之间。里面有几百棵由本地家庭、学校和商家装饰的圣诞树、老式机械动画展台、Jingle Bell 舞台的学生和社区团体演出，还有吃的和游乐项目（这些另收费）。&lt;/p&gt;&lt;figure&gt;&lt;img src="https://christmasinthepark.com/wp-content/uploads/2026/12/CITP-Homepage-Hero.jpg" alt="San Jose Christmas in the Park" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Plaza de César Chávez 的节日灯饰（图：Christmas in the Park）&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;&lt;strong&gt;开放时间&lt;/strong&gt;：&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;周一到周四：中午 12 点到晚 10 点&lt;/li&gt;&lt;li&gt;周五到周日，以及 12/20–25：中午到晚 11 点&lt;/li&gt;&lt;li&gt;12/31：中午到午夜，现场有 Bluesrockers 演出&lt;/li&gt;&lt;li&gt;1/3 最后一天：中午到晚 11 点&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;带娃的注意，Santa 合影免费（自带手机），只到 12 月 24 日，当天最后一场 6pm 结束，忙的时候可能提前半小时截队。12/20 上午是宠物日，可以带毛孩子跟 Santa 拍照，官网两个页面写的起始时间差半小时，10:30 到最稳妥。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;彩蛋是 VTA 的历史电车&lt;/strong&gt;：免费，在 Civic Center 和 Convention Center 两站之间跑，本季剩下的日子是 12/19、20、26、27，下午 2 点到 9 点，大约一小时一班。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;怎么去&lt;/strong&gt;：VTA 轻轨 Blue、Green 线到 Paseo de San Antonio 或 Convention Center 站都近；从 Peninsula 来可以坐 Caltrain 到 Diridon 再转。开车的话，部分 ParkSJ 车库平时前 90 分钟免费，但遇到活动价或预付时不适用，进库前看清牌子。往年的 Blinky's 车览灯光今年暂停，别白跑。&lt;/p&gt;
-&lt;p&gt;我的建议是工作日傍晚去，天刚黑灯全亮。周末想坐电车就早点到，逛完顺路去 San Pedro Square 吃晚饭。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://christmasinthepark.com/events/downtown-park/"&gt;https://christmasinthepark.com/events/downtown-park/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://christmasinthepark.com/programs/santa-visits/"&gt;https://christmasinthepark.com/programs/santa-visits/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://christmasinthepark.com/visitor-info/directions-parking/"&gt;https://christmasinthepark.com/visitor-info/directions-parking/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.vta.org/blog/vtas-historic-trolley-returns-december"&gt;https://www.vta.org/blog/vtas-historic-trolley-returns-december&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">1a7047a3-87e0-592c-8c02-6a042983fd45</guid>
-      <pubDate>Wed, 16 Dec 2026 18:10:13 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://christmasinthepark.com/events/downtown-park/</link>
-      <enclosure url="https://christmasinthepark.com/wp-content/uploads/2026/12/CITP-Homepage-Hero.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎮 GTA VI 发售四周：三个补丁修了什么、30 帧依旧没动，Kotaku 称 GTA 6 Online 最早 2027 年夏天</title>
-      <description>&lt;figure&gt;&lt;img src="https://media.gtaboom.com/variants/1920/media/images/18/3d/the-second-gta-6-patch-fixes-the-weather-and-you-can-see-it-on-the-roads-2.jpg" alt="GTA VI 第二个补丁修复雨后路面反光" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;11 月 30 日的第二个补丁修了天气和雨后路面反光。图：GTA BOOM / Rockstar Games&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;《侠盗猎车手 VI》（Grand Theft Auto VI）11 月 19 日上市，到今天快满四周。TGA 年度游戏已经到手，Rockstar 这段时间做的事很朴素：连推三个补丁。顺序是 11 月 23 日的 01.002.002（这个之前写过，修闪退和自动存档），11 月 30 日第二个，12 月 8 日第三个。&lt;/p&gt;
-
-&lt;p&gt;第二个补丁量最大。GTA BOOM 11 月 30 日的报道说，补丁说明列了 10 个类别、100 多条修复（TechPowerUp 等媒体给的数字是 117 条）。PS5 版本号 01.003.000，约 1.18GB；Xbox Series X|S 是 1.0.3.0，约 2.34GB。最显眼的是天气：之前天气会"卡住不动或切换得特别快"，现在变化正常了，雨后地面积水和沥青反光也更稳定。另外修了一批卡进度的问题，比如支线任务卡死、主线任务一直不出现、"Missing Tourists"之后无法切换角色，再加上黑屏、闪退、音画不同步、GPS、通缉等级、BuckMe 利息不到账这些杂项。&lt;/p&gt;
-
-&lt;p&gt;Xbox 玩家留意一条：补丁修了"快速恢复（Quick Resume）后帧率不对"的问题。照 GTA BOOM 引用的说法，这其实把一个能绕过 30 帧上限的漏洞堵上了。&lt;strong&gt;帧率目标依然是 30&lt;/strong&gt;，Rockstar 至今没提过性能模式。&lt;/p&gt;
-
-&lt;p&gt;第三个补丁小得多。Digital Trends 12 月 8 日报道，PS5 版 1.003.001 约 612MB，Xbox 版 1.0.3.1 约 1.77GB，主要修了第三、四章三个主线任务卡关：Fully Catered、Power Play 和 The Cartel Heist，其中 Fully Catered 会重复出现两次、导致没法完成。另外改善了自动存档可靠性，修了热浪扭曲效果、远景 LOD 跳变和多语言文本错误。卡在这三个任务的人，更新后可以接着推了。&lt;/p&gt;
-
-&lt;p&gt;大家更关心的是什么时候能联机。12 月 10 日 Kotaku 援引"熟悉工作室计划的消息人士"报道，GTA 6 的在线模式（GTA 6 Online）大约在本体发售半年后上线，也就是最早 2027 年夏天，三个月前多人部分还处在"深度开发"阶段。Digital Trends 转述时提到两条旁证：罪恶都市里几栋还没完工的豪华公寓挂着"Launching summer"的横幅；2026 年 1 月的法庭文件里出现过"最多 32 人"的多人描述。Rockstar 和 Take-Two 都没确认这个窗口。早些时候一个 Call of Duty 爆料人说 Online 会在 2026 年 12 月上线，到今天为止没有任何兑现的迹象。&lt;/p&gt;
-
-&lt;p&gt;PC 版仍然没有官方日期。12 月 3 日我们写过 Take-Two 下架民间移植仓库、投诉里提到"商业发行"那件事，之后没有新的官方信息。坊间流传的"2027 年 2 月"出自今年 4 月一位爆料人的说法，同样没人证实。&lt;/p&gt;
-
-&lt;p&gt;所以现在入手是什么情况？主机玩家的体验比首发那周稳了不少，三个补丁基本把卡关和天气这两类最影响观感的问题清掉了。冲着联机去的，可以先不急，起码还要等半年。Xbox 上想靠快速恢复解锁高帧率的，那条路已经堵死。PC 玩家就别算日子了，GTA 5 当年主机和 PC 隔了一年半，这次 Rockstar 到现在一句时间表都没给。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.gtaboom.com/the-second-gta-6-patch-fixes-the-weather-and-you-can-see-it-on-the-roads-4798"&gt;https://www.gtaboom.com/the-second-gta-6-patch-fixes-the-weather-and-you-can-see-it-on-the-roads-4798&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs"&gt;https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.digitaltrends.com/gaming/gta-6-online-could-arrive-in-summer-2027-new-report-reveals/"&gt;https://www.digitaltrends.com/gaming/gta-6-online-could-arrive-in-summer-2027-new-report-reveals/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://tech4gamers.com/?p=344426"&gt;https://tech4gamers.com/?p=344426&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">86ee6eac-9814-544d-b894-f58f04623dd0</guid>
-      <pubDate>Wed, 16 Dec 2026 18:11:48 +0000</pubDate>
-      <category>games-new</category>
-      <link>https://www.gtaboom.com/the-second-gta-6-patch-fixes-the-weather-and-you-can-see-it-on-the-roads-4798</link>
-      <enclosure url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Grand-Theft-Auto-GTA-VI-6-Review-Gameplay-Jason-Working-Out.jpg?resize=1200%2C720&amp;ssl=1" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎮 PS Plus 12 月：会免最该领的是《失忆症：地堡》，Extra 档 12 月 15 日加入 TGA 2024 年度游戏《宇宙机器人》</title>
-      <description>&lt;figure&gt;&lt;img src="https://kotaku.com/app/uploads/2026/11/bunker.jpg" alt="Amnesia: The Bunker 游戏画面" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;《失忆症：地堡》被 Kotaku 称为本月三款里"最好的一款"。图：Kotaku / Frictional Games&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;PlayStation Plus 12 月的会免（Essential 档每月游戏）11 月 25 日公布，12 月 1 日上线，领取截止 2027 年 1 月 4 日。三款分别是《托尼·霍克职业滑板 3+4》（Tony Hawk's Pro Skater 3 + 4，PS5/PS4）、《龙珠 超宇宙 2》（Dragon Ball Xenoverse 2，PS5/PS4）和《失忆症：地堡》（Amnesia: The Bunker，仅 PS4 版）。圣诞假期刚好在领取期内，还没点的记得去点一下。&lt;/p&gt;
-
-&lt;p&gt;三款里我最推荐《失忆症：地堡》，Kotaku 的 Ethan Gach 也这么看，说它是这份名单里"真正的冷门，大概也是三款里最好的"。开发商 Frictional Games 做过《失忆症》系列和《SOMA》，这次把玩家扔进一战时期的法军地堡：你扮演士兵 Henri Clément，手里只有一把左轮、一颗子弹和一支要手摇充电的发电机手电。怪物会对你的脚步和噪音做出反应，行为带随机性，每一局都不太一样。它比系列前作更像沉浸式模拟（immersive sim）：资源怎么分、门怎么堵、发电机什么时候加油，都要你自己拿主意。只有 PS4 版不是问题，PS5 向下兼容照样能玩。怕恐怖游戏但又想试试的人，这款的长度和压迫感都算友好。&lt;/p&gt;
-
-&lt;p&gt;《托尼·霍克 3+4》是 2025 年的重制版，Kotaku 的评价是"大体上很出色"。还是经典的两分钟一局，加了新滑手、新场地和招式系统，自定义滑手和自建场地可以第一次带自定义目标分享给朋友。《龙珠 超宇宙 2》则是 2016 年的老游戏，Kotaku 形容它"不太好解释"：本质是一款养成很重的竞技场格斗，玩起来更像网游 RPG，自建角色在 Conton City 里练级、打 PvP 和多人 Raid。龙珠粉会喜欢，其他人试一下就知道合不合胃口。&lt;/p&gt;
-
-&lt;p&gt;Extra 和 Premium 档的游戏目录 12 月 9 日公布，阵容比会免硬。按 Gematsu 的整理，大头是 12 月 15 日上线的《宇宙机器人》（ASTRO BOT），就是拿了 TGA 2024 年度游戏的那部，PS5 独占，50 多个星球，一直没打折到位的可以直接玩了。同批还有《真·三国无双 起源》（Dynasty Warriors: Origins）、《质量效应 传奇版》（Mass Effect Legendary Edition，PS4，含 40 多个 DLC），以及 11 bit studios 的科幻生存《The Alters》（美英 12 月 9 日先上，其他地区 15 日）。偏休闲的有《LEGO Party!》、像素清版动作《MARVEL Cosmic Invasion》和指环王题材的种田游戏《Tales of the Shire》。Premium 的经典目录加了 PS2 原版《瑞奇与叮当》（Ratchet &amp; Clank）和收录 15 款以上历代作品的《Tetris Forever》。&lt;/p&gt;
-
-&lt;p&gt;怎么排？Essential 用户先把《地堡》领了，假期挑个晚上关灯玩。Extra 用户本月就冲《宇宙机器人》，一个月会员钱就能把年度游戏通掉。有时间再碰《The Alters》，它的复制体和道德抉择设计比较新鲜。Sony 照例说明各地区阵容可能有差异，国服和港服以商店页为准。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced"&gt;https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://kotaku.com/playstation-plus-free-games-for-december-2026-include-one-of-the-best-horror-games-in-years-2001000406"&gt;https://kotaku.com/playstation-plus-free-games-for-december-2026-include-one-of-the-best-horror-games-in-years-2001000406&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced"&gt;https://gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">e4c65b37-4519-56e2-a1cd-89bd233653f8</guid>
-      <pubDate>Wed, 16 Dec 2026 18:11:48 +0000</pubDate>
-      <category>games-new</category>
-      <link>https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced</link>
-      <enclosure url="https://kotaku.com/app/uploads/2026/11/bunker.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎮 Game Pass 12 月：BioShock 三部曲赶在 TGA 当天入库，《天外世界 2》晚了 34 天才进 Premium，圣剑传说三作月底离场</title>
-      <description>&lt;figure&gt;&lt;img src="https://images.purexbox.com/a07bebda77056/large.jpg" alt="Xbox Game Pass 12 月阵容" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Game Pass 12 月 2 日至 17 日共有 15 款游戏加入。图：Pure Xbox&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;Xbox 12 月 1 日在 Xbox Wire 公布了今年最后一批 Game Pass 阵容，覆盖 12 月 2 日到 17 日，Pure Xbox 统计共 15 款游戏，外加 12 月 17 日加入的 6 个 Bethesda 老扩展包。这一期没有第一方大作首发，但有两件事值得单拿出来说。&lt;/p&gt;
-
-&lt;p&gt;第一件是时间点很巧的 BioShock 三部曲。12 月 10 日，《生化奇兵 重制版》（BioShock Remastered）、《生化奇兵 2 重制版》和《生化奇兵：无限 完全版》（BioShock Infinite: The Complete Edition）同时进 Ultimate、PC Game Pass 和 Premium，主机和 PC 都有。同一天晚上就是 TGA 2026，我们 12 月 15 日写过，发布会上 BioShock 宣布回归，包括一个 2028 年的重制。没玩过的人现在补课正好：一代的 Rapture 和那句"Would you kindly"至今仍是叙事设计的教科书，《无限》的结局也值得在新作出来前自己体验一遍。三部连着打，正好填满一个圣诞假期。&lt;/p&gt;
-
-&lt;p&gt;第二件是《天外世界 2》（The Outer Worlds 2）终于进了 Premium。它 2025 年 10 月 29 日发售，首发就在 Ultimate 和 PC Game Pass 里，但 14.99 美元一个月的 Premium 档要等到 12 月 2 日。PPC Land 算了一下，一共 399 天，比微软自己给 Premium 定的"第一方游戏一年内加入"多了 34 天，Xbox 没解释为什么晚。现在的价格结构是 Ultimate 29.99、PC Game Pass 16.49、Premium 14.99、Essential 9.99 美元，Essential 用户这批新游戏一个都没有。&lt;/p&gt;
-
-&lt;p&gt;其余值得一提的：12 月 10 日的《Schedule I》是 2025 年 Steam 上的现象级独立模拟经营，Xbox Wire 的周发售列表标的是"Game Preview"，Game Pass 公告里却没标，按抢先体验的预期来玩比较稳妥。12 月 8 日的《The Precinct》是俯视角警察题材开放世界，换个角度玩“警察抓贼”。12 月 15 日加入《Doki Doki Literature Club Plus!》，没被剧透过的人值得一试，越少了解越好。12 月 17 日加入的 Bethesda 扩展包包括《星空》的 Shattered Space、《毁灭战士：永恒》的 The Ancient Gods 两部（这个连 Essential 也有）、《德军总部 2》季票、《掠食》的 Mooncrash，以及《恶灵附身》季票和《狂怒》的两个任务包（后两个仅主机）。Mooncrash 是 roguelike 结构，我个人觉得它比《掠食》本体还耐玩。&lt;/p&gt;
-
-&lt;p&gt;要离开的有 13 款。12 月 15 日已经下架 6 款：A Game About Digging A Hole、Clone Drone in the Danger Zone、For The King II、Lost Records: Bloom &amp; Rage、Monster Sanctuary 和 Symphonia。12 月 31 日还要走 7 款：Brews &amp; Bastards、《最终幻想》（Final Fantasy）、House Flipper、《圣剑传说 玛娜传奇》（Legend of Mana）、Nickelodeon All-Star Brawl 2、《圣剑传说 3 重制版》（Trials of Mana）和《圣剑传说 Visions of Mana》。圣剑系列三款一起离开，正在玩的抓紧，打不完可以趁下架前用会员 8 折买下。&lt;/p&gt;
-
-&lt;p&gt;一句话版本：Ultimate 或 PC Game Pass 用户这个月先玩 BioShock，再拿 Mooncrash 当甜点；只有 Premium 的，《天外世界 2》终于可以开了。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.purexbox.com/news/2026/12/these-12-games-are-coming-to-xbox-game-pass-december-2-17"&gt;https://www.purexbox.com/news/2026/12/these-12-games-are-coming-to-xbox-game-pass-december-2-17&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://ppc.land/the-outer-worlds-2-reaches-game-pass-premium-399-days-after-launch/"&gt;https://ppc.land/the-outer-worlds-2-reaches-game-pass-premium-399-days-after-launch/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.mixvale.com.br/2026/12/02/xbox-game-pass-december-2026-list-new-games-dlc-and-13-exits/"&gt;https://www.mixvale.com.br/2026/12/02/xbox-game-pass-december-2026-list-new-games-dlc-and-13-exits/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9d84c4cc-969c-5fda-9ea4-8e6de3c594a0</guid>
-      <pubDate>Wed, 16 Dec 2026 18:11:48 +0000</pubDate>
-      <category>games-new</category>
-      <link>https://www.purexbox.com/news/2026/12/these-12-games-are-coming-to-xbox-game-pass-december-2-17</link>
-      <enclosure url="https://images.purexbox.com/a07bebda77056/large.jpg" type="image/jpeg" length="0" />
-    </item>
     <item>
       <title>💻 Amazon 开源 Ergo-1.0：1.1T MoE 专攻编程 agent，Bedrock 上 $1/$3、400 tok/s，但 Terminal-Bench 4.0 落后 Kimi K3.1 Pro 17 分</title>
       <description>&lt;p&gt;12 月 1 日 re:Invent 上，Amazon Frontier Model Research（FMR）放出了 &lt;strong&gt;Ergo-1.0&lt;/strong&gt;：一个专门为编程智能体和长程 agent 任务训练的开放权重模型。权重直接挂在 Hugging Face（&lt;code&gt;Amazon-FMR/Ergo&lt;/code&gt;），同时上了 Bedrock 和 Kiro。这是 Amazon 第一次把自家前沿模型做成开放权重，而且一上来就瞄准 agentic coding，而不是通用聊天。&lt;/p&gt;
@@ -1409,119 +617,6 @@ done&lt;/code&gt;&lt;/pre&gt;
       <enclosure url="https://arxiv.org/html/2612.24687v1/method.png" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>📈 NACE 2027 届招聘展望：雇主报的招聘增幅中位数 14%、起薪 +4.2%，但 56% 只是持平，增长最多的五个行业里没有科技</title>
-      <description>&lt;p&gt;NACE（美国全国高校与雇主协会，National Association of Colleges and Employers）11 月 18 日到 30 日陆续发布了 Job Outlook 2027 的结果，这是 2027 届毕业生招聘的第一份雇主侧预期。头条数字：雇主预计对 2027 届的招聘&lt;strong&gt;中位数增长 14%&lt;/strong&gt;，起薪比 2026 届平均高 4.2%；考虑用 AI 替代入门岗的雇主只剩 1%，去年是 11%。约 56% 的雇主认为 2027 届的就业市场"好"到"极好"，去年不到一半。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.naceweb.org/images/default-source/2026/job-outlook-figure-1.jpg" alt="NACE Job Outlook 2027 图 1：雇主对入门级校招的计划，增加 34%、持平 56%、减少 10%" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;NACE Job Outlook 2027 图 1：34% 增加、56% 持平、10% 减少（来源：NACE）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;先看口径，再决定信多少。调查时间是 2026 年 8 月 6 日到 9 月 11 日，共 311 家雇主回应，但招聘增幅只用了其中 150 家（133 家 NACE 会员加 17 家非会员）；另外 161 家是今年第一次通过高校会员渠道拿到的雇主伙伴，只用于其他题目。NACE 原文写的是 "projected median increase in hiring of 14%"，没交代这个中位数是在全部 150 家里算，还是只在给出具体数字的雇主里算。图 1 显示 56% 的雇主打算持平——如果一半以上是零增长，全体中位数很难是 14%。我的理解是，14% 更接近"打算多招的那部分雇主普遍多招一成多"，不是"整个校招市场扩大 14%"。&lt;/p&gt;
-
-&lt;p&gt;第二个限制更要紧：这是全行业调查。新闻稿和两篇解读文章都没给科技、软件或信息行业的数字；"入门级校招增长最多的前五个行业"那张图列的是建筑、杂项制造、工程服务、社会服务、批发贸易，没有一个是科技。所以它回答不了"大厂新人岗位是不是回暖了"。我们这条线之前的证据仍然指向科技行业自身的入口在收窄：Pragmatic Engineer 6 月的数据里，28 家大厂新毕业生占工程招聘从近三成降到约一成；12 月 15 日写过的 Raymond 与 Dillon 工作论文，估计 Copilot 推动采用的公司技术岗招聘下降、集中在初级岗。NACE 的乐观主要来自科技以外的行业。&lt;/p&gt;
-
-&lt;p&gt;对求职真正有用的是 NACE 第一次做的公司规模拆分（500 人以下算小公司，Kevin Gray 11 月 18 日文章）：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;招聘时间&lt;/strong&gt;：大公司近三分之二的全职招聘、近四分之三的实习/co-op 招聘发生在秋季；小公司实习招聘也有三分之二以上在秋季，但全职招聘秋春各半。&lt;/li&gt;
-&lt;li&gt;涨薪：在加薪的公司里，小公司给本科生平均 +5.3%、硕士 +6.3%；大公司本科 +3.6%、硕士 +3.8%。&lt;/li&gt;
-&lt;li&gt;签字费：大公司 51% 提供，小公司 24%。&lt;/li&gt;
-&lt;li&gt;GPA 筛选：整体 27% 的雇主按 GPA 筛人，比例下降主要来自小公司。&lt;/li&gt;
-&lt;li&gt;态度分化：更多大公司认为市场"好"，更多小公司认为"差"；但打算缩招的也更多是大公司。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;怎么用？2027 届秋招没拿到大厂 offer 的，春季不是空窗：小公司有一半全职招聘放在春天，涨幅还更高。这和 Simplify 之前说的"中型公司 12 月到 2 月开窗"方向一致。想找 2027 暑期实习的低年级同学则要清楚，大公司接近四分之三的实习招聘在秋季就做完了，现在投是在抢剩下的部分，同时可以把小公司的实习当成正经选项，而不是备胎。&lt;/p&gt;
-
-&lt;p&gt;AI 替代比例从 11% 掉到 1% 也别读过头。NACE 同时引用 Gartner 的预测，说 30% 因 AI 裁掉的岗位会被重新招回。雇主不觉得自己在"替代"新人，这和 Copilot 论文描述的机制并不冲突：不裁人，只是少招。NACE 页面侧栏还引了 BLS 的数字：2026 年 11 月 20 到 24 岁本科学历者失业率 7.0%，整体失业率 4.0%。&lt;/p&gt;
-
-&lt;p&gt;下一个能核对的节点是 NACE 春季更新（2026 年版在 4 月发布），届时雇主会给出修正后的招聘数字。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027"&gt;https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027"&gt;https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market"&gt;https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">24543a2e-b8cd-5166-84b9-6e007ef2af57</guid>
-      <pubDate>Wed, 16 Dec 2026 18:16:08 +0000</pubDate>
-      <category>career-growth</category>
-      <link>https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027</link>
-      <enclosure url="https://www.naceweb.org/images/default-source/2026/feature/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027-xlarge.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📈 雇主要你会用 AI，却不许你用 AI 求职：NACE 调查中 47% 雇主认为求职用 AI 不可接受，信息行业高达 71%</title>
-      <description>&lt;p&gt;NACE Job Outlook 2027 里有一组数字很拧巴。NACE 研究与公共政策主任 Mary Gatta 11 月 18 日的文章显示：67% 的雇主说入门员工在工作中用 AI，64% 说实习生在用；大公司更高（入门员工 73%、实习生 71%），小公司是 58% 和 53%。计算机与电子制造、管理咨询、制药等行业的受访者 100% 说新人在用。&lt;/p&gt;
-
-&lt;p&gt;可一问到候选人在求职过程中用 AI，&lt;strong&gt;47% 的雇主说不可接受&lt;/strong&gt;，是最大的一组；不到三分之一说可以，另有 20% 多说不确定。行业差异更大：信息行业（information）71% 认为不可接受，政府 76%，杂项专业服务超过 86%。就算在"可以接受"的那三分之一里，允许范围也很窄：查岗位信息、改简历和求职信、准备面试。几乎所有人都认为在面试中或做测评时用 AI 不可接受。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.naceweb.org/images/default-source/2026/feature/employers-want-ai-skills-but-draw-lines-around-ai-use-xlarge.png" alt="NACE 文章配图：Employers Want AI Skills, but Draw Lines Around AI Use" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;NACE：雇主要 AI 技能，但对求职中用 AI 划了线（来源：NACE）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;那雇主到底想要什么样的 AI 能力？近五分之四选了"知道什么时候该用 AI、什么时候不该用"，排第一；三分之二以上提到能增强人工表现的实用技能。Gatta 的结论是 "AI readiness is career readiness"，批判性思维和沟通是用好 AI 的底子。雇主更希望候选人在面试里用具体例子证明 AI 能力，而不是在简历上堆工具名。&lt;/p&gt;
-
-&lt;p&gt;麻烦在于规则不透明。很少有雇主有正式政策，不到四分之一建立了防范措施，比如现场面试、追问、培训员工识别 AI 辅助的申请。NACE 原话："There is no consensus among employers regarding how and when candidates should use AI in the job search." 学生这边，NACE 2026 学生调查里不到一半的应届生说求职时用过 AI。&lt;/p&gt;
-
-&lt;p&gt;放到我们一直在跟的"AI 辅助面试"线上，这组数据是个反向基准。Google 的 Gemini code comprehension 轮、Meta 的 AI 辅助编程轮至今仍是试点；Anthropic 工程经理 Felix Rieseberg 停掉传统编码题，也只是他自己团队的做法。大厂试点抢走了注意力，但在一份覆盖 311 家雇主的样本里，多数雇主仍把面试和测评当禁区。两种信号并存时，默认值应该是"不能用"，除非对方明确说可以。&lt;/p&gt;
-
-&lt;p&gt;几条具体做法：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;每一轮之前问 recruiter 本轮的 AI 政策，最好拿到书面答复。NACE 给学生的建议也是先查每家雇主的 AI 指南。&lt;/li&gt;
-&lt;li&gt;用 AI 改简历、做模拟面试一般没问题；OA 和正式面试里别用，除非明确允许。&lt;/li&gt;
-&lt;li&gt;准备两三个"我用 AI 做了什么、在哪一步没信它"的故事。将近八成雇主看重的是判断何时不用，这比"我会用 Cursor"值钱。Amazon 10 月修订 SDE 准则时说过类似的话：AI 帮不上忙是发现，不是失职。&lt;/li&gt;
-&lt;li&gt;实习期间同理：雇主默认你在工作中用 AI（大公司七成以上）。我的判断是，转正时能拿出手的是产出和判断，而不是用量——这和我们之前跟踪的 Amazon、Mimecast 的考核口径一致。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;局限要说清：这是参与校园招聘的全行业雇主样本，科技公司只占一部分；各行业的样本数文中没给，信息行业的 71% 可能建立在不多的回答上。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use"&gt;https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027"&gt;https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market"&gt;https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">cf2010e5-ba96-52f7-8247-163eb520edba</guid>
-      <pubDate>Wed, 16 Dec 2026 18:16:08 +0000</pubDate>
-      <category>career-growth</category>
-      <link>https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use</link>
-      <enclosure url="https://www.naceweb.org/images/default-source/2026/feature/employers-want-ai-skills-but-draw-lines-around-ai-use-xlarge.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📈 加州 1 月 1 日起要求裁员通知写明 AI 替代：SB 951 生效前，Cisco、LinkedIn、Intel 等年底又在湾区裁了 447 人</title>
-      <description>&lt;p&gt;KQED 12 月 8 日汇总了加州 WARN 通知：年底湾区又有一轮科技裁员，合计 447 人。Cisco 在 Milpitas（61 人）和圣何塞总部（121 人）共 182 人，1 月 19 日生效；Intel 圣克拉拉 57 人（11 月公布）；Crunchbase 旧金山 67 人；LinkedIn 旧金山与圣克拉拉共 70 人；Qualcomm 湾区 62 人（另有圣迭戈 442 人，1 月 12 日生效，不计入 447）；TechCrunch 至少 9 人。报道没列具体岗位，看不出其中多少是工程师。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/CiscoGetty-b6d80b87.jpg" alt="Cisco 园区标识" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Cisco 是这轮湾区 WARN 通知里人数最多的一家（图：KQED / Getty）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;Cisco 最能说明今年的模式。它 5 月已在全球裁掉约 4,000 人，KQED 写道，CEO Chuck Robbins 向投资者解释那轮裁员时归因于激增的 AI 需求；而据 Inc. 报道，这些裁员发生时 Cisco 正处在 15 年来最强的营收增长期。钱和人往 AI 方向挪，不是业务不行。这次湾区 182 人的通知，报道没有单独给出原因。奥克兰的倡导组织 Tech Equity 调查了近 400 名科技从业者，97% 认为裁员"主要反映企业逐利，而非技术必要"，这是立场鲜明的倡导团体样本。各家追踪器对 2026 年科技裁员总数的估计在 16.2 万到 22.4 万之间。&lt;/p&gt;
-
-&lt;p&gt;比这批数字更值得记住的是 1 月 1 日生效的 &lt;strong&gt;SB 951&lt;/strong&gt;。州长 9 月 30 日签署，修改了加州版 WARN 法（Cal-WARN）。据 Littler 律所 10 月 2 日的解读，如果大规模裁员、搬迁或关闭"全部或在很大程度上"（in whole or in substantial part）是 AI 或其他自动化技术替代岗位造成的，通知里必须多写四项：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;因 AI 或自动化导致的裁员人数，以及涉及的职位类别和工作地点；&lt;/li&gt;
-&lt;li&gt;将被自动化的岗位职能；&lt;/li&gt;
-&lt;li&gt;所用 AI 系统或自动化技术的具体类别；&lt;/li&gt;
-&lt;li&gt;通知顶部写明 "This notice is for a technology displacement"。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;其余照旧：适用于过去 12 个月雇过 75 人以上的经营场所，提前 60 天通知，罚则是补发工资福利加最高每天 500 美元的民事罚款。新增的是公开数据：加州就业发展局（EDD）要公布这类通知的摘要和每季度全州"技术替代"汇总，并在 2028 年 1 月 1 日前向州议会报告 AI 对企业招聘的影响，包括要不要对"technological cessation in hiring"（因技术而停止招聘）也做公开通知。&lt;/p&gt;
-
-&lt;p&gt;时间上别搞混。Littler 只写了新规 2027 年 1 月 1 日生效，没有讨论过渡安排。Cisco 那批 1 月 19 日生效，按 60 天提前期推算是今年 11 月就递交了；我的理解是，这类在生效日前递交的通知不会带 AI 标签，真正能看到标注的要等明年新递交的通知。&lt;/p&gt;
-
-&lt;p&gt;漏洞也很明显。"substantial part" 没有定义，"其他自动化技术"同样没有，Littler 指出部分裁员怎么认定、传统自动化和机器人算不算都还悬着。我的判断是，公司有充分动机把裁员说成"重组"或"把资源转向 AI"——Cisco 的说法就是现成模板——而不是"AI 替代了这些岗位"。所以第一年的 EDD 季度汇总很可能偏少，不能当 AI 替代规模的真实估计。法案里更有意思的是 2028 年那份报告：立法者已经意识到 AI 的主要效应可能不是裁员，而是不再招人。Littler 引的定义是某一职位或岗位因 AI 或自动化而永久停止招聘或外包，不管该岗位是否还有人在职。12 月 15 日那篇 Copilot 工作论文（未同行评审，置信区间跨零）给出的估计也是这个方向：总人数没变，初级招聘变少。&lt;/p&gt;
-
-&lt;p&gt;对在湾区找工作或已经在职的人，可以做三件事：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;接 offer 前查一下 EDD 的 WARN 列表，看这家公司过去 12 个月有没有在你要去的办公地点裁员；明年起还能看到是否标了 "technology displacement"。&lt;/li&gt;
-&lt;li&gt;EDD 开始发季度汇总后，看哪些职位类别被申报，它会比公司新闻稿具体得多。&lt;/li&gt;
-&lt;li&gt;如果你团队的日常工作正在被 agent 接手（比如之前写过的 Meta pod 制），别等通知，先往需要人来验证、对齐和对结果负责的那一侧挪。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley"&gt;https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again"&gt;https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">819213f3-53b1-572d-98cb-0fbb75fd139a</guid>
-      <pubDate>Wed, 16 Dec 2026 18:16:08 +0000</pubDate>
-      <category>career-growth</category>
-      <link>https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley</link>
-      <enclosure url="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/CiscoGetty-b6d80b87.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>🏭 Oracle 积压订单环比降 260 亿美元至 6380 亿：新签 Google、Meta 420 亿合同，CFO 称剔除了受远程访问新规影响的合同，单季自由现金流 −244 亿</title>
       <description>&lt;figure&gt;&lt;img src="https://www.srnnews.com/media/2026/12/1797285920521798YAjY8ZcfjN.jpg" alt="Oracle 标志" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Oracle 12 月 14 日盘后发布 FY27 第二财季财报，RPO 首次环比下降（图：Reuters / SRN News）&lt;/figcaption&gt;&lt;/figure&gt;
 
@@ -1734,6 +829,740 @@ done&lt;/code&gt;&lt;/pre&gt;
       <category>mindset-growth</category>
       <link>https://doi.org/10.1037/bul0000352</link>
       <enclosure url="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-019-1466-y/MediaObjects/41586_2019_1466_Fig1_HTML.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>⚽ 巴萨3-0萨拉戈萨：坎塞洛三记助攻，然后一张红牌</title>
+      <description>&lt;p&gt;12月15日国王杯32强，巴萨客场3-0拿下萨拉戈萨，轻松晋级16强。全场的故事其实就一个人：若昂·坎塞洛。上半场他送出三次助攻，下半场一张直红提前离场。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://www.101greatgoals.com/wp-content/uploads/2026/12/3GBJG04-1-1.jpg" alt="萨拉戈萨0-3巴萨比赛画面" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图源：101 Great Goals&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;第7分钟，坎塞洛右路传中，加布里埃尔·热苏斯后点头球破门，门将伊纳基·佩尼亚手碰到球但没能挡住。五分钟左右之后，又是坎塞洛摆脱盯防送出助攻，阿德耶米头球砸进下角。第42分钟任意球开到禁区，热苏斯再度冲顶得手，梅开二度。三个球，三次助攻，全部出自上半场。&lt;/p&gt;
+&lt;p&gt;下半场弗里克在中场休息时换上戈登等人。戈登开场后不久进了一球，但进攻过程中热苏斯越位在先，被判无效。第64分钟前后，萨拉戈萨的亚历山大·萨伊杜头球攻门被乔安·加西亚扑出，这是主队全场最接近破门的时刻。随后坎塞洛因为一个质疑裁判视力的手势被主裁阿莱杭德罗·冈萨雷斯直接红牌罚下（据101 Great Goals描述），大约在第66分钟。有意思的是，十个人的巴萨此后依然控制局面，戈登的射门被佩尼亚扑出，萨拉戈萨补时阶段的一脚打偏。&lt;/p&gt;
+&lt;p&gt;这场比赛对联赛格局没有直接影响：巴萨各项赛事十连胜之后继续保持不败势头，联赛48分领先皇马8分，拉菲尼亚22球仍是西甲头号射手。但坎塞洛这张红牌有点麻烦——国王杯停赛一般只影响杯赛，不过如果足协再追加处罚，周末（12/19）主场对皇家社会的轮换就要重新考虑。&lt;/p&gt;
+&lt;p&gt;皇马这边同一轮要客场挑战第四级别的雷亚尔阿维拉，我没能查到比分，等官方战报后再补。巴萨的下一轮要等1月5-7日的16强抽签。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.101greatgoals.com/football/real-zaragoza-0-3-barcelona-report-result-goals/"&gt;https://www.101greatgoals.com/football/real-zaragoza-0-3-barcelona-report-result-goals/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.flashscore.com/news/barcelona-and-real-betis-cruise-into-the-last-32-of-the-copa-del-rey/2N37RhAc/"&gt;https://www.flashscore.com/news/barcelona-and-real-betis-cruise-into-the-last-32-of-the-copa-del-rey/2N37RhAc/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">e8990c8b-f580-5013-9209-6f2d5bfaaab0</guid>
+      <pubDate>Thu, 17 Dec 2026 12:08:44 +0000</pubDate>
+      <category>soccer</category>
+      <link>https://www.101greatgoals.com/football/real-zaragoza-0-3-barcelona-report-result-goals/</link>
+      <enclosure url="https://www.101greatgoals.com/wp-content/uploads/2026/12/3GBJG04-1-1.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>⚽ 皇马冬窗清单：JJ·加布里埃尔近乎板上钉钉，其余都是烟雾弹？</title>
+      <description>&lt;p&gt;皇马1月很少买人，穆里尼奥也公开说过不想动阵容。但FootballTransfers 12月8日列了五个可能的名字，里面真正接近落地的只有一个。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://static.footballtransfers.com/images/cf/image/upload/e62d5769-4340-479e-7475-4595a752f200/w=1200,h=675,quality=75,fit=cover,format=auto" alt="利物浦中场麦卡利斯特" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;麦卡利斯特：据报是穆里尼奥偏爱的目标之一&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;JJ·加布里埃尔&lt;/strong&gt;，16岁，曼联青训球员。9月他要求曼联注销注册，转会基本是公开的秘密。按规则皇马只需支付约36万欧元培训补偿，但曼联嫌少，并保留法律行动的权利，皇马已和曼联开启正式谈判。文章预计最终会谈出一个更合理的数字，不过没给具体金额。&lt;/p&gt;
+&lt;p&gt;剩下四个都是推测。&lt;strong&gt;麦卡利斯特&lt;/strong&gt;合同到2028年，利物浦先说不续约、后来又给了新合同报价，要是几周内谈不拢才可能放人。多特的&lt;strong&gt;内查&lt;/strong&gt;（Nmecha）有8000万欧元解约金，夏天才能激活，1月几乎不现实。阿贾克斯17岁摩洛哥国脚&lt;strong&gt;瓦扎内&lt;/strong&gt;去年差点来马德里，体检后告吹，现在巴萨也在盯。维拉雷亚尔的&lt;strong&gt;雷纳托·维加&lt;/strong&gt;（Renato Veiga）能踢中卫、左后卫和后腰，葡萄牙国脚24次，更像是防备雅各布·拉蒙（现在科莫）夏天不愿回归的B计划。&lt;/p&gt;
+&lt;p&gt;另一条线：恩德里克据报想走，但不在这份清单里。我的判断是，1月皇马多半只会做一笔青年签约加上几次外租，要补中卫深度的话更可能走借人。穆里尼奥说不买，这话在皇马向来只能信一半。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-january-2027-signings-targets"&gt;https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-january-2027-signings-targets&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">bb64d61d-720c-56a3-b5d1-62d4f99ca356</guid>
+      <pubDate>Thu, 17 Dec 2026 12:08:44 +0000</pubDate>
+      <category>soccer</category>
+      <link>https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/real-madrid-january-2027-signings-targets</link>
+      <enclosure url="https://static.footballtransfers.com/images/cf/image/upload/e62d5769-4340-479e-7475-4595a752f200/w=1200,h=675,quality=75,fit=cover,format=auto" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>⚽ 拉齐奥2-1罗马：扎卡尼点球定德比，五分领跑意甲</title>
+      <description>&lt;p&gt;12月13日的罗马德比，意甲榜首大战。拉齐奥2-1赢下罗马，15轮39分，保持不败，继续领跑。&lt;/p&gt;
+&lt;p&gt;开场很快，诺斯林先让拉齐奥领先，罗马的马伦随后扳平——这位荷兰前锋是意甲头号射手，据榜单已经14球。第73分钟，扎卡尼点球破门，这是全场唯一的决定性时刻。比赛火药味很浓：罗马主帅加斯佩里尼被罚上看台，索莱一脚漂亮的远射被VAR取消。据Analyst统计，拉齐奥是过去十年里第四支前15轮拿到至少39分的球队。&lt;/p&gt;
+&lt;p&gt;榜单上，国际米兰和AC米兰各34分并列其后，罗马33分，但净胜球+27是联赛最佳。拉齐奥赢了德比，等于把追赶者之间拉开了一点空隙。一个提醒：媒体对分差有"五分"和"六分"两种说法，取决于拿谁比；以国米34分计算是五分。&lt;/p&gt;
+&lt;p&gt;场外则不太好看。半岛电视台报道，德比期间出现反犹太横幅和"墨索里尼"的呼喊，意大利足协预计会介入调查。&lt;/p&gt;
+&lt;p&gt;赛季走到三分之一多一点，拉齐奥的不败纪录能撑多久是个问题。意甲争冠这几年很少这么分散——拉齐奥、国米、米兰、罗马四家在6分之内。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.thestar.com.my/sport/football/2026/12/13/soccer-unbeaten-lazio-strike-blow-in-title-race-with-2-1-derby-victory-over-roma"&gt;https://www.thestar.com.my/sport/football/2026/12/13/soccer-unbeaten-lazio-strike-blow-in-title-race-with-2-1-derby-victory-over-roma&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://theanalyst.com/articles/lazio-vs-roma-stats-serie-a-december-2026"&gt;https://theanalyst.com/articles/lazio-vs-roma-stats-serie-a-december-2026&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.aljazeera.com/amp/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby"&gt;https://www.aljazeera.com/amp/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://nriglobe.com/sports/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026/"&gt;https://nriglobe.com/sports/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">8cad160e-28c8-586c-adf6-a91ce395298c</guid>
+      <pubDate>Thu, 17 Dec 2026 12:08:44 +0000</pubDate>
+      <category>soccer</category>
+      <link>https://www.thestar.com.my/sport/football/2026/12/13/soccer-unbeaten-lazio-strike-blow-in-title-race-with-2-1-derby-victory-over-roma</link>
+      <enclosure url="https://apicms.thestar.com.my/uploads/images/2026/12/13/4261018.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>⚽ 欧洲其余联赛圣诞前格局：多特领跑德甲，巴黎领先8分</title>
+      <description>&lt;p&gt;圣诞前最后一个完整周末过去，五大联赛里除了英超（阿森纳领跑）和西甲（巴萨领先皇马8分）之外，剩下三个联赛的榜首图景也出来了。以下数字来自NRI Globe 12月14日汇总，官方积分榜页面当时未更新，数据取自ESPN、Sky Sports等，建议当作参考。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;德甲&lt;/strong&gt;：13轮后多特30分领跑，勒沃库森28分，前四名只差4分，是五大联赛里最紧的争冠战。拜仁净胜球最好（+19），但客场1-3负霍芬海姆，掉到第四。射手榜上勒沃库森的希克13球领先，不莱梅的富尔克鲁格11球。保级方面，沙尔克暂居第16位（附加赛区），领先柏林联合3分。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;法甲&lt;/strong&gt;：14轮后巴黎35分，领先马赛8分（27分）。巴黎2-0巴黎FC，马赛2-1里昂，雷恩4-2摩纳哥。射手榜雷恩的勒保尔12球，马赛的古里11球。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;西甲射手榜&lt;/strong&gt;：拉菲尼亚22球，姆巴佩15球，差7球。皇马40分、巴萨48分的差距，部分就体现在这里：姆巴佩的进球效率不低，但皇马没有第二个稳定火力点。&lt;/p&gt;
+&lt;p&gt;多特这个赛季的状态值得盯着：德甲连续多年是拜仁的单人秀，这次如果12月底前保持领先，1月冬歇后的第一个对手会是检验。法甲不用多说，巴黎8分的缓冲已经是半个冠军。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://nriglobe.com/sports/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026/"&gt;https://nriglobe.com/sports/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">46ac8802-8772-551a-8105-810cd556bc94</guid>
+      <pubDate>Thu, 17 Dec 2026 12:08:45 +0000</pubDate>
+      <category>soccer</category>
+      <link>https://nriglobe.com/sports/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026/</link>
+      <enclosure url="https://nriglobe.com/uploads/payload/la-liga-serie-a-bundesliga-ligue-1-tables-top-scorers-december-2026.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 圣诞周半岛还有哪些灯可看：Eucalyptus Ave、Candy Cane Lane、Filoli 和 12/24-25 的休园安排</title>
+      <description>&lt;p&gt;12/20 之后 Dickens Fair 收摊，Menlo Park 和 Palo Alto 的点灯也早在 12/4 过去了。圣诞周的半岛还剩哪些能去的地方？Palo Alto Online 11 月中旬整理过一份清单，我把仍在营业、而且对住在南湾的人最顺路的几处挑出来，价格和时间都按那份清单写。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://i0.wp.com/www.paloaltoonline.com/wp-content/uploads/2026/11/Filoli-Holiday-Lights-InMenlo-11-20-2022-0194-1-scaled-1.jpeg?fit=2560%2C1707&amp;amp;ssl=1" alt="Filoli 庄园的灯光隧道" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Filoli 的灯光隧道是每年的招牌。图片：Robb Most / Palo Alto Online&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;免费的：看灯和看火车&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Eucalyptus Avenue（San Carlos）&lt;/strong&gt;：整条街的居民自己布置，不是市政府办的活动，每晚都有人来。市政府这几年因为人太多，12/4 到 12/28 把这条街改成单行，另设了临时厕所，溢出停车点在 San Carlos Youth Center（1001 Chestnut St）。别想着直接开进去找车位，停远一点走过去更快。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Candy Cane Lane（Redwood City）&lt;/strong&gt;：Dewey Street 1200 号那一段，彩灯加糖果杖拱门，也是整个 12 月晚上都开，免费。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ernie's Trains（Mountain View）&lt;/strong&gt;：Monta Loma 社区 2387 Adele Ave，Ernie Bianco 接着他父亲的传统，每晚在自家屋里到前院铺五条轨道跑模型火车，周一休息，晚上 6:30–9:00，到 12/26 结束，下雨可能取消。火车每天换，带小孩顺路看一看很合适。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;要花钱的：Filoli 和 CuriOdyssey&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Filoli（86 Cañada Road, Woodside）开到 1/10，每天 10:00–22:00，但 &lt;strong&gt;12/24 和 12/25 休园&lt;/strong&gt;。必须预约，白天票 $40 起，夜场 $45 起。白天有 Thistlewyck（红杉林里的小火车和精灵屋）和一个能摸小牛小羊的农场，晚上是灯光花园。价格不低，想省钱的话白天去，因为白天票便宜 $5，而且能看到农场。&lt;/p&gt;
+&lt;p&gt;CuriOdyssey（1651 Coyote Point Drive, San Mateo）的 IlluminOdyssey 今年十周年，开到 1/24，每天 9:30–16:30，$24.95–$29.95，17 个月以下免费。是互动光学展，彩虹折射、影子舞蹈这类，偏动手玩的科学展，不是拍照打卡型的灯展。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;滑冰&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Palo Alto 的 Winter Lodge（3009 Middlefield Rd）开到 4/11，门票 $20，租冰鞋另加 $8，要提前在网上买票；12/24、12/25 和 1/1 不开。Sunnyvale 的 Cityline Winter Ice Rink 在 Redwood Square（273 S. Murphy St）开到 1/3，$25 一场 60 分钟，含冰鞋。Palo Alto Online 的清单写的是平日 15:00–22:00、周末 12:00 起，并提到 12/19 起时间有调整，出门前先看官网。&lt;/p&gt;
+
+&lt;p&gt;顺带一个周末小众选择：Palo Alto 的 Museum of American Heritage（351 Homer Ave）有 BayLUG 乐高和 L 轨火车的假日展，今年主题是外太空，周末 11:00–15:30，开到 1/9，$4，含博物馆门票。这大概是半岛上最便宜的室内去处。&lt;/p&gt;
+
+&lt;p&gt;最后提醒一句：Dickens Fair 在 Cow Palace 的最后一个周末就是 12/19–20，想去的话只剩这两天。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/ae/news-events/2026/11/19/where-to-find-the-peninsulas-best-holiday-displays-decorations-and-interactive-experiences/"&gt;Palo Alto Online 假日灯饰与互动体验清单（2026-11-19）&lt;/a&gt;；&lt;a href="https://www.paloaltoonline.com/ae/2026/12/02/from-peninsula-tree-lightings-to-winter-festivals-these-community-events-and-outdoor-experiences-are-a-key-part-of-the-holidays/"&gt;Palo Alto Online 点灯与冬季活动（2026-12-02）&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/ae/news-events/2026/11/19/where-to-find-the-peninsulas-best-holiday-displays-decorations-and-interactive-experiences/"&gt;https://www.paloaltoonline.com/ae/news-events/2026/11/19/where-to-find-the-peninsulas-best-holiday-displays-decorations-and-interactive-experiences/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/ae/2026/12/02/from-peninsula-tree-lightings-to-winter-festivals-these-community-events-and-outdoor-experiences-are-a-key-part-of-the-holidays/"&gt;https://www.paloaltoonline.com/ae/2026/12/02/from-peninsula-tree-lightings-to-winter-festivals-these-community-events-and-outdoor-experiences-are-a-key-part-of-the-holidays/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">a78001dc-96da-5463-a4ac-34f074469e65</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:22 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.paloaltoonline.com/ae/news-events/2026/11/19/where-to-find-the-peninsulas-best-holiday-displays-decorations-and-interactive-experiences/</link>
+      <enclosure url="https://i0.wp.com/www.paloaltoonline.com/wp-content/uploads/2026/11/Filoli-Holiday-Lights-InMenlo-11-20-2022-0194-1-scaled-1.jpeg?fit=2560%2C1707&amp;ssl=1" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 Cal Ave 面包店扎堆：Arsicault 推到 2027 Q1，Croissante 待确认，Pineapple King 圣马特奥店 12 月目标</title>
+      <description>&lt;p&gt;Palo Alto 的 California Avenue（本地人叫 Cal Ave）正在变成半岛的面包店一条街，但时间表和今年秋天报道的不一样了。我对照了 9 月和 11 月两篇 Palo Alto Online 的报道，把目前能确认的整理如下。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://www.paloaltoonline.com/wp-content/uploads/2026/11/PA_Ambia-Coffee_Chili-green-onion-e1795112856115.jpg" alt="Ambia Coffee 的辣椒青葱酸种面包" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Ambia Coffee 计划卖的酸种面包之一。图片：Ambia Coffee / Palo Alto Online&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;Arsicault 推迟了。&lt;/strong&gt;旧金山公认最好的可颂之一，之前说今年秋天开 Palo Alto 店，9 月更新后改成 2027 年第一季度，地址 388 Cambridge Ave，在一栋新的混合用途大楼里，不在 Cal Ave 主街上。创始人 Armando Lacayo 是法国人，2015 年开店，菜单走传统路线：巧克力、杏仁、火腿芝士。我之前一直把它记成"秋天开"，这条可以改了：别现在专程跑过去。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Croissante 应该快了，但我没查到开业确认。&lt;/strong&gt;地址是 321 California Ave，原来 Antonio's Nut House 那间 2020 年关门的老酒吧。9 月的预告是 11 月下旬，11 月 19 日的文章还只说"准备开业"。它 2023 年从 Santa Clara 起家，2024 年开了 Los Gatos，特色是立方体可颂和菠菜洋蓟酱 Danish。去之前看一眼它的 Instagram（@croissante_bakery）。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Ambia Coffee：2027 年 5 月或 6 月。&lt;/strong&gt;开在 393 California Ave（原 Hotel California 的位置），创办人 Jessica Torres 在 Terún 做了 14 年，这是她第一次自己开店。卖的是酸种面包（巧克力榛果、番石榴奶油芝士、烤蒜迷迭香、cacio e pepe 等口味，按整条或按片卖），酸种做的饼干、司康和肉桂卷，她说糖量只有一般配方的一半左右。咖啡豆自己烘，1,700 平方英尺，40–50 个座位，她想做的是"第三空间"，嫌现在大多数咖啡店太亮、太冷。以后可能申请啤酒和葡萄酒执照，下午供应奶酪面包拼盘。&lt;/p&gt;
+
+&lt;p&gt;同一篇文章还提到：Backyard Brew 计划年底前重开（9 月的版本是"等许可证下来后两个月"，说法不一致，我不会押年底）；罗曼史主题书店兼咖啡馆 A Novel Affair 预计夏天开。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Pineapple King 圣马特奥店：目标是 12 月，我没找到开业公告。&lt;/strong&gt;这家 2015 年由 Leung 姐妹在旧金山创立的港式烘焙店，2024 年开了 Fremont 分店，新店在 145 E. 3rd Ave（原 Shabuway 的位置）。菠萝包、酥皮蛋挞、鲜煮奶茶是招牌。已经 12/17 了，如果想去，先看 @pineapplekingbakery 有没有宣布开业日。&lt;/p&gt;
+
+&lt;p&gt;顺手一提：同一篇 9 月清单里，Auntea Jenny（上海的果茶品牌，Palo Alto University Ave 328 号）原定 9 月底开，Bonbon Matcha 在 Waverley St 439 号，预计 10 月上中旬。这些我没有逐个核实是否已经营业。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/"&gt;Palo Alto Online：10 家半岛咖啡馆和面包店开业时间（2026-09-15，9-29 更新）&lt;/a&gt;；&lt;a href="https://paloaltoonline.com/palo-alto/2026/11/19/longtime-terun-employee-to-open-ambia-coffee-on-cal-ave-in-palo-alto"&gt;Palo Alto Online：Ambia Coffee（2026-11-19）&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/"&gt;https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://paloaltoonline.com/palo-alto/2026/11/19/longtime-terun-employee-to-open-ambia-coffee-on-cal-ave-in-palo-alto"&gt;https://paloaltoonline.com/palo-alto/2026/11/19/longtime-terun-employee-to-open-ambia-coffee-on-cal-ave-in-palo-alto&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">42d8bbb4-be1e-5c01-a49b-ddd6086a4351</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:22 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/</link>
+      <enclosure url="https://www.paloaltoonline.com/wp-content/uploads/2026/11/PA_Ambia-Coffee_Chili-green-onion-e1795112856115.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 Palo Alto downtown 新开 Sovereign Cocktail Bar：30 个座位，Rose &amp; Crown 老板的第三家酒吧</title>
+      <description>&lt;p&gt;12/15，Palo Alto Online 报道了 downtown Palo Alto 新开的一家鸡尾酒吧：Sovereign Cocktail Bar，地址 541 Emerson St。它其实 11 月下旬就悄悄开了，没做宣传。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://www.paloaltoonline.com/wp-content/uploads/2026/12/PA_Sovereign_DEC2026_02-scaled-e1797375580569.jpg" alt="Sovereign Cocktail Bar 的调酒师正在倒澄清芒果拉西" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Sikandar Syed 在 Sovereign 倒澄清芒果拉西（clarified mango lassi）。图片：Adrienne Mitchel / Palo Alto Online&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;店是兄弟俩 Kasim 和 Sikandar Syed 开的，和 Kasim 自 2006 年经营的英式酒馆 The Rose &amp;amp; Crown 共用一个厨房，两家有一扇员工专用的门相连，但对客人是两个独立入口。名字叫 Sovereign（"主权"），就是为了强调它不是 Rose &amp;amp; Crown 的附属。位置原来是珠宝店 The Goldsmith，装修成深绿色墙面、木格天花板，吊着一盏很大的烛台吊灯，像英式酒馆的调调，大约 30 个座位。Sikandar 说，从申请许可到装修完成花了三年。&lt;/p&gt;
+
+&lt;p&gt;酒单价格：Makes by Seoul Bubble（气泡鸡尾酒，琴酒加烧酒，柑橘和香草味）$18，On the Fly（烧酒和朗姆，草莓葡萄柚）$17，Pom Caribe（海地朗姆、苹果白兰地加暖香料）$18。报道里还提到石榴马天尼和澄清芒果拉西，后者是店里的招牌之一。啤酒和葡萄酒不多，$8–$17，没有生啤。&lt;/p&gt;
+
+&lt;p&gt;吃的偏下酒小食，$5–$20：拼盘、自制薯片配法式洋葱酱、香松（furikake）魔鬼蛋、大虾鸡尾杯、蟹肉卷。要认真吃晚饭的话，旁边就是 Rose &amp;amp; Crown，但这家不是去吃饭的。&lt;/p&gt;
+
+&lt;p&gt;营业时间：周二、周三 16:00–23:00；周四到周六 16:00–24:00；周日 12:00–18:00；周一不开。电话 650-327-7673，Instagram @sovereignbarpa。&lt;/p&gt;
+
+&lt;p&gt;一点背景：Kasim 在 downtown 已经有 Scotty's Bar，这是他在 Palo Alto 的第三家酒吧，之前的 The Tap Room（University Ave）在疫情期间关了，Mountain View 的烧烤威士忌店 QBB 2024 年也关了。兄弟俩都是 Palo Alto 土生土长，现在又搬回来住。想在周中找个不吵、能聊天的地方，30 个座位正合适。周五周六晚上可能要等位，我没查到它接不接受订位。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/"&gt;Palo Alto Online：Sovereign Cocktail Bar opens in downtown Palo Alto（2026-12-15）&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/"&gt;https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">d8d6a996-d771-525e-84c3-a6d9170b60e0</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:22 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.paloaltoonline.com/palo-alto/2026/12/15/sovereign-cocktail-bar-opens-in-downtown-palo-alto/</link>
+      <enclosure url="https://www.paloaltoonline.com/wp-content/uploads/2026/12/PA_Sovereign_DEC2026_02-scaled-e1797375580569.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎮 Steam 十周年大奖：「十年最佳游戏」名人堂，十部历届年度游戏同台对决</title>
+      <description>&lt;p&gt;今天（12 月 17 日）Steam 冬促开始，Steam Awards 的投票也同步开放，到 2027 年 1 月 2 日太平洋时间上午 10 点截止，结果在截止那一刻公布。今年是第十届，Valve 加了一个新奖项：&lt;strong&gt;名人堂（Hall of Fame）&lt;/strong&gt;，让玩家在过去十年的 Steam 年度游戏得主里选出"十年最佳"。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://steamdb.com/assets/editorial/steam-awards-2026-game-of-the-decade/hero.webp" alt="Steam Awards 2026 十年最佳游戏名人堂" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图：SteamDB&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;参赛名单是现成的，按 SteamDB 的整理：2016《GTA V》、2017《巫师 3》、2018《PUBG》（首届设年度游戏奖）、2019《只狼》、2020《荒野大镖客 2》、2021《生化危机 村庄》、2022《艾尔登法环》、2023《博德之门 3》、2024《黑神话：悟空》、2025《空洞骑士：丝之歌》。名人堂不接受提名，由 Valve 直接划定范围，任何未受限的 Steam 账号都能投票。截至 SteamDB 12 月 15 日更新，Valve 还没公布名人堂的最终入围名单，所以实际上是十部全进还是会有筛选，开幕后看一眼投票页就知道。&lt;/p&gt;
+&lt;p&gt;这份名单有意思的地方在于它几乎是 Steam 玩家口味的十年切片。Rockstar（GTA V、RDR2）和 FromSoftware（只狼、艾尔登法环）各占两席，会天然分票，这对其他选手反而是好事。另一端，PUBG 是 2018 年的大热门，如今大概率很难在情怀之外打动人；《巫师 3》和《博德之门 3》这类"RPG 标杆"可能互相抢票。我自己的判断：最终多半是《艾尔登法环》、《博德之门 3》和《巫师 3》三选一，GTA V 靠的是十年累积的巨大用户基数，不能排除黑马。同样，玩家基数大的老游戏，投票人数天然占优。&lt;/p&gt;
+&lt;p&gt;常规奖项方面，今年共 14 个类别。SteamDB 和 KitGuru 提到的有年度游戏、VR 年度游戏、用爱发电（Labor of Love）、最佳掌机游戏、联机更好玩（Better With Friends）、杰出视觉风格、最佳原声、杰出剧情向游戏、"放松一下"（Sit Back and Relax），还有三个回归的趣味类别：再玩五分钟、难以定义、这就是我的工作。完整 14 个类别我没能逐一核实，以 Steam 官方提名页为准。提名 11 月 23 日开放、11 月 30 日截止，今天 UTC 18:00 公布各类别五个入围者。&lt;/p&gt;
+&lt;p&gt;投票不花钱，冬促逛店顺手就能投。如果你最近刚玩完 2026 年的作品，可以留意入围名单里有没有《Big Walk》这类 TGA 刚拿奖的独立游戏，看 Steam 玩家和 TGA 评委的口味差多远。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://steamdb.com/en/steam/steam-awards-2026-game-of-the-decade"&gt;https://steamdb.com/en/steam/steam-awards-2026-game-of-the-decade&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.kitguru.net/gaming/matthew-wilson/steam-awards-2026-adds-hall-of-fame-category-for-former-goty-winners/"&gt;https://www.kitguru.net/gaming/matthew-wilson/steam-awards-2026-adds-hall-of-fame-category-for-former-goty-winners/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://ghacks.net/2026/11/24/steam-awards-2026-nominations-open-with-a-hall-of-fame-vote-for-the-best-game-of-the-decade"&gt;https://ghacks.net/2026/11/24/steam-awards-2026-nominations-open-with-a-hall-of-fame-vote-for-the-best-game-of-the-decade&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6983de23-31c1-5a39-b4ee-b42f90f6bef3</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:27 +0000</pubDate>
+      <category>games-new</category>
+      <link>https://steamdb.com/en/steam/steam-awards-2026-game-of-the-decade</link>
+      <enclosure url="https://steamdb.com/assets/editorial/steam-awards-2026-game-of-the-decade/hero.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎮 《流放之路 2》1.0 上线一周：全平台近 96 万同时在线，但「配得上 1.0 吗」的争论没停</title>
+      <description>&lt;p&gt;跟进 12 月 15 日那篇：《流放之路 2》（Path of Exile 2）12 月 11 日出 1.0 并转为免费，现在有了第一批完整的数据。Grinding Gear Games 披露，12 月 14 日新西兰时间早上 6 点，PC、PS5、Xbox 全平台同时在线达到 &lt;strong&gt;958,000&lt;/strong&gt;。单看 Steam，SteamDB 记录的峰值是 682,105，抢眼的是上一次抢先体验期间的 Steam 记录只有约 578,000。免费加上主机同步，把盘子直接做大了一圈。&lt;/p&gt;
+&lt;p&gt;发售过程并不顺。登录服务一度过载，有玩家卡在登录界面等服务器升级，PS5 沙发合作模式、崩溃和 Mac 版问题也有人反馈。MassivelyOP 有一篇文章专门梳理了 1.0 之后的热修复清单，但那个站点我这边打不开，具体修了什么没法在这里复述，感兴趣的话直接去看原文。&lt;/p&gt;
+&lt;p&gt;真正值得聊的是口碑。一边是官方立场：游戏总监 Jonathan Rogers 在 PCGamesN 的 Gamescom 采访里说，花了一年半才把终局内容做到"我自己觉得满意"的程度，并认为 1.0 就是完整版。IGN 的早期评测也给了正面评价，称 1.0 "已经兑现了它相当大一部分潜力"。另一边是 Notebookcheck 的质疑：好几个计划中的职业、进阶职业（Ascendancy）和武器类型还没到位，把游戏拿出抢先体验显得仓促，继续留在抢先体验也未尝不可。&lt;/p&gt;
+&lt;p&gt;数据上也有点矛盾。Steam 近 30 天评价是"特别好评"（80%，12,029 篇），但那是 12 月 14 日的快照，窗口里大部分评价写于 1.0 之前，换句话说它反映的是老玩家的态度。免费之后涌进来的新玩家怎么看，要等一两周后"近期评价"重新洗牌才有答案。参考 2025 年的 Dawn of the Hunt 更新，Steam 近期评价曾一度掉到"褒贬不一"，GGG 也因此紧急改动平衡，所以即使现在数字漂亮，后续很可能再起波折。&lt;/p&gt;
+&lt;p&gt;要不要现在入坑？它是免费的，唯一成本是时间和硬盘，那就去试。建议先打通战役再看终局，别一上来就被赛季机制劝退；如果你本来就是暗黑类玩家，这一作的构筑自由度和战斗手感，是我个人觉得同类里最厚的。至于有没有"值回 1.0"，我倾向于再观察两周：看看第一轮热修复之后，终局和掉落平衡有没有稳住。&lt;/p&gt;
+&lt;p&gt;后续我会盯两件事：Steam 近期评价的走向，以及 GGG 对缺失职业和武器的更新排期。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://godisageek.com/2026/12/path-of-exile-2-concurrent-players/"&gt;https://godisageek.com/2026/12/path-of-exile-2-concurrent-players/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://80.lv/articles/path-of-exile-2-tops-680-000-steam-players-after-going-free-to-play"&gt;https://80.lv/articles/path-of-exile-2-tops-680-000-steam-players-after-going-free-to-play&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://massivelyop.com/2026/12/14/path-of-exile-2-celebrates-nearly-one-million-concurrent-players-and-details-hotfixes-applied-since-1-0/"&gt;https://massivelyop.com/2026/12/14/path-of-exile-2-celebrates-nearly-one-million-concurrent-players-and-details-hotfixes-applied-since-1-0/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.notebookcheck.net/Path-of-Exile-2-is-going-1-0-but-I-m-still-wondering-where-the-rest-of-the-game-is.1379931.0.html"&gt;https://www.notebookcheck.net/Path-of-Exile-2-is-going-1-0-but-I-m-still-wondering-where-the-rest-of-the-game-is.1379931.0.html&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.pcgamesn.com/path-of-exile-2/interview-gamescom-2026-jonathan-rogers"&gt;https://www.pcgamesn.com/path-of-exile-2/interview-gamescom-2026-jonathan-rogers&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">a350fc9f-4344-51a5-9800-4d368ee0908f</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:27 +0000</pubDate>
+      <category>games-new</category>
+      <link>https://godisageek.com/2026/12/path-of-exile-2-concurrent-players/</link>
+      <enclosure url="https://media.godisageek.com/uploads/path-of-exile-2-desert-lightning-combat-85x85.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📚 推荐信别等到截止前一周:Berkeley 指南里值得工业界求职者抄的几条</title>
+      <description>&lt;p&gt;求职季的推荐信,多数人的处理方式是:投简历前一周发邮件,"老师,我需要您帮忙写一封推荐信,下周五截止"。UC Berkeley 职业中心的研究生指南对这种做法的评价很不留情面:临时通知得到的,是一封"这是个不错的学生"式的通用信。&lt;/p&gt;
+
+&lt;p&gt;这份指南面向的是学术岗位,但里面有几条对工业界求职同样成立。先说数量和长度:一般要三到五封,导师(chair)那封"一到两页是常态",比过去的一两段长得多。你的导师写不出细节,这封信就帮不上你。所以第一条建议是在上市前就约导师谈一次,带上 CV、示例 cover letter、你最好的几篇论文,最好再准备一页备忘录:你的研究在领域里的位置、论文进度(别只写"预计毕业",按章节列完成状态和预计时间)、你打算投哪类岗位。&lt;/p&gt;
+
+&lt;p&gt;第二条,问法。指南建议礼貌地问对方是否"觉得自己足够了解你和你的工作,能写出有效的信"。换成大白话就是给对方一个体面拒绝的出口。被婉拒比收到一封敷衍的信好,因为你还来得及找别人。&lt;/p&gt;
+
+&lt;p&gt;第三条,别只盯着导师。Berkeley 说只有 chair 是必需的,委员会成员通常再要三封左右,同一个委员会里超过两位写信没必要;校外熟悉你工作的学者,份量有时更重。NIH 职业培训办公室的建议类似:选真正了解你的人,而不是名气大的人。如果你有实习,实习导师、manager 往往比隔壁系的大牛更能写出具体的东西。&lt;/p&gt;
+
+&lt;p&gt;然后是工业界的特殊性。工业界对推荐信的重视程度确实和学术岗位不一样。Cheeky Scientist 之类的职业辅导网站甚至主张,公司靠内部推荐(referral)找人,不看推荐信。这是一家商业辅导公司的一面之词,但它指出的方向我同意:推荐信是你的导师愿意为你背书,referral 是有人把你的简历直接送到招聘经理桌上,两件事都得做。一个实用的办法:把"给谁写信"和"谁能内推"列成两张表,看哪个人同时出现在两张表上,先找这个人。&lt;/p&gt;
+
+&lt;p&gt;最后是一个带点苦涩的提醒:Berkeley 指南说多数教授偏好保密信,你可以放弃查看权。放弃之后你就看不到信里写了什么。如果你怀疑有问题,指南的建议是请导师或系里的就业顾问去查你的档案。更好的办法是前面那步:在对方答应之前,先问清楚"您愿意写一封强推荐信吗"。&lt;/p&gt;
+
+&lt;p&gt;来源:UC Berkeley Career Engagement 研究生/博士后推荐信指南;NIH OITE 职业博客;Cheeky Scientist。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.career.berkeley.edu/grad-students-postdocs/academic-job-search/letters-of-recommendation-for-grad-students-postdocs/"&gt;https://www.career.berkeley.edu/grad-students-postdocs/academic-job-search/letters-of-recommendation-for-grad-students-postdocs/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.training.nih.gov/oite-careers-blog/letters-of-recommendation-our-recommendations-for-getting-them"&gt;https://www.training.nih.gov/oite-careers-blog/letters-of-recommendation-our-recommendations-for-getting-them&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://cheekyscientist.com/?p=1334"&gt;https://cheekyscientist.com/?p=1334&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5d42abf9-cba7-5c2d-b2e1-1ec7302b7473</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:50 +0000</pubDate>
+      <category>phd-survival</category>
+      <link>https://www.career.berkeley.edu/grad-students-postdocs/academic-job-search/letters-of-recommendation-for-grad-students-postdocs/</link>
+    </item>
+    <item>
+      <title>💪 同练力量和有氧会长得慢吗：两篇 meta 分析的答案</title>
+      <description>&lt;p&gt;练力量又跑步，肌肉会不会长得慢？这个"干扰效应"（interference effect）的说法流传了四十年，源头是 1980 年 Hickson 的经典实验。最近两篇 Sports Medicine 的 meta 分析把它拆得比较清楚：结论是"大体不用担心，但爆发力有点代价"。&lt;/p&gt;
+
+&lt;p&gt;先看大图。Schumann 等 2022 年的更新版 meta 分析纳入 43 项研究，比较"力量+有氧"和"纯力量"：最大力量差异 SMD -0.06，肌肥大 SMD -0.01，基本等于零。爆发力（explosive strength，比如 RFD、纵跳起速）是例外，SMD -0.28（95% CI -0.48 到 -0.08），确实被拖累了，而且&lt;strong&gt;力量和有氧塞在同一次训练里时拖累更大&lt;/strong&gt;。有氧方式、频率、训练年限、年龄，作者都没发现显著调节作用。&lt;/p&gt;
+
+&lt;p&gt;再看显微镜下。Lundberg 等 2022 年单独做了肌纤维层面的 meta，15 项研究，总体 SMD -0.23（95% CI -0.46 到 -0.00，p=0.050），压线的小负效应。拆开看，I 型纤维 -0.34、II 型 -0.13，都不显著。有意思的是亚组：用跑步做有氧时 I 型纤维 SMD -0.81，换成骑车就看不到。跑步有离心冲击和更大的肌肉损伤，骑车更"干净"，这是一个合理但未经验证的解释。需要提醒：这些研究里很少有用 MRI/CT 测肌肉大小的，纤维活检只取一小块。&lt;/p&gt;
+
+&lt;p&gt;所以对一个同时想长肌肉、又踢球的人，实操上可以这样调：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;目标是肌肥大和最大力量：有氧照做，不必为了"保肌肉"砍掉。&lt;/li&gt;
+&lt;li&gt;需要爆发力（冲刺、起跳、单板的发力）：把力量/爆发力训练和长时间有氧分开，最好隔 6 小时以上或者分在不同天。这个间隔数字来自干扰效应文献的常见建议，不是上面两篇直接测出来的。&lt;/li&gt;
+&lt;li&gt;有氧模式二选一时，想最大化腿部肌纤维增长，骑车比长距离跑更保险；足球本身的跑动当然不用为此放弃。&lt;/li&gt;
+&lt;li&gt;必须同天做：力量在前，有氧在后。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;局限也要说清：我只读到了摘要，没拿到全文，上面的亚组结果样本量都不大；Schumann 摘要里"训练年限无调节作用"和我读到的另一篇分析（训练者下肢力量在同日训练时受影响）并不完全一致，分歧可能来自纳入标准。后者我只看到了二手概述。&lt;/p&gt;
+
+&lt;p&gt;Sources：&lt;a href="https://link.springer.com/article/10.1007/s40279-021-01587-7"&gt;Schumann 等，Sports Med 2022&lt;/a&gt;；&lt;a href="https://link.springer.com/doi/10.1007/s40279-022-01688-x"&gt;Lundberg 等，Sports Med 2022&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://link.springer.com/article/10.1007/s40279-021-01587-7"&gt;https://link.springer.com/article/10.1007/s40279-021-01587-7&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://link.springer.com/doi/10.1007/s40279-022-01688-x"&gt;https://link.springer.com/doi/10.1007/s40279-022-01688-x&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5ff91deb-8d2e-597b-b257-645473f6dfb0</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:51 +0000</pubDate>
+      <category>fitness-science</category>
+      <link>https://link.springer.com/article/10.1007/s40279-021-01587-7</link>
+      <enclosure url="https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40279-021-01587-7/MediaObjects/40279_2021_1587_Fig1_HTML.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>💪 练完喝酒会拖慢肌肉合成吗：唯一的人体数据怎么说</title>
+      <description>&lt;p&gt;训练完和队友喝一杯，算不算毁了今天的训练？目前直接测过肌肉蛋白合成的人体研究只有一项，但它的结果不太好看。&lt;/p&gt;
+
+&lt;p&gt;Parr 等 2014 年发表在 PLoS ONE：8 名有运动习惯的男性，先做一轮抗阻训练再骑车（模拟"同练"），之后随机交叉喝三种东西：只有乳清蛋白、酒精+蛋白、酒精+碳水。在休息时以及运动后 2 小时和 8 小时取肌肉活检。结果是所有条件下肌原纤维蛋白合成（MPS）都比静息高，但&lt;strong&gt;酒精+蛋白比纯蛋白低约 24%，酒精+碳水低约 37%&lt;/strong&gt;。也就是说，就算你同时吃了蛋白，酒精还是压住了合成。运动后 2 小时 mTOR（Ser2448）磷酸化在纯蛋白组更高，血酒精浓度整个恢复期都高于基线。&lt;/p&gt;
+
+&lt;p&gt;我没能读到全文，酒精具体剂量我印象里是相当高的"狂饮"量级（约 1.5 g/kg），这一点未核对，请当作待确认。可以确定的是：这是 8 个人的短期急性研究，测的是合成速率，不是长期肌肉增长。&lt;/p&gt;
+
+&lt;p&gt;另一边，Lakićević 等 2019 的系统综述看的是恢复指标，结论更温和：抗阻训练后饮酒似乎不影响肌酸激酶、心率、乳酸、血糖，力量、功率、肌耐力、酸痛和主观用力感也基本没变。但这篇的总结里同样提到肌肉蛋白合成下降。两篇放一起读，是"功能指标没看出明显变化，合成信号有受损证据"，而且后者来自极少数研究。&lt;/p&gt;
+
+&lt;p&gt;动物实验给了机制支持：电刺激肌肉收缩的模型里，急性酒精中毒让蛋白合成被抑制至少 12 小时，并显著削弱收缩诱发的 mTOR 信号。动物模型不能直接套到人身上。&lt;/p&gt;
+
+&lt;p&gt;所以训练搭档式的建议：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;偶尔小酌，不必焦虑，没有证据显示一两杯会毁掉一次训练。&lt;/li&gt;
+&lt;li&gt;如果要喝，尽量别排在高质量训练日的当晚，尤其是量大的时候。大众媒体转述的说法是超过约 1 g/kg 酒精后负面影响才明显，这是二手信息，不是实验阈值。&lt;/li&gt;
+&lt;li&gt;喝了也别把蛋白当解药，Parr 的数据说明补蛋白只能部分抵消。&lt;/li&gt;
+&lt;li&gt;睡眠本身也会被酒精扰乱，而睡眠限制已经被证明会拖低 MyoPS（见上周关于 Saner 2020 的那篇）。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Sources：&lt;a href="https://pubmed.ncbi.nlm.nih.gov/24533082/"&gt;Parr 等 2014&lt;/a&gt;；&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7739274/"&gt;Lakićević 等，酒精与抗阻训练恢复系统综述&lt;/a&gt;；&lt;a href="https://pubmed.ncbi.nlm.nih.gov/25257868/"&gt;动物电刺激研究&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/24533082/"&gt;https://pubmed.ncbi.nlm.nih.gov/24533082/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7739274/"&gt;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7739274/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/25257868/"&gt;https://pubmed.ncbi.nlm.nih.gov/25257868/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">c8763133-6e35-52b3-bc28-190db53848df</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:53 +0000</pubDate>
+      <category>fitness-science</category>
+      <link>https://pubmed.ncbi.nlm.nih.gov/24533082/</link>
+    </item>
+    <item>
+      <title>💪 泡沫轴：热身有用，恢复和长期表现证据偏弱</title>
+      <description>&lt;p&gt;泡沫轴到底该放在热身里，还是放在训练后当恢复工具？几篇 meta 分析的答案相当一致：它是个不错的热身道具，恢复和长期表现上别指望太多。&lt;/p&gt;
+
+&lt;p&gt;Wiewelhove 等 2019 年的 meta 分析（Frontiers in Physiology）把泡沫轴对表现和恢复的影响总结为"较小，部分可忽略，但在某些场景有意义"，比如提高冲刺表现、柔韧性、减轻肌肉痛。作者的判断是证据更支持把它当热身，而非恢复手段。&lt;/p&gt;
+
+&lt;p&gt;2020 年另一篇系统综述/meta（13 项关节活动度研究）发现 ROM 有大效应，d=0.76（95% CI 0.55-0.98），而且每一项纳入研究方向都是 ROM 增加；对运动诱发肌损伤后的恢复看起来也有帮助，对表现没发现直接好处，也没发现坏处。这点和 2019 年那篇一致：&lt;strong&gt;ROM 提升稳，表现提升不稳&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;p&gt;如果你打算把泡沫轴当长期训练项目，2022 年一篇纳入对照试验的 meta 分析没有发现相对对照组的显著优势（ES -0.294）。2021 年的另一篇 meta 比较了"泡沫轴+拉伸"：整体没有额外表现收益，但顺序有讲究，先滚后拉的组合比单纯拉伸略好（ES -0.17），反过来则看不到。&lt;/p&gt;
+
+&lt;p&gt;所以下次训练可以这样用：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;深蹲或硬拉日，热身时在股四头肌、臀、小腿滚 30-60 秒，再做动态活动度，能让下蹲位置更舒服，不会让力量下降（这一点对"拉伸会削弱力量"的担忧是个好消息）。&lt;/li&gt;
+&lt;li&gt;想提高柔韧性，先滚后做静态拉伸。&lt;/li&gt;
+&lt;li&gt;训练后用它缓解酸痛可以，但别指望它加速增肌或提升下周表现。&lt;/li&gt;
+&lt;li&gt;驼背、骨盆前倾这类体态问题，光靠滚是解决不了的，需要力量训练去改。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;局限：我只看到了摘要和检索摘要，没读全文；"不会让力量下降"是根据综述里没发现负面影响推断，不是我核对过的原句；2020 和 2021 的两篇作者和期刊我没能核实，链接在下面可自行查证。&lt;/p&gt;
+
+&lt;p&gt;Sources：&lt;a href="https://pubmed.ncbi.nlm.nih.gov/31024339/"&gt;Wiewelhove 等 2019&lt;/a&gt;；&lt;a href="https://pubmed.ncbi.nlm.nih.gov/32825976"&gt;2020 泡沫轴 ROM meta&lt;/a&gt;；&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9517147/"&gt;2022 泡沫轴训练 meta&lt;/a&gt;；&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8256518"&gt;2021 泡沫轴+拉伸 meta&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/31024339/"&gt;https://pubmed.ncbi.nlm.nih.gov/31024339/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/32825976"&gt;https://pubmed.ncbi.nlm.nih.gov/32825976&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9517147/"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC9517147/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8256518"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC8256518&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">4b333e23-5cf3-580e-92cd-5c8b51f209ba</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:53 +0000</pubDate>
+      <category>fitness-science</category>
+      <link>https://pubmed.ncbi.nlm.nih.gov/31024339/</link>
+    </item>
+    <item>
+      <title>📱 Philips Evnia 27M2D5901A 首测：5K/165Hz 与 QHD/330Hz 双模，锐利但 QHD 模式发软，£699 的价格不算便宜</title>
+      <description>&lt;p&gt;我们从 11 月就在跟踪的 Philips Evnia 27M2D5901A 终于有了第一篇完整评测。Club386 在 12 月 12 日发布了长文，给了 3.5 分并授予 Approved 徽章。这块屏幕是 27 英寸 Fast IPS，5K（5120×2880）最高 165Hz，超频 180Hz；切到「双模」后降为 QHD（2560×1440）330Hz，超频 350Hz。英国定价 £699。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://www.club386.com/wp-content/uploads/2026/12/philips-evnia-27m2d5901a-review-003.jpg" alt="Philips Evnia 27M2D5901A 外观与支架" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Philips Evnia 27M2D5901A（图：Club386）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;先说好的部分。实测峰值亮度 605 nits，色彩准确度平均 Delta E 1.16（默认设置），覆盖约 99% DCI-P3 和 88% Adobe RGB，还有 sRGB 钳制模式。对 Mac 用户来说，27 寸 5K 正好是 macOS 的原生 2x 缩放分辨率（和 Studio Display 同一像素密度），文字锐度是这块屏的核心卖点。接口也很全：DisplayPort 2.1、两个 HDMI 2.1、一个 96W PD 的 USB-C（带 DP Alt Mode）、内置 KVM，三年质保。&lt;/p&gt;
+&lt;p&gt;问题集中在三处。第一，&lt;strong&gt;QHD 模式偏软&lt;/strong&gt;。双模靠 Philips 的 dual line gate（DLG）方式，一次驱动相邻两行像素来换取刷新率，QHD 输出没有整数缩放，看起来明显比原生 QHD 屏模糊。第二，响应时间不到宣传的 1ms：5K/165Hz 下选 Fast 过驱动，平均 3.5ms、最大 4.7ms；QHD/330Hz 选 Faster，平均 2.6ms、最大 4.5ms。评测认为超频档位对动态清晰度和延迟几乎没有帮助，还可能出现伪影。DisplayPort 能到 180Hz，HDMI 最高 175Hz。第三，HDR 只有 DisplayHDR 400，没有真正的局部调光，实测对比度峰值 1,690:1，HDR 基本是摆设。&lt;/p&gt;
+&lt;p&gt;评测样机还有右下角漏光，色彩均匀性偏差最高到 Delta E 8.3，亮度偏差 5–11%，评测者已联系 Philips，称有回复会更新。单台样机不代表批次，但这个价位值得留意。&lt;/p&gt;
+&lt;p&gt;价格对比是这篇评测里最有意思的部分。同样面板的华硕 ROG Strix 5K XG27JCG 在英国多家零售商标价 £599，而且有可变过驱动，只是没有 KVM 和 USB 显示输出。如果你不需要 KVM，华硕那块更划算；需要一线接笔记本又要日常办公，Philips 才有理由。&lt;/p&gt;
+&lt;p&gt;跟进一下之前的线索：11 月我们记过，这块屏的刷新率各家说法不一（165/180Hz），现在看是 165Hz 标称、180Hz 为超频。Mac 兼容性（5K@165Hz 能否在 macOS 上跑满、DLG 切换在 Mac 上是否可用）这篇评测没有涉及，仍待确认。美国定价和上市时间同样没有。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://www.club386.com/philips-evnia-27m2d5901a-review/"&gt;Club386 评测&lt;/a&gt;；&lt;a href="https://www.notebookcheck.net/Neuer-5K-Gaming-Monitor-startet-mit-180Hz.1448118.0.html"&gt;Notebookcheck 发布报道&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.club386.com/philips-evnia-27m2d5901a-review/"&gt;https://www.club386.com/philips-evnia-27m2d5901a-review/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.notebookcheck.net/Neuer-5K-Gaming-Monitor-startet-mit-180Hz.1448118.0.html"&gt;https://www.notebookcheck.net/Neuer-5K-Gaming-Monitor-startet-mit-180Hz.1448118.0.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">7ed874bb-57c5-592d-8512-954b2f22f449</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:55 +0000</pubDate>
+      <category>tech-products</category>
+      <link>https://www.club386.com/philips-evnia-27m2d5901a-review/</link>
+      <enclosure url="https://www.club386.com/wp-content/uploads/2026/12/philips-evnia-27m2d5901a-review-003.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📱 Gurman：2027 年 Apple Watch 三条产品线可能全面换设计，watchOS 也要重新思考——因为没人在手表上装 App</title>
+      <description>&lt;p&gt;12 月 13 日的 Power On 里，Mark Gurman 抛出一个对 Apple Watch 影响面很大的说法：普通款 Series、Ultra 和 SE 的&lt;strong&gt;完整重新设计&lt;/strong&gt;都是 2027 年的「可能选项」，同时苹果在考虑对 watchOS 做「根本性的重新思考」，方向以健康追踪为中心。（9to5Mac 12/13、iClarified 12/13 转述；我没有读到 Bloomberg 原文。）&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-series-12-band-lineup.jpg?quality=82&amp;strip=all&amp;w=1600" alt="Apple Watch Series 12 表带阵容" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Apple Watch Series 12 阵容（图：9to5Mac）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;先看硬件现状。Series 10（2024）换成了更薄的设计语言，今年的 Series 12 只换了芯片，加了 Siri Recap 和靠改进心率传感器实现的新健康功能，外形没变；Ultra 从 2022 年起就是那个样子，SE 的外观自 2020 年起基本没动（第二代 SE 只是换了塑料后壳）。三条线同时换设计，近几年没有出现过。&lt;/p&gt;
+&lt;p&gt;软件部分的理由说得很直白。Gurman 的原话大意是：人们并不像苹果 2015 年预期的那样，往手表里下载新 App、在 App 之间来回切换。换句话说，十年前的「手腕上的 App Store」这个赌注没有赢。9to5Mac 的作者自己的判断是，未来的 watchOS 可能更偏向「预览信息」而不是「打开 App」，今年那个以 Siri 为中心的 App 网格改版或许就是个铺垫，但具体长什么样没人知道。&lt;/p&gt;
+&lt;p&gt;这条消息有几点要打折扣。一是措辞：Gurman 用的是「可能」「在准备」「在考虑」，不是确定计划。二是来源单一，目前没有第二个独立来源。三是时间有反复：去年 11 月有爆料者称大改版要到 2028 年，今年 6 月 MacRumors 报道过明年会有新的表带系统，Digital Trends 的转述还提到此前有报道给过「再推迟一年」的余地。把这些放在一起，更稳妥的读法是：苹果确实在做大改版，但落在 2027 秋还是 2028，不好说。&lt;/p&gt;
+&lt;p&gt;和这个 feed 里其他线索的联系也值得记一笔。11 月我们记录过 Series 12 的新传感器和 Readiness 评分、12 月 watchOS 27.3 又撤下了 Siri Recap/Live Rewind；一个「健康为中心」的 watchOS，和重做后的 Health 应用、iOS 27.3 的 Longevity/Health Age 是同一个方向。2027 的 iPhone 20 周年款、智能眼镜、M7 MacBook Pro 都排在同一年，Watch 可能是被挤在秋季发布会里的一个。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"&gt;9to5Mac&lt;/a&gt;；&lt;a href="https://www.iclarified.com/104364/apple-watch-series-ultra-and-se-could-all-get-redesigns-in-2027"&gt;iClarified&lt;/a&gt;；&lt;a href="https://www.macrumors.com/2026/06/30/apple-watch-redesign-coming-next-year/"&gt;MacRumors（6/30 旧报道）&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"&gt;https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.iclarified.com/104364/apple-watch-series-ultra-and-se-could-all-get-redesigns-in-2027"&gt;https://www.iclarified.com/104364/apple-watch-series-ultra-and-se-could-all-get-redesigns-in-2027&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">dee19407-6ca4-5686-86dd-8f0febf0e786</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:55 +0000</pubDate>
+      <category>tech-products</category>
+      <link>https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/</link>
+      <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-series-12-band-lineup.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📱 Gurman：iOS 28 要「重新思考」多任务，iPhone Duo 和更大的 Pro 屏幕是主要原因</title>
+      <description>&lt;p&gt;同样出自 12 月 13 日的 Power On：苹果正在为 iOS 28 做一次「多任务重新思考」（multitasking rethink），Gurman 把多任务和 App 切换列为明年 6 月 WWDC 的「压轴功能」（tentpole）之一，目的是「利用硬件变化」。MacRumors 和 9to5Mac 都在当天转述，细节几乎为零：Gurman 没说具体改什么。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&amp;strip=all&amp;w=1600" alt="iPhone Duo 分屏运行提醒事项" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;iPhone Duo 上的分屏（图：9to5Mac）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;所谓「硬件变化」，两家报道点了两样东西。一是 iPhone Duo：展开后是 7.6 英寸内屏，却仍在用手机式的一次一个 App 的逻辑，9to5Mac 认为 Duo 最缺的是更强的画中画，作者自己还想要 iPad 那种 Slide Over。二是下一代 Pro 机型的大屏——MacRumors 写的是带曲面玻璃的 iPhone 20 Pro，9to5Mac 写的是「据传屏幕更大」，两边措辞不同，也都没给出尺寸。&lt;/p&gt;
+&lt;p&gt;平台范围同样没说死。9to5Mac 引用的原话是「iOS 28 和其他操作系统」，作者自己推测会涉及 iPadOS 28 和 macOS 28，MacRumors 只写了 iOS 28。iPad 和 Mac 现在已有窗口、Stage Manager 等多套多任务，如果「重新思考」波及它们，可能是一次把三个平台的窗口逻辑拉齐的工作。&lt;/p&gt;
+&lt;p&gt;我个人更关心的是时机。Duo 10 月才开卖，评测里的两个槽点之一就是 App 适配（另一个是没有 Face ID），苹果称有 50 万款 App 完成适配，但系统层面的多任务一直是 iOS 27 上最薄弱的环节。在 iOS 28 之前，Duo 用户基本只能靠第三方 App 自己做分屏适配。如果 iOS 28 真把多任务放到主舞台，Duo 的使用体验会是第一个看得出差别的地方。&lt;/p&gt;
+&lt;p&gt;需要保留的部分：这条是单一来源、没有任何功能细节，Gurman 自己也只是说「在做」。他提到的刷新方向也是猜测，而不是已知功能。另外上周 MacRumors 12/6 还报道 Craig Federighi「顶住了」把 iOS 彻底重写的想法（那条和 AI Agent 有关，不是多任务），两者放在一起看：iOS 28 的方向更像是在现有系统上做大幅度的体验重组，而不是推倒重来。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor"&gt;MacRumors&lt;/a&gt;；&lt;a href="https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"&gt;9to5Mac&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor"&gt;https://macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"&gt;https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">54e8af51-0832-5f2c-b0a0-b617cbbe34f8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:55 +0000</pubDate>
+      <category>tech-products</category>
+      <link>https://macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor</link>
+      <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📱 M7 到底什么时候来？Gurman 的时间表前后对不上，入门 14 寸 MacBook Pro 可能是第一个</title>
+      <description>&lt;p&gt;9to5Mac 12 月 3 日整理了一篇 M7 芯片的时间线解读，引用 Gurman 7 月 1 日的 Bloomberg 报道：苹果「最早」2027 年上半年推出首款 M7 处理器，时间点在 M6 之后 6 到 9 个月。放到 12 月 13 日 Gurman 的最新说法旁边看，两者有对不上的地方，值得单独拎出来说。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/m7-chip-mockup.jpg?quality=82&amp;strip=all&amp;w=1600" alt="M7 芯片概念图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;M7 芯片概念图（图：9to5Mac）&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;先看 9to5Mac 的整理。目前 M6 用在 Mac mini、iMac 和 14 寸 MacBook Pro 上。M7 最可能的第一个产品是&lt;strong&gt;入门 14 寸 MacBook Pro&lt;/strong&gt;，Gurman 说它会拿到 PROLED XDR 机型引入的新机身；9to5Mac 判断它大概落在窗口的末尾，不排除 6 月 WWDC 前后。另一个候选是春季 iPad Pro：本来预期搭 M6，如果 M7 赶得上，苹果可能直接跳过。M7 Pro 和 M7 Max 则是 2027 年秋季，用在 PROLED XDR 的 MacBook Pro 上。至于 M6 Pro/Max 为什么不做：M6 很快会被 M7 取代，高端款没有必要做。&lt;/p&gt;
+&lt;p&gt;再看对不上的地方。我们 12 月 16 日那篇里记过，Gurman 12/13 称入门 14 寸 MBP 是「2027 下半年」，换用 OLED 款机身加 M7；这比 7 月的「上半年」晚了至少一个季度。而同一天他又说 2–3 月的首批是 MacBook Neo（A19 Pro）和 MacBook Air（M6），所以 M7 的位置是被春季的 M6 产品「挤」后去的：苹果先把 M6 铺满春季，M7 留给秋季的高端线。这样看，「上半年」这个说法更像是被推迟了，而不是被放弃。&lt;/p&gt;
+&lt;p&gt;另外两个信号一并记下：一是 MacRumors 6 月那篇提到 Mac Studio 会用 M7 Max/Ultra，二是 Tom's Hardware 等报道称 M7 Ultra 瞄准 1.5TB 统一内存和 AI 推理——这些是 Gurman 转述的单一来源，我没有读到原文，只能当作传闻。供应链上，内存短缺也被认为可能打乱 2027 年的时间表。&lt;/p&gt;
+&lt;p&gt;对想买 Mac 的人，现实建议很简单：想要 M7，看起来要等到 2027 年秋；春季的 M6 产品会是一个「便宜但不是最新」的窗口，而且买到的 MacBook Pro 有可能是 mini-LED 的最后一代。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href="https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/"&gt;9to5Mac&lt;/a&gt;；&lt;a href="https://www.macrumors.com/2026/06/25/2027-macs-m7-chips/"&gt;MacRumors&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/"&gt;https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.macrumors.com/2026/06/25/2027-macs-m7-chips/"&gt;https://www.macrumors.com/2026/06/25/2027-macs-m7-chips/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">c0253650-75de-53f9-975d-72e2fad64875</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:55 +0000</pubDate>
+      <category>tech-products</category>
+      <link>https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/</link>
+      <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/m7-chip-mockup.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎮 《雷顿教授与蒸汽新世界》西方评测出炉：谜题一流，故事和美术拖后腿，售价 64.99 美元</title>
+      <description>&lt;p&gt;上周我们只有 Famitsu 的 32/40，西方媒体的评测这几天陆续放出来了，《雷顿教授与蒸汽新世界》（Professor Layton and the New World of Steam，12 月 10 日发售，Switch 2 / Switch / PS5 / Steam）的口碑画像基本清晰：解谜部分很稳，围绕它的一切都有点勉强。&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://nintendoeverything.com/wp-content/uploads/Professor-Layton-and-the-New-World-of-Steam-first-review.jpg" alt="Professor Layton and the New World of Steam 评测配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图：Nintendo Everything&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;先看分数。Nintendo Life 给了 7/10（"Good"），标题是"为这对侦探搭档带来扎实的回归，尽管有 Level-5 在"。Famitsu 四位评委各打 8 分，合计 32/40。Push Square 的标题是"参差但好玩的解谜游戏"。Polygon 则最不客气，标题直接说这是"令人困惑、不合逻辑的一团糟"，批评谜题措辞不清、剧情前后矛盾，还点名游戏里机器人设定的政治表达。Polygon 这篇我只看到了标题和 Digg 的转述，没读到原文，具体论据请自行核对。Metacritic 上截至目前仍没有综合分。&lt;/p&gt;
+&lt;p&gt;夸的地方集中在谜题。Nintendo Life 认为这是系列里谜题数量最多的一作，题目由知识问答团体 Quizknock 编写，"相当不错"；蒸汽野牛镇（Steam Bison）的氛围讨喜，配乐"依然很强"，地图上还能解锁快速移动点。Famitsu 的评语也类似：备忘功能、提示系统、快速移动都很友好。&lt;/p&gt;
+&lt;p&gt;骂的地方也很一致。Nintendo Life 说主线大约只有 11 小时，故事"按部就班"，还没进入状态就收尾；3D 画面偏丑，连过场动画也是，评测者坦言自己会下意识怀疑每一个素材是不是 AI 生成的。这点有个背景：Level-5 社长日野晃博明确说过本作没有使用 AI，这篇评测也认为游戏本身没看出明显的 AI 痕迹，剧情反而是"坚定反 AI"的。Famitsu 则指出少数谜题看完答案也不觉得过瘾，个别题目问法含糊，相比前作新意有限。Digg 的汇总里，Nintendo Life 和 Polygon 都提到题量太大反而拖慢了节奏。&lt;/p&gt;
+&lt;p&gt;价格是绝大多数人要纠结的点：美版 64.99 美元（英版 53.98 英镑），Nintendo Life 称之为"beefy price tag"。11 小时主线加大量支线谜题，对爱解谜的人不算亏，但对只想看剧情的人就偏贵了。Level-5 公布首发已破 50 万份，系列累计销量超过 1800 万。&lt;/p&gt;
+&lt;p&gt;我的建议：如果你是老粉，想要的就是每天几道脑筋急转弯，可以买，但不急，冬促期间等等看有没有折扣更稳。想从这作入坑的新玩家，先从 Switch 上的旧作开始更合适。这作是否会拿到及格以上的综合分，要等 Metacritic 凑够评测数才知道。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam"&gt;https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://nintendoeverything.com/professor-layton-and-the-new-world-of-steam-gets-first-review/"&gt;https://nintendoeverything.com/professor-layton-and-the-new-world-of-steam-gets-first-review/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://digg.com/gaming/l2brlkmu"&gt;https://digg.com/gaming/l2brlkmu&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam"&gt;https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">17b12b05-44ed-5750-8378-472875129a80</guid>
+      <pubDate>Thu, 17 Dec 2026 12:09:58 +0000</pubDate>
+      <category>games-new</category>
+      <link>https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam</link>
+      <enclosure url="https://nintendoeverything.com/wp-content/uploads/Professor-Layton-and-the-New-World-of-Steam-first-review.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📚 ICLR 2027 投稿涨了八倍:一篇论文算出录用名单只有 47% 能重现</title>
+      <description>&lt;p&gt;ICLR 2027 的最终决定 12 月 16 日出了,官方录用统计我写稿时还没找到。但 11 月 30 日 arXiv 上有篇论文《An ICLR Acceptance Says Less Than It Used To》(Arbuzov、Bei、Mosbacker,cs.DL)提前给了一个冷冰冰的答案:投稿翻了八倍,录用这件事越来越像抽签。&lt;/p&gt;
+
+&lt;p&gt;先看规模。作者用公开评分数据统计,进入评审的论文数从 2023 年的 4,833 篇涨到 2024 年 6,954、2025 年 11,423、2026 年 18,791,2027 年是 &lt;strong&gt;40,458 篇&lt;/strong&gt;(11 月 6 日快照),比去年多 115%。已发布 125,048 条评审,按每篇三小时算,光第一轮就是约 188 个人年。(这和我们前面提到的 62,000+ 摘要不矛盾:后者是摘要数,前者是真正送审的论文。)&lt;/p&gt;
+
+&lt;p&gt;然后是论文的核心:他们给每篇论文设一个潜在质量,每条评审等于质量加噪声。"评审噪声"定义为同一篇论文内部的评分离散度除以论文之间的离散度。这个数从 2023 年的 2.73 涨到 2027 年的 4.21,对应两个评审者对同一篇论文打分的相关系数只有 0.19(2023 年是 0.27)。按 32% 的录用率模拟:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;2023 年被录用的论文里 67.5% "确实属于前 32%",2027 年降到 58.5%;&lt;/li&gt;
+&lt;li&gt;把会议重跑一遍,2023 年有 56.4% 的录用名单会重现,2027 年只有 47%(纯随机是 32%);&lt;/li&gt;
+&lt;li&gt;质量排前十分之一的论文,2027 年被拒的概率是 25%,2023 年是 13%。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;原因拆开来:评审数变少(11 月 6 日平均每篇 3.09 条,往年 3.8 到 4.1)贡献了 2.5 到 3.1 个百分点,四档评分量表贡献 1.6 到 2.2 个,噪声本身只占 0.7。也就是说,问题主要是评审资源没跟上,而不是评审变笨了。作者估算,给每篇补到 2026 年的 3.9 条评审要再多 33,000 条,约五十个人年,换来的只是"属于"比例从 58.5% 回升到 60.8%。&lt;/p&gt;
+
+&lt;p&gt;要读得谨慎一点。论文自己承认"质量"只是评审者之间的共识,衡量的是一致性而不是对错;模拟的是第一轮随机破平的会议,不是 ICLR 真实的 rebuttal、讨论和 AC 流程;2027 的数据取自讨论早期。另外,这是 11 月 30 日的预印本,还没经过同行评审。&lt;/p&gt;
+
+&lt;p&gt;和 ICLR 自己的对策对照着看更有意思。9 月 2 日 PC 的投稿政策限制每人最多 20 篇,并规定没有合格互惠审稿人的论文每位作者最多一篇;理由是去年约 20% 的投稿没有互惠审稿人,其中被送审的论文录用率只有有 PC 成员作者的论文的一半。论文的评语很直接:这些限额改变的是来多少篇、谁来审,不改变如何从评审里做出决定。&lt;/p&gt;
+
+&lt;p&gt;对在读博士生,可操作的结论有两个。被拒别急着给自己的工作定性,"处在录用线附近的论文四成会被录"这个数字意味着重投不丢人;而投稿前,你的 ICML 2027 策略(上一篇讲的 1 月 22 日截止和 20 美元费用)最好留出一轮别人帮你读的时间,因为评审越少,写得让人一眼看懂越重要。&lt;/p&gt;
+
+&lt;p&gt;来源:arXiv 2611.40199;ICLR 博客《Submission policies for ICLR 2027》。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.40199"&gt;https://arxiv.org/abs/2611.40199&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/"&gt;https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">b8af0d97-0ab6-5839-8454-61eda8bc807a</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:05 +0000</pubDate>
+      <category>phd-survival</category>
+      <link>https://arxiv.org/abs/2611.40199</link>
+      <enclosure url="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📚 假期愧疚怎么办:博士生的休息要提前排进日历</title>
+      <description>&lt;p&gt;圣诞到元旦这两周,博士生的实验室群里通常很安静,心里却不安静:别人好像都在写论文,我是不是也该开着电脑?ICML 1 月 22 日截稿,这个愧疚感还有了现实依据。&lt;/p&gt;
+
+&lt;p&gt;先看一个数。EGU 大地测量分会 2025 年 12 月 19 日的博客(Rebekka Steffen、Öykü Koç,基于 EGU25 的一门短课)引用 2019 年 Nature 博士生调查:博士生每周工作"远超 40 小时"。Cambridge 给博士生的指南写得更直白:全职博士按每周约 40 小时算,每年可休最多 8 周年假。也就是说,休假在制度上是你的权利,不是恩赐。&lt;/p&gt;
+
+&lt;p&gt;EGU 那篇文章有句话我觉得说到点上:休假不只是人不在办公室,而是不回邮件,"让自己能不带愧疚地休息"。如果你的自动回复写的是"limited access to email",作者的判断是这其实是"无法断开连接"的暗号。她们的建议很具体:提前、明确地告诉导师;在期刊投稿系统里把自己标成不可用;别道歉;休假计划做得烂反而会适得其反。结尾是 JOMO(joy of missing out)替代 FOMO。&lt;/p&gt;
+
+&lt;p&gt;Cambridge 的指南还有两条操作性的细节:超过两周的假,要提前两到三个月告诉导师;哪怕五分钟的停顿也有用。咖啡因睡前 6 小时、酒精睡前 2 小时避开。&lt;/p&gt;
+
+&lt;p&gt;怎么休才算休?Scientific American 转载的 The Conversation 文章(Stacy Shaw,Worcester Polytechnic Institute,2025 年 12 月 27 日)给了几项研究。2002 年的一项研究发现,看电视是最常见的休闲方式,却是最不享受的,每天看超过四小时的人评分比不到两小时的人更低。在自然环境里散步,会降低大脑中与悲伤和反刍有关的区域的活动(PNAS)。弹钢琴或写书法能显著降低皮质醇。她的主张是"好的休息需要被预期、被计划、被打磨",靠日程而不是靠心情。有愧疚感出现时,承认它,然后继续。&lt;/p&gt;
+
+&lt;p&gt;放到你这里:如果 1 月 22 日有稿子要交,别假装能休整两周。把休息排进日历,例如先定好哪三天完全不开电脑,哪几天做收尾。这和前几篇讲的倦怠、孤独是同一条线,休息的质量是靠设计出来的,不是靠"等忙完"。(这几篇的数据不少来自横断面研究,别把相关当因果。)&lt;/p&gt;
+
+&lt;p&gt;来源:EGU Geodesy 博客《Taking time off》;Cambridge CamGuides《Taking a break》;Scientific American / The Conversation《Why Active Rest Is Important During the Holidays》。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://blogs.egu.eu/divisions/g/2025/12/19/taking-time-off/"&gt;https://blogs.egu.eu/divisions/g/2025/12/19/taking-time-off/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://libguides.cam.ac.uk/phdcamguides/wellbeing/breaks"&gt;https://libguides.cam.ac.uk/phdcamguides/wellbeing/breaks&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/why-active-rest-is-important-during-the-holidays/"&gt;https://www.scientificamerican.com/article/why-active-rest-is-important-during-the-holidays/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">a69ddb80-fd38-5c0f-bfd7-7722d8fbdf82</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:05 +0000</pubDate>
+      <category>phd-survival</category>
+      <link>https://blogs.egu.eu/divisions/g/2025/12/19/taking-time-off/</link>
+      <enclosure url="https://blogs.egu.eu/divisions/g/wp-content/uploads/sites/20/2025/12/hain-1-1024x726.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 加州 1 月 1 日起要求裁员通知写明 AI 替代：SB 951 生效前，Cisco、LinkedIn、Intel 等年底又在湾区裁了 447 人</title>
+      <description>&lt;p&gt;KQED 12 月 8 日汇总了加州 WARN 通知：年底湾区又有一轮科技裁员，合计 447 人。Cisco 在 Milpitas（61 人）和圣何塞总部（121 人）共 182 人，1 月 19 日生效；Intel 圣克拉拉 57 人（11 月公布）；Crunchbase 旧金山 67 人；LinkedIn 旧金山与圣克拉拉共 70 人；Qualcomm 湾区 62 人（另有圣迭戈 442 人，1 月 12 日生效，不计入 447）；TechCrunch 至少 9 人。报道没列具体岗位，看不出其中多少是工程师。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/CiscoGetty-b6d80b87.jpg" alt="Cisco 园区标识" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Cisco 是这轮湾区 WARN 通知里人数最多的一家（图：KQED / Getty）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;Cisco 最能说明今年的模式。它 5 月已在全球裁掉约 4,000 人，KQED 写道，CEO Chuck Robbins 向投资者解释那轮裁员时归因于激增的 AI 需求；而据 Inc. 报道，这些裁员发生时 Cisco 正处在 15 年来最强的营收增长期。钱和人往 AI 方向挪，不是业务不行。这次湾区 182 人的通知，报道没有单独给出原因。奥克兰的倡导组织 Tech Equity 调查了近 400 名科技从业者，97% 认为裁员"主要反映企业逐利，而非技术必要"，这是立场鲜明的倡导团体样本。各家追踪器对 2026 年科技裁员总数的估计在 16.2 万到 22.4 万之间。&lt;/p&gt;
+
+&lt;p&gt;比这批数字更值得记住的是 1 月 1 日生效的 &lt;strong&gt;SB 951&lt;/strong&gt;。州长 9 月 30 日签署，修改了加州版 WARN 法（Cal-WARN）。据 Littler 律所 10 月 2 日的解读，如果大规模裁员、搬迁或关闭"全部或在很大程度上"（in whole or in substantial part）是 AI 或其他自动化技术替代岗位造成的，通知里必须多写四项：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;因 AI 或自动化导致的裁员人数，以及涉及的职位类别和工作地点；&lt;/li&gt;
+&lt;li&gt;将被自动化的岗位职能；&lt;/li&gt;
+&lt;li&gt;所用 AI 系统或自动化技术的具体类别；&lt;/li&gt;
+&lt;li&gt;通知顶部写明 "This notice is for a technology displacement"。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;其余照旧：适用于过去 12 个月雇过 75 人以上的经营场所，提前 60 天通知，罚则是补发工资福利加最高每天 500 美元的民事罚款。新增的是公开数据：加州就业发展局（EDD）要公布这类通知的摘要和每季度全州"技术替代"汇总，并在 2028 年 1 月 1 日前向州议会报告 AI 对企业招聘的影响，包括要不要对"technological cessation in hiring"（因技术而停止招聘）也做公开通知。&lt;/p&gt;
+
+&lt;p&gt;时间上别搞混。Littler 只写了新规 2027 年 1 月 1 日生效，没有讨论过渡安排。Cisco 那批 1 月 19 日生效，按 60 天提前期推算是今年 11 月就递交了；我的理解是，这类在生效日前递交的通知不会带 AI 标签，真正能看到标注的要等明年新递交的通知。&lt;/p&gt;
+
+&lt;p&gt;漏洞也很明显。"substantial part" 没有定义，"其他自动化技术"同样没有，Littler 指出部分裁员怎么认定、传统自动化和机器人算不算都还悬着。我的判断是，公司有充分动机把裁员说成"重组"或"把资源转向 AI"——Cisco 的说法就是现成模板——而不是"AI 替代了这些岗位"。所以第一年的 EDD 季度汇总很可能偏少，不能当 AI 替代规模的真实估计。法案里更有意思的是 2028 年那份报告：立法者已经意识到 AI 的主要效应可能不是裁员，而是不再招人。Littler 引的定义是某一职位或岗位因 AI 或自动化而永久停止招聘或外包，不管该岗位是否还有人在职。12 月 15 日那篇 Copilot 工作论文（未同行评审，置信区间跨零）给出的估计也是这个方向：总人数没变，初级招聘变少。&lt;/p&gt;
+
+&lt;p&gt;对在湾区找工作或已经在职的人，可以做三件事：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;接 offer 前查一下 EDD 的 WARN 列表，看这家公司过去 12 个月有没有在你要去的办公地点裁员；明年起还能看到是否标了 "technology displacement"。&lt;/li&gt;
+&lt;li&gt;EDD 开始发季度汇总后，看哪些职位类别被申报，它会比公司新闻稿具体得多。&lt;/li&gt;
+&lt;li&gt;如果你团队的日常工作正在被 agent 接手（比如之前写过的 Meta pod 制），别等通知，先往需要人来验证、对齐和对结果负责的那一侧挪。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley"&gt;https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again"&gt;https://www.littler.com/news-analysis/asap/california-amends-its-warn-act-again&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">9c9cc004-9038-5cb2-9e78-56f9c6e65136</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:07 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley</link>
+      <enclosure url="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/CiscoGetty-b6d80b87.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 雇主要你会用 AI，却不许你用 AI 求职：NACE 调查中 47% 雇主认为求职用 AI 不可接受，信息行业高达 71%</title>
+      <description>&lt;p&gt;NACE Job Outlook 2027 里有一组数字很拧巴。NACE 研究与公共政策主任 Mary Gatta 11 月 18 日的文章显示：67% 的雇主说入门员工在工作中用 AI，64% 说实习生在用；大公司更高（入门员工 73%、实习生 71%），小公司是 58% 和 53%。计算机与电子制造、管理咨询、制药等行业的受访者 100% 说新人在用。&lt;/p&gt;
+
+&lt;p&gt;可一问到候选人在求职过程中用 AI，&lt;strong&gt;47% 的雇主说不可接受&lt;/strong&gt;，是最大的一组；不到三分之一说可以，另有 20% 多说不确定。行业差异更大：信息行业（information）71% 认为不可接受，政府 76%，杂项专业服务超过 86%。就算在"可以接受"的那三分之一里，允许范围也很窄：查岗位信息、改简历和求职信、准备面试。几乎所有人都认为在面试中或做测评时用 AI 不可接受。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://www.naceweb.org/images/default-source/2026/feature/employers-want-ai-skills-but-draw-lines-around-ai-use-xlarge.png" alt="NACE 文章配图：Employers Want AI Skills, but Draw Lines Around AI Use" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;NACE：雇主要 AI 技能，但对求职中用 AI 划了线（来源：NACE）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;那雇主到底想要什么样的 AI 能力？近五分之四选了"知道什么时候该用 AI、什么时候不该用"，排第一；三分之二以上提到能增强人工表现的实用技能。Gatta 的结论是 "AI readiness is career readiness"，批判性思维和沟通是用好 AI 的底子。雇主更希望候选人在面试里用具体例子证明 AI 能力，而不是在简历上堆工具名。&lt;/p&gt;
+
+&lt;p&gt;麻烦在于规则不透明。很少有雇主有正式政策，不到四分之一建立了防范措施，比如现场面试、追问、培训员工识别 AI 辅助的申请。NACE 原话："There is no consensus among employers regarding how and when candidates should use AI in the job search." 学生这边，NACE 2026 学生调查里不到一半的应届生说求职时用过 AI。&lt;/p&gt;
+
+&lt;p&gt;放到我们一直在跟的"AI 辅助面试"线上，这组数据是个反向基准。Google 的 Gemini code comprehension 轮、Meta 的 AI 辅助编程轮至今仍是试点；Anthropic 工程经理 Felix Rieseberg 停掉传统编码题，也只是他自己团队的做法。大厂试点抢走了注意力，但在一份覆盖 311 家雇主的样本里，多数雇主仍把面试和测评当禁区。两种信号并存时，默认值应该是"不能用"，除非对方明确说可以。&lt;/p&gt;
+
+&lt;p&gt;几条具体做法：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;每一轮之前问 recruiter 本轮的 AI 政策，最好拿到书面答复。NACE 给学生的建议也是先查每家雇主的 AI 指南。&lt;/li&gt;
+&lt;li&gt;用 AI 改简历、做模拟面试一般没问题；OA 和正式面试里别用，除非明确允许。&lt;/li&gt;
+&lt;li&gt;准备两三个"我用 AI 做了什么、在哪一步没信它"的故事。将近八成雇主看重的是判断何时不用，这比"我会用 Cursor"值钱。Amazon 10 月修订 SDE 准则时说过类似的话：AI 帮不上忙是发现，不是失职。&lt;/li&gt;
+&lt;li&gt;实习期间同理：雇主默认你在工作中用 AI（大公司七成以上）。我的判断是，转正时能拿出手的是产出和判断，而不是用量——这和我们之前跟踪的 Amazon、Mimecast 的考核口径一致。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;局限要说清：这是参与校园招聘的全行业雇主样本，科技公司只占一部分；各行业的样本数文中没给，信息行业的 71% 可能建立在不多的回答上。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use"&gt;https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027"&gt;https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market"&gt;https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">4ce8dc2d-ff57-5b66-9024-a82c8969fd72</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:07 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://www.naceweb.org/job-market/trends-and-predictions/employers-want-ai-skills-but-draw-lines-around-ai-use</link>
+      <enclosure url="https://www.naceweb.org/images/default-source/2026/feature/employers-want-ai-skills-but-draw-lines-around-ai-use-xlarge.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 NACE 2027 届招聘展望：雇主报的招聘增幅中位数 14%、起薪 +4.2%，但 56% 只是持平，增长最多的五个行业里没有科技</title>
+      <description>&lt;p&gt;NACE（美国全国高校与雇主协会，National Association of Colleges and Employers）11 月 18 日到 30 日陆续发布了 Job Outlook 2027 的结果，这是 2027 届毕业生招聘的第一份雇主侧预期。头条数字：雇主预计对 2027 届的招聘&lt;strong&gt;中位数增长 14%&lt;/strong&gt;，起薪比 2026 届平均高 4.2%；考虑用 AI 替代入门岗的雇主只剩 1%，去年是 11%。约 56% 的雇主认为 2027 届的就业市场"好"到"极好"，去年不到一半。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://www.naceweb.org/images/default-source/2026/job-outlook-figure-1.jpg" alt="NACE Job Outlook 2027 图 1：雇主对入门级校招的计划，增加 34%、持平 56%、减少 10%" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;NACE Job Outlook 2027 图 1：34% 增加、56% 持平、10% 减少（来源：NACE）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;先看口径，再决定信多少。调查时间是 2026 年 8 月 6 日到 9 月 11 日，共 311 家雇主回应，但招聘增幅只用了其中 150 家（133 家 NACE 会员加 17 家非会员）；另外 161 家是今年第一次通过高校会员渠道拿到的雇主伙伴，只用于其他题目。NACE 原文写的是 "projected median increase in hiring of 14%"，没交代这个中位数是在全部 150 家里算，还是只在给出具体数字的雇主里算。图 1 显示 56% 的雇主打算持平——如果一半以上是零增长，全体中位数很难是 14%。我的理解是，14% 更接近"打算多招的那部分雇主普遍多招一成多"，不是"整个校招市场扩大 14%"。&lt;/p&gt;
+
+&lt;p&gt;第二个限制更要紧：这是全行业调查。新闻稿和两篇解读文章都没给科技、软件或信息行业的数字；"入门级校招增长最多的前五个行业"那张图列的是建筑、杂项制造、工程服务、社会服务、批发贸易，没有一个是科技。所以它回答不了"大厂新人岗位是不是回暖了"。我们这条线之前的证据仍然指向科技行业自身的入口在收窄：Pragmatic Engineer 6 月的数据里，28 家大厂新毕业生占工程招聘从近三成降到约一成；12 月 15 日写过的 Raymond 与 Dillon 工作论文，估计 Copilot 推动采用的公司技术岗招聘下降、集中在初级岗。NACE 的乐观主要来自科技以外的行业。&lt;/p&gt;
+
+&lt;p&gt;对求职真正有用的是 NACE 第一次做的公司规模拆分（500 人以下算小公司，Kevin Gray 11 月 18 日文章）：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;招聘时间&lt;/strong&gt;：大公司近三分之二的全职招聘、近四分之三的实习/co-op 招聘发生在秋季；小公司实习招聘也有三分之二以上在秋季，但全职招聘秋春各半。&lt;/li&gt;
+&lt;li&gt;涨薪：在加薪的公司里，小公司给本科生平均 +5.3%、硕士 +6.3%；大公司本科 +3.6%、硕士 +3.8%。&lt;/li&gt;
+&lt;li&gt;签字费：大公司 51% 提供，小公司 24%。&lt;/li&gt;
+&lt;li&gt;GPA 筛选：整体 27% 的雇主按 GPA 筛人，比例下降主要来自小公司。&lt;/li&gt;
+&lt;li&gt;态度分化：更多大公司认为市场"好"，更多小公司认为"差"；但打算缩招的也更多是大公司。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;怎么用？2027 届秋招没拿到大厂 offer 的，春季不是空窗：小公司有一半全职招聘放在春天，涨幅还更高。这和 Simplify 之前说的"中型公司 12 月到 2 月开窗"方向一致。想找 2027 暑期实习的低年级同学则要清楚，大公司接近四分之三的实习招聘在秋季就做完了，现在投是在抢剩下的部分，同时可以把小公司的实习当成正经选项，而不是备胎。&lt;/p&gt;
+
+&lt;p&gt;AI 替代比例从 11% 掉到 1% 也别读过头。NACE 同时引用 Gartner 的预测，说 30% 因 AI 裁掉的岗位会被重新招回。雇主不觉得自己在"替代"新人，这和 Copilot 论文描述的机制并不冲突：不裁人，只是少招。NACE 页面侧栏还引了 BLS 的数字：2026 年 11 月 20 到 24 岁本科学历者失业率 7.0%，整体失业率 4.0%。&lt;/p&gt;
+
+&lt;p&gt;下一个能核对的节点是 NACE 春季更新（2026 年版在 4 月发布），届时雇主会给出修正后的招聘数字。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027"&gt;https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027"&gt;https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market"&gt;https://www.naceweb.org/job-market/trends-and-predictions/degrees-of-difference-how-company-size-is-shaping-the-2027-job-market&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">de89e30b-2d10-576a-a855-350a346353a8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:07 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027</link>
+      <enclosure url="https://www.naceweb.org/images/default-source/2026/feature/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027-xlarge.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 校准会奖励最会讲故事的经理：给每个评级「亮出梯级」，以及你在会前能替自己做的三件事</title>
+      <description>&lt;p&gt;绩效校准（calibration）本来是一致性检查，用来保证 A 组的「超出预期」和 B 组的「超出预期」是同一把尺子量出来的。实际开起来，常常变成一场辩论，谁嗓门大、故事讲得顺，谁的人就赢。Critical Path 通讯 12 月 10 日的一篇文章把这个问题拆得很细，还给了能直接用的做法。&lt;/p&gt;
+
+&lt;p&gt;作者（署名只有 Michael）的核心判断是：评级的输入如果是结论而不是观察，就没法比较。「技术判断力强」「有 ownership」「潜力大」都是结论；「10 月 3 日在事故复盘里指出了回滚脚本的竞态」才是观察。文章认为 2026 年情况更糟，理由有三：经理手里的证据在赌注最高的时候最薄；偏见集中在抽象判断里；AI 起草的评审材料里全是语气笃定的结论，例如把一条具体记录润色成「展现出很强的技术警觉性」。&lt;/p&gt;
+
+&lt;p&gt;文中引了几组数字，可以拿来校准一下直觉：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Talent Strategy Group 的 2026 绩效管理报告：84.7% 的组织开校准会，63.6% 给经理下发预期评级分布。&lt;/li&gt;
+&lt;li&gt;Stephane Moreau（LeadDev）引用的一项大型研究：评价经理时，上级之间的一致性 r = .57；评价个人贡献者是 r = .68。同一个人，不同上级看出来的东西差得不少。&lt;/li&gt;
+&lt;li&gt;Stanford 的 Shelley Correll 和 Caroline Simard 看了四家公司 200 多份评审：57% 的女性拿到的是笼统表扬，男性是 43%；60% 的男性反馈挂到了业务结果，女性是 40%。&lt;/li&gt;
+&lt;li&gt;Highwire 8 月调查（1,034 名美国职场人，经 Field Notes 转述）：78% 的经理去年用 AI 写过反馈或评审，只有 16% 的个人贡献者被告知过有 AI 参与。&lt;/li&gt;
+&lt;li&gt;Harness《2026 工程卓越状况》：超过一半开发者担心被拿 AI 遥测数据来考核。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;解法借自 Chris Argyris 的推论阶梯（Ladder of Inference），口号是「Make every rating show its rungs」。具体做法：每条影响评级的说法，都要挂到某一行评级标准上，并附至少两个可观察的数据点——文档、PR、事故时间线、决策记录、带日期的原话。会上只花时间在「说法和证据对不上」的案例上。关于「潜力」「态度」「level」的话，必须先降到观察层才算数。文章还特别提到一条护栏：AI 使用量的遥测不要进绩效证据。&lt;/p&gt;
+
+&lt;p&gt;这对实习生和新人有什么用？你多半不坐在校准会的房间里，但你的经理在里面替你说话。能被复述的东西越具体，你越占便宜。文章给 staff+ 和 TPM 的建议同样适用于你：在校准之前，把观察以「带日期的事实」而不是形容词发给你的经理。比如不要写「我把 onboarding 做得很好」，写「11 月 12 日合入的脚本把新人环境搭建从 3 小时降到 25 分钟，已有 4 位同事用过」。这是我自己举的例子，不是原文的。&lt;/p&gt;
+
+&lt;p&gt;文章还给了一个本周就能做的小练习：每个你要为之争辩的评级，写下结论，再列三条带日期的可观察事实，凑不齐三条就降级或删掉这个说法。把对象换成你自己——每个月末给自己的 1:1 材料做一遍，凑不齐三条的，就是下个月要去制造证据的地方。&lt;/p&gt;
+
+&lt;p&gt;需要保留一点怀疑：这是一篇通讯文章，不是对照实验，没有数据显示「亮出梯级」能降低评级偏差；文中数字也多是转述，我没有逐一核对原始研究。但「结论不能比较、观察可以」这个逻辑，在任何一家公司的校准会上都成立。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://buttondown.com/critical-path/archive/calibration-rewards-the-best-storyteller-make/"&gt;https://buttondown.com/critical-path/archive/calibration-rewards-the-best-storyteller-make/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://fortune.com/2026/12/07/first-companies-paid-workers-more-for-using-ai-now-its-showing-up-in-performance-reviews/"&gt;https://fortune.com/2026/12/07/first-companies-paid-workers-more-for-using-ai-now-its-showing-up-in-performance-reviews/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">6f05cebd-5ac8-5ee3-91be-99e803bb7e3a</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:07 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://buttondown.com/critical-path/archive/calibration-rewards-the-best-storyteller-make/</link>
+      <enclosure url="https://static-assets.buttondown.com/images/icons/icon-square%40400.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 Anthropic 平台工程负责人谈内部工作方式：Rust 重写只有约 20% 的代码被人细看，写代码的面试被取消了</title>
+      <description>&lt;p&gt;Gergely Orosz 11 月 25 日的 Pragmatic Engineer 播客请到 Katelyn Lesse，她在 Anthropic 带平台工程（Claude API，以及 Claude Code 和 Claude Desktop 背后的基础设施），之前在 Stripe 带过工程团队。这一期对想进大厂的新人有用，因为她直接讲了三件事：活怎么干、人怎么评、人怎么招。以下据节目页面的要点整理，我没有听完整音频，也没拿到逐字稿。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;活怎么干。&lt;/strong&gt;最醒目的例子是 Messages API 从 Python 单体重写成 Rust，大约五个月，几名工程师，没人事先是 Rust 专家。Lesse 估计工程师只细看了约 20% 的生成代码。能这么干的前提是，旧的 Python API 就是测试基准，新的 Rust 服务以影子模式跑，直到响应一致。她的原则是尽量把东西「压缩成可验证的」。&lt;/p&gt;
+
+&lt;p&gt;其他细节：所有 PR 过一个 Claude 代码评审分类器，由它决定要不要人审、要几个人、哪个团队审，低风险的「机械」改动可以跳过人工评审，修 flaky 测试的 PR 由另一个 Claude 审完合入。API 值班时先呼叫 Claude agent，由它把告警分成「真」和「噪声」；长期目标是不叫醒人，但她说还没到。新人 onboarding 是「去问 Claude」，它能给系统生成交互式教程。&lt;/p&gt;
+
+&lt;p&gt;没怎么变的部分同样重要：计划和对齐几乎没变，普通工程师花在协调上的时间多过写实现；团队仍是 5-8 人的「两个披萨」小队，由团队而不是个人拥有一个系统。变多的是给自己造工具的时间。具体编程语言的熟练度，比过去更不重要。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;人怎么评。&lt;/strong&gt;Anthropic 仍有职级和晋升流程。但「完成项目要多久」已经没有意义，因为一年的项目现在几天到几周就能做完，评价退回到影响：省了多少 CPU、降了多少延迟、避免了多少事故。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;人怎么招。&lt;/strong&gt;公司逐步取消了编码面试，原因是强的候选人在不再手写代码之后，反而过不了它。正在试验和编码 agent 一起完成的面试，还没有定型的替代方案。系统设计面试和项目深挖面试不变。&lt;/p&gt;
+
+&lt;p&gt;放到你的处境里：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;如果评价看的是影响而不是工时，那么实习项目要选能量化的。「把 p99 延迟从 X 降到 Y」比「实现了 N 个功能」好写进转正材料。&lt;/li&gt;
+&lt;li&gt;验证能力成了稀缺技能。能把一个重写任务拆成「可对拍的」形式，比手速重要。这和我们之前跟踪的「新人判断力训练」线索一致：Google、Meta 面试开始看你验证和调试 AI 产出的方式。&lt;/li&gt;
+&lt;li&gt;面试准备别只刷题。设计文档和项目深挖是 Anthropic 明确保留的轮次，准备一个你能讲透取舍的项目。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;两点保留：这是 Anthropic 一家、而且是 AI 公司自己讲自己，样本不能外推到多数大厂；「20% 代码被细看」是 Lesse 的估计，不是统计。本站之前记录的 Amazon、Google 仍禁止或只在试点中允许面试中使用 AI，行业整体还没有跟上这个做法。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"&gt;https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://newsletter.pragmaticengineer.com/sitemap/2026"&gt;https://newsletter.pragmaticengineer.com/sitemap/2026&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">a635b632-34bb-5098-9fa6-ca8768c0d060</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:07 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in</link>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!MUG0!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7f42984-2bb8-4041-bee8-3c81b2fa48ab_1280x720.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📈 H-1B 与 PERM 的最低工资线 2 月 9 日起大涨：入门级（Level I）从第 17 百分位拉到第 34 百分位，平均每人多付约 1.4 万美元</title>
+      <description>&lt;p&gt;此前的签证线只跟到「10 万美元费用被暂停、DHS 两份 NPRM 未定稿」。12 月 8 日，劳工部（DOL）的 prevailing wage 终规过了白宫 OIRA 审查，12 月 11 日刊登在联邦公报，2027 年 2 月 9 日生效。它和前面那些费用类规则不是同一件事，而且它已经定稿。&lt;/p&gt;
+
+&lt;p&gt;规则的名字是「Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States」，适用于 H-1B、H-1B1、E-3 的 LCA，以及 PERM（EB-2、EB-3）的工资确认。核心是把四个工资等级对应的 OEWS 百分位整体上移：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Level I（入门）：第 17 → 34 百分位&lt;/li&gt;
+&lt;li&gt;Level II：第 34 → 52&lt;/li&gt;
+&lt;li&gt;Level III：第 50 → 70&lt;/li&gt;
+&lt;li&gt;Level IV：第 67 → 88&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Mayer Brown 的概括是，现在的 Level II 工资变成新的 Level I 下限。DOL 自己估计约 80% 的工人会落在新工资线以下，平均每人每年多付约 1.4 万美元（Morgan Lewis 表述为平均认证工资上涨 1.4 万，实际随职业和地点而变）。Mayer Brown 称终稿文本与 3 月 27 日的提案完全一致。两家律所的文章都没有给出软件工程师在具体城市的美元数字，所以我没法替你算「湾区 SWE 入门级线是多少」，等 DOL 发布新的工资表后才有答案。&lt;/p&gt;
+
+&lt;p&gt;适用范围要看清楚。规则不追溯：2 月 9 日之前已批准的工资确认、已认证的 LCA、已提交的 PERM 不重算；2 月 9 日及之后提交的 prevailing wage 请求，以及以 OEWS 为工资来源的新 LCA，按新标准。Mayer Brown 提到，延期、换雇主、换工作地点需要重新提交 LCA 的，也适用新标准，DOL 考虑过并拒绝了给 H-1B 转换雇主留例外。FY2028 抽签注册在 2027 年 3 月前后，Mayer Brown 建议雇主按新工资预算。两篇文章都没提 STEM OPT，不要自己下结论。&lt;/p&gt;
+
+&lt;p&gt;对大厂新人来说，影响可能没有看上去那么大：大厂的 SWE 入门级总包本来就远高于 OEWS 的中位数，但 OEWS 只算现金，股票和奖金不算在内（Mayer Brown）。所以真正受影响的是现金底薪偏低、靠股票撑总包的 offer，以及小公司、创业公司、咨询与外包类雇主。这是我的推断，不是律所原文。你更现实的问题是：这些雇主要么提价，要么减少愿意担保 H-1B 的岗位，对国际生本来就窄的求职面是又一层压力。&lt;/p&gt;
+
+&lt;p&gt;可操作的几点：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;面试时可以问 HR 这个岗位是否担保 H-1B，以及现金底薪（不含股票）是多少。&lt;/li&gt;
+&lt;li&gt;Morgan Lewis 提示，2 月 9 日之前提交的 LCA 或工资确认沿用旧方法，但 LCA 有效期三年，过早提交会缩短 H-1B 剩余有效期。需要的话，和你们公司的移民律师谈这个时点。&lt;/li&gt;
+&lt;li&gt;诉讼风险存在：2020 年一份类似的临时终规曾被法院撤销，律所说有可能再被起诉；截至 12 月 15 日没有看到已提起的诉讼，也没有禁令。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;另外，上一次记录里的 DHS 10 万美元费用、OPT 7 万/3 万美元 NPRM 目前仍未定稿；本次检索未发现新的定稿消息。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.mayerbrown.com/en/insights/publications/2026/12/dol-final-rule-raises-h-1b-h-1b1-e-3-and-perm-prevailing-wage-levels"&gt;https://www.mayerbrown.com/en/insights/publications/2026/12/dol-final-rule-raises-h-1b-h-1b1-e-3-and-perm-prevailing-wage-levels&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.morganlewis.com/pubs/2026/12/dol-issues-final-rule-revising-prevailing-wage-methodology-for-employment-based-immigration"&gt;https://www.morganlewis.com/pubs/2026/12/dol-issues-final-rule-revising-prevailing-wage-methodology-for-employment-based-immigration&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"&gt;https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.fragomen.com/insights/united-states-dol-final-rule-on-prevailing-wages-clears-omb-review.html"&gt;https://www.fragomen.com/insights/united-states-dol-final-rule-on-prevailing-wages-clears-omb-review.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">74608a48-2332-5ce3-b700-b4cd11f61aa9</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:08 +0000</pubDate>
+      <category>career-growth</category>
+      <link>https://www.mayerbrown.com/en/insights/publications/2026/12/dol-final-rule-raises-h-1b-h-1b1-e-3-and-perm-prevailing-wage-levels</link>
+      <enclosure url="https://www.mayerbrown.com/cdn-cgi/image/width=400,quality=90,format=jpeg/-/media/images/tile-images-for-insights-and-news/tile_bucket-300x400_002.jpg?rev=f4e2dc94fe7b494fbd07227cee42d7d2" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
