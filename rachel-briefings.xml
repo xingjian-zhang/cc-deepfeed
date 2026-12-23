@@ -9,747 +9,10 @@
     </image>
     <description>产品设计、健康生活、每日新闻与冷知识</description>
     <link>https://xingjianz.com/rss-research/rachel-briefings.xml</link>
-    <lastBuildDate>Tue, 22 Dec 2026 12:20:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:20:30 +0000</lastBuildDate>
     <generator>rss-research via Claude Code</generator>
     <ns0:image href="https://xingjianz.com/rss-research/icon-rachel.png" />
     <ns1:icon>https://xingjianz.com/rss-research/icon-rachel.png</ns1:icon>
-    <item>
-      <title>🎲 毛球定理：地球上此刻一定有个地方没有风，聚变装置做成甜甜圈也和它有关</title>
-      <description>&lt;p&gt;此时此刻，地球表面一定至少有一个地方，水平方向上一丝风都没有。不用查气象数据，也不用卫星，一条 1885 年的数学定理就够了。同一条定理还解释了一件看上去完全不相干的事：为什么磁约束核聚变装置大多做成甜甜圈的形状。&lt;/p&gt;
-
-&lt;p&gt;这条定理的正式名字很朴素，叫毛球定理（Hairy Ball Theorem）。数学家给它的通俗版本更好记：&lt;strong&gt;你没法把一个毛茸茸的球梳平而不留下一个旋儿&lt;/strong&gt;（you can't comb a hairy ball flat without creating a cowlick）。也有人说成「你梳不平一颗椰子」。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Hairy_ball.png" alt="被梳过的毛球，顶端出现一个旋" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;试图把球面上的「毛」全部梳平，总会在某处留下一个旋或秃点。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;把「梳头」翻译成数学&lt;/h3&gt;
-
-&lt;p&gt;想象一个球，表面每一点都长着一根毛。「梳平」的意思是：每根毛都要贴着球面倒下，指向某个切线方向，而且相邻的毛方向要连续变化，不能突然拐弯。数学上，这叫球面上的一个连续切向量场（continuous tangent vector field）。&lt;/p&gt;
-
-&lt;p&gt;定理说的是：在二维球面上，这样的向量场一定在某个点等于零。要么那里的毛是竖着的，要么那里干脆是个秃点，要么周围的毛绕着它转圈——总之那里没法「倒向」任何方向。亨利·庞加莱（Henri Poincaré）1885 年证明了二维球面的情形，1912 年荷兰数学家布劳威尔（L. E. J. Brouwer）把它推广到了所有偶数维球面。&lt;/p&gt;
-
-&lt;p&gt;为什么一定躲不掉？背后是拓扑学里的欧拉示性数（Euler characteristic）。庞加莱-霍普夫定理（Poincaré–Hopf theorem）说，一个向量场所有零点的「指数」加起来，必须等于曲面的欧拉示性数。球面的欧拉示性数是 2，不是零，所以零点不可能一个都没有。你可以把旋儿挪来挪去，可以把两个合成一个，但不能让它消失。&lt;/p&gt;
-
-&lt;h3&gt;甜甜圈就可以&lt;/h3&gt;
-
-&lt;p&gt;换成甜甜圈的表面，也就是环面（torus），情况完全不同。环面的欧拉示性数是 0，所以一个「毛茸茸的甜甜圈」可以被梳得服服帖帖，一个旋都不留：所有的毛都顺着圆环方向倒就行了。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Hairy_doughnut.png" alt="被梳平的毛茸茸甜甜圈" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;环面的欧拉示性数为 0，毛可以全部梳平，没有任何旋。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;维基百科上有个很好的直观例子：一个刚体球绕轴旋转，表面每一点都有速度，但两极的速度一定是零，正好两个「零点」。要是沿着转轴在球中间钻一个洞，它就变成了环面，两个零点随之消失，毛球定理也就管不着它了。&lt;/p&gt;
-
-&lt;p&gt;这正是托卡马克（tokamak）长成甜甜圈的原因之一。要用磁场把上亿度的等离子体关在容器里，最理想的情况是磁力线贴着一个封闭曲面绕，而且处处不为零——一旦哪里磁场为零，等离子体就会从那里漏出去。2024 年一篇讨论磁约束几何的 arXiv 论文说得很直接：聚变装置做成环形，是因为环面是能让「贴着边界、处处不为零」的场有机会存在的最简单的可定向形状。球形容器从拓扑上就注定有漏洞。当然，光有环形还不够，实际的托卡马克还得让磁力线螺旋缠绕，那是另一层物理问题了。&lt;/p&gt;
-
-&lt;h3&gt;地球上的「无风点」&lt;/h3&gt;
-
-&lt;p&gt;回到开头。如果把地表的风看成球面上的一个连续切向量场，毛球定理就推出：任何时刻，地球上至少有一个点水平风速为零。常见的科普说法是「地球上永远有一个气旋」，这个说法其实不太严谨，因为真实大气中的风还可以有竖直分量。严格成立的版本是：在大气的每一个「层」上，总有某个点没有水平方向的风。&lt;/p&gt;
-
-&lt;p&gt;你头顶的发旋常被拿来当例子，不过头发只长在头的一部分，不是完整球面，严格说不归这条定理管。真正逃不掉它的人是游戏程序员。定理有个推论：不存在一个连续函数，能给三维空间里每一个非零向量都配上一个和它垂直的非零向量。写 3D 相机的人都踩过这个坑——用「世界向上方向」去算相机朝向，镜头一旦笔直朝上或朝下，计算就崩了，只能写个 if 特判。这并不是程序员偷懒，拓扑上本来就没有一个处处光滑的解。&lt;/p&gt;
-
-&lt;h3&gt;知道它存在，不等于找得到&lt;/h3&gt;
-
-&lt;p&gt;还有一个反差。定理保证秃点存在，可真要把它找出来却很难。牛津大学的 Paul Goldberg 和 Alexandros Hollender 2021 年在《Journal of Computer and System Sciences》上证明：找毛球定理的近似零点是 PPAD 完全（PPAD-complete）问题，和找纳什均衡（Nash equilibrium）属于同一难度类别。&lt;/p&gt;
-
-&lt;p&gt;奇数维的球面就没有这个烦恼。一维的圆周显然可以梳平，毛全部顺时针倒就行；三维球面 S³ 也一样，可以把坐标两两配对写出一个处处不为零的场。只有偶数维球面才逃不掉那个旋。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hairy_ball_theorem"&gt;https://en.wikipedia.org/wiki/Hairy_ball_theorem&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2407.05692"&gt;https://arxiv.org/abs/2407.05692&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://arxiv.org/abs/1902.07657"&gt;https://arxiv.org/abs/1902.07657&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://parabola.unsw.edu.au/sites/default/files/2024-03/vol43_no2_3.pdf"&gt;https://parabola.unsw.edu.au/sites/default/files/2024-03/vol43_no2_3.pdf&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">bd4b23fd-9a8a-544f-adb0-0b8581217a77</guid>
-      <pubDate>Sun, 20 Dec 2026 12:33:38 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://en.wikipedia.org/wiki/Hairy_ball_theorem</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/e/ec/Hairy_ball.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🎲 鸣沙：全世界只有约 35 处沙漠的沙丘会「唱歌」，敦煌鸣沙山曾被游客滑哑了近二十年</title>
-      <description>&lt;p&gt;敦煌鸣沙山「哑」了将近二十年。大约从 1994 年起，这座以「沙鸣」得名的山，游客从坡顶滑下来，再也听不到一点声响。中科院的研究员查了很久，发现罪魁祸首是游客自己：滑沙的人太多，扬起的粉尘把沙子「嗓子」堵住了。把那面沙坡封起来不让人碰之后，大约 2011 年，它又开口唱了。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Altynemel_dune.jpg" alt="哈萨克斯坦阿尔腾埃梅尔国家公园的鸣沙丘" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;哈萨克斯坦阿尔腾埃梅尔国家公园的「歌唱沙丘」。全世界会发出持续轰鸣的沙丘只有约 35 处。图：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;不是风声，是沙子自己在响&lt;/h3&gt;
-
-&lt;p&gt;先说清楚这是什么声音。会响的沙子分两种。一种是海滩上常见的「啾啾」声，用脚踩、用手抹都能听到，频率大约 500 到 2,500 赫兹，持续不到一秒，英文叫 squeaking sand。另一种要壮观得多，叫轰鸣沙丘（booming dunes）：沙丘背风坡上的沙子一旦大面积崩滑，整座沙丘会发出低沉的嗡鸣，频率在 50 到 300 赫兹之间，常被形容成远处螺旋桨飞机的嗡嗡声，可以持续好几分钟，响度最高能到 105 分贝，脚下的地面跟着震。&lt;/p&gt;
-
-&lt;p&gt;这种现象全球只在大约 35 处沙漠里出现过，分布在中国、中东、北非、南北美洲。英国沙漠探险家、后来写出经典《风沙和荒漠沙丘物理学》（The Physics of Blown Sand and Desert Dunes，1941）的 Ralph Bagnold，在埃及西部沙漠离最近的人烟约 300 英里的地方遇上过一次：声音大到他得用喊的才能让同伴听见，附近别的沙丘也被引得跟着「和声」，持续了五分钟以上，地面才停止颤动。他管这叫「沙之歌」（the song of the sands）。《美国科学家》（American Scientist）把已知最早的相关记载归于 13 世纪在中国旅行的马可·波罗。按《科学美国人》援引美国地质调查局 Thomas Ahlbrandt 的说法，中东文献记录这种声音至少 1,500 年，中文文献约 1,200 年。&lt;/p&gt;
-
-&lt;h3&gt;为什么只有少数沙子会唱&lt;/h3&gt;
-
-&lt;p&gt;条件很苛刻：沙粒要圆、要以石英为主、直径在 0.1 到 0.5 毫米之间、大小均匀、表面干净而干燥。湿沙一般是哑的。还需要一个陡坡——沙子堆到约 32 至 34 度的休止角（angle of repose），才会整片崩落。&lt;/p&gt;
-
-&lt;p&gt;「干净」这一条，恰好解释了鸣沙山的失声。中科院西北生态环境资源研究院敦煌戈壁荒漠研究站的屈建军研究员发现，会响的沙粒表面有多孔结构，摩擦振动经过这些微小空腔共振放大，才变成能听到的声音。他做过实验：每 100 克沙里混进 3 克以上黏土，沙子就唱不出来了；把哑沙用振荡器淘洗、洗净烘干，让孔洞重新露出来，它又能响。&lt;/p&gt;
-
-&lt;p&gt;按他的说法，鸣沙山东起莫高窟、西至党河口，东西约 40 公里。1990 年代游客集中在同一个沙丘上滑沙，粉尘反复堵塞孔隙，那面坡就哑了。中国有记载的鸣沙地约 8 处，敦煌鸣沙山、宁夏中卫沙坡头、内蒙古达拉特旗响沙湾、新疆巴里坤鸣沙山都先后失声；人迹罕至的新疆木垒五峰鸣沙山和内蒙古巴丹吉林鸣沙群还在唱。塔克拉玛干沙漠那么大，却没有鸣沙，屈建军认为是塔里木盆地的粉尘散不出去，沙子太「脏」。&lt;/p&gt;
-
-&lt;h3&gt;声音的音高由什么决定？两派吵了二十年&lt;/h3&gt;
-
-&lt;p&gt;沙子会响，大家没有异议；沙丘为什么唱特定的音，物理学家一直吵到现在。&lt;/p&gt;
-
-&lt;p&gt;巴黎狄德罗大学的 Stéphane Douady 团队认为关键在沙粒本身。2012 年 10 月，Simon Dagois-Bohy、Sylvain Courrech du Pont 和 Douady 在《Geophysical Research Letters》上发表论文「Singing-sand avalanches without dunes」。他们录了两处沙丘：摩洛哥塔尔法亚附近的沙粒很均匀，直径 150 到 170 微米，总是稳稳地唱在约 105 赫兹，大致是中央 C 往下两个八度的升 G；阿曼 Al-Askharah 的沙粒从 150 到 310 微米都有，唱出来的是 90 到 150 赫兹之间、跨越约九个音的一团杂音。他们把阿曼的沙运回实验室，在人造斜坡上让它流下来，同样一团乱；筛出 200 到 250 微米那一档再放，立刻唱出一个干净的、约 90 赫兹的音。没有沙丘，只有一块斜板，也能唱。他们的解释是：大小一致的沙粒流速一致，振动同步，整片沙面像扬声器的振膜一样推动空气。至于它们为什么会同步，至今没说清楚。&lt;/p&gt;
-
-&lt;p&gt;加州理工的 Nathalie Vriend、Melany Hunt 和地震学家 Robert Clayton 则把沙丘当成一件乐器。他们连续五个夏天在加州 Dumont、Eureka、Kelso 等沙丘上埋地震检波器，2007 年在同一份期刊上发文说：夏天沙丘表层约 1.5 米是干燥松散的沙，夹在声速更快的上下两层之间，形成一个天然波导（waveguide），声音在里面反复反射、相互加强，音高由这层干沙的厚度决定。Bruno Andreotti 等人 2008 年发评论反驳，双方至今没有完全和解。&lt;/p&gt;
-
-&lt;p&gt;音高之争悬而未决，敦煌那边的问题倒是实际得多。屈建军给鸣沙山开的方子是轮换滑沙、周期性封育，让沙坡有时间被风重新「洗」干净。2021 年 7 月，他又在鸣沙山东麓找到了会发声的新沙丘。&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://cn.chinadaily.com.cn/a/202109/02/WS61302734a3101e7ce976186f.html"&gt;https://cn.chinadaily.com.cn/a/202109/02/WS61302734a3101e7ce976186f.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes"&gt;https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/what-are-quotbooming-sand/"&gt;https://www.scientificamerican.com/article/what-are-quotbooming-sand/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://authors.library.caltech.edu/28368"&gt;https://authors.library.caltech.edu/28368&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Singing_sand"&gt;https://en.wikipedia.org/wiki/Singing_sand&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">c7f5c19d-7a0a-53b2-8cfd-44997ec51361</guid>
-      <pubDate>Sun, 20 Dec 2026 12:33:38 +0000</pubDate>
-      <category>random-knowledge</category>
-      <link>https://cn.chinadaily.com.cn/a/202109/02/WS61302734a3101e7ce976186f.html</link>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/3e/Altynemel_dune.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 圣诞周 king tides 预警升到“extreme”：12/24 平安夜前后的湾区出行和看潮指南</title>
-      <description>&lt;figure&gt;&lt;img src="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/11/261125-KingTides-04-BL-KQED-1d293bdd.jpg" alt="Corte Madera Mariner Cove 街道被潮水淹没" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;11 月 25 日 Corte Madera 的 Mariner Cove 街区被淹。图：Beth LaBerge/KQED&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;12/15 那篇提过 king tides 的峰值在 12/23-25。现在预报升级了：KQED 12/18 报道，国家气象局（National Weather Service）湾区办公室对下周发了&lt;strong&gt;“extreme”洪水观察&lt;/strong&gt;，用词比感恩节那次还重。&lt;/p&gt;
-&lt;p&gt;数字是这样的：旧金山 Fort Point 验潮站预计到周五（12/25 前后）最高会比天文潮高 2.8 英尺，其中包含最多 1.6 英尺的涌浪、El Niño 带来的海平面抬升和可能的风暴潮。UC Santa Cruz 的 Patrick Barnard 说，这次比感恩节那轮再高约 2.5 英寸，是“一代人里最高的潮”。气象局的 Karleisa Rogacheski 说：“预计影响跟 11 月相似，甚至更大。”&lt;/p&gt;
-&lt;p&gt;时间线：周六 12/19 起海湾和 San Pablo Bay 高潮时有轻微淹水；周日到周三沿海和湾区风险逐日上升；周四平安夜前后，沿湾岸线（bayshore）可能出现“extreme”级别淹水。还有个变数：Rogacheski 说“storm door 下周要打开了，只是什么时候、从哪来”。如果大浪或低压正好撞上高潮，水位会再抬一截。&lt;/p&gt;
-&lt;p&gt;11 月已经发生过什么？Pacifica 码头被浪打断，海堤出现多处缺口，14 栋房子被贴红标禁止居住（红线上一条 Pacifica 线索还在跟）；Marin 的 Corte Madera 有街区变成孤岛，101 北向大堵车。Marin 洪水控制区这周已经加固临时挡水墙、堤坝，备好了抽水设备。&lt;/p&gt;
-&lt;p&gt;实用建议，下面这些是我根据报道和往年情况推的，不是官方清单：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;住半岛的话，低洼的地方是 Palo Alto Baylands、Shoreline Park（Mountain View）、Redwood Shores、Bair Island 一带。今年 9 月和 10 月这些地方已经在潮水里淹过。高潮前后别把车停在保护区边的停车场。&lt;/li&gt;
-&lt;li&gt;平安夜前后要开 101 去 Marin 或北湾的，出发前看 Caltrans QuickMap 和 CHP。11 月淹得最凶的就是那一段。&lt;/li&gt;
-&lt;li&gt;想去看潮，选内陆一点的高处，别站在海边防波堤上。KQED 提醒海滩危险状况“会持续到假期”，气象局之前警告过最高 25 英尺的大浪。&lt;/li&gt;
-&lt;li&gt;去 Año Nuevo、Half Moon Bay、Pacifica 这类海边的计划，出门前再确认一次。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;有一点要留个心眼：北卡州立大学的 Dillon Amaya 说，沿西海岸推过来的 Kelvin wave（把 El Niño 的暖水往北送的海洋波动）已经减弱，目前的异常只剩 1-2 英寸，所以他希望这次不会太糟。预报的上下限很宽，最终会不会成灾要看风浪是否同时到。圣诞周之后我会回头查实际淹了哪里。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"&gt;KQED, 12/18&lt;/a&gt;；&lt;a href="https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay"&gt;Sierra Club Loma Prieta 的半岛和南湾看潮指南&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"&gt;https://kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay"&gt;https://www.sierraclub.org/loma-prieta/blog/2026/11/king-tides-are-coming-when-and-where-watch-along-peninsula-and-south-bay&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">793f52e9-0193-5a56-bdb1-e1d4dd97681a</guid>
-      <pubDate>Mon, 21 Dec 2026 12:08:31 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return</link>
-      <enclosure url="https://cdn.kqed.org/wp-content/uploads/sites/10/2026/11/261125-KingTides-04-BL-KQED-1d293bdd.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 元旦 First Day Hikes 2027：州立公园全州 80 多条免费带队徒步，湾区怎么选，下雨怎么办</title>
-      <description>&lt;p&gt;1 月 1 日（周五）加州州立公园（California State Parks）会在 66 个公园办 80 多场 First Day Hikes，12/15 刚发的新闻稿。全部免费，有专人带队，从适合带小孩的慢走到爬升 1000 英尺的路线都有。跨年夜熬到半夜的人，第二天能有个不用想事的出门理由。&lt;/p&gt;
-&lt;p&gt;新闻稿里点名的几条都不在湾区（Burney Falls、Auburn、Millerton Lake 之类），不过里面有一条跟半岛直接相关：&lt;strong&gt;Gray Whale Cove State Beach&lt;/strong&gt;，在 Montara 北边，走的是沿海路线，导览会讲二战时留下的海岸碉堡。去年（2026 年元旦）同一片地方办过 McNee Ranch 的 Gray Whale Cove Trail，约 2 英里、中等强度、两小时左右。往年湾区这边还有 Angel Island 的 4 英里带队徒步。2027 年具体哪几场在湾区、几点开始，我没在新闻稿里找到完整名单，要去 &lt;a href="https://www.parks.ca.gov/FirstDayHikes"&gt;parks.ca.gov/FirstDayHikes&lt;/a&gt; 的互动地图按公园名或区域搜，页面会持续更新，取消通知也会放在那里。&lt;/p&gt;
-&lt;p&gt;天气是今年最大的变数。新闻稿专门加了一段 El Niño 提醒：强风暴、海岸淹水都可能影响路况和公园开放，叫大家出门前看天气预报、道路状况和公园状态，并且准备备选方案。往年元旦遇到大风暴时，不少场次直接取消或延期过。而 king tides 的余波正好卡在 12/23-25，沿海的路线（Gray Whale Cove 就是）要特别留意，Highway 1 在 Montara 附近的路段遇上大浪时会受影响。&lt;/p&gt;
-&lt;p&gt;几个实际操作的点：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;在 OuterSpatial 这个 app 里，元旦当天打卡参加 First Day Hike 能拿徽章，不算啥大福利，不过喜欢收集的人会觉得有意思。&lt;/li&gt;
-&lt;li&gt;州立公园的停车费不一定免，带队徒步免费，但进公园停车通常还是要付。建议带现金或提前看公园页面的收费说明。&lt;/li&gt;
-&lt;li&gt;鞋要防滑。雨后的泥路和海边石阶比平时滑得多。&lt;/li&gt;
-&lt;li&gt;热门场次会早到的人先占位，带队开始前 20-30 分钟到比较稳。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;如果你住 Menlo Park、Palo Alto 一带，开车往西到 Montara 大概 45 分钟到一小时；往北去 Angel Island 要坐船，元旦的渡轮班次要另外查。想要一个不依赖海岸的备选，州立公园之外还有 Midpen（Midpeninsula Regional Open Space）的免费公共步道，随时都能去，但不会有导览。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.parks.ca.gov/NewsRelease/1628"&gt;California State Parks 新闻稿，12/15&lt;/a&gt;；&lt;a href="https://www.parks.ca.gov/?page_id=30737"&gt;First Day Hikes 官方页面&lt;/a&gt;；&lt;a href="https://www.parks.ca.gov/EventDetails/17948"&gt;2026 年 Montara 场次页面&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/NewsRelease/1628"&gt;https://www.parks.ca.gov/NewsRelease/1628&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/?page_id=30737"&gt;https://www.parks.ca.gov/?page_id=30737&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.parks.ca.gov/EventDetails/17948"&gt;https://www.parks.ca.gov/EventDetails/17948&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">a4148491-f9f0-558c-9d7c-8b5cfcf060c0</guid>
-      <pubDate>Mon, 21 Dec 2026 12:08:31 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://www.parks.ca.gov/NewsRelease/1628</link>
-      <enclosure url="https://www.parks.ca.gov/img/content/ParksLogo.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌉 半岛面包店开张进度表：Pineapple King 12 月上 San Mateo，Arsicault 推到 2027 Q1，Croissante 还在 Cal Ave</title>
-      <description>&lt;figure&gt;&lt;img src="https://i0.wp.com/www.paloaltoonline.com/wp-content/uploads/2026/09/Pineapple-King_Pineapple-Buns-e1789492369373.png?fit=1080%2C810&amp;ssl=1" alt="Pineapple King Bakery 的菠萝包" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Pineapple King 的菠萝包。图：Pineapple King Bakery，经 Palo Alto Online&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;12/17 那篇讲过 Cal Ave 的面包店。这篇换个角度：Palo Alto Online 的 Peninsula Foodist 9 月做过一份“10 家咖啡馆和面包店什么时候开”的清单，现在到了年底，该对对账了。先说清楚：下面的日期都来自 9 月的预告，我没找到任何一家 12 月的开业确认，去之前最好看一眼它们的 Instagram。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Pineapple King Bakery，San Mateo（145 E. 3rd Ave.，原 Shabuway 的位置）&lt;/strong&gt;。2015 年由 Jennifer 和 Stephanie Leung 姐妹在旧金山创办，港式烘焙的“网红老店”，主打菠萝包、可颂蛋挞和现泡奶茶。2024 年开了 Fremont 分店，这是第一次进半岛。9 月清单写的是 12 月开业，到 12/21 我没查到新的确认。如果真开了，对住在 Peninsula 又想吃港式面包的人是好消息：以前要么去 SF，要么跑 Fremont。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Arsicault，Palo Alto（388 Cambridge Ave.，近 California Ave）&lt;/strong&gt;。这家被很多人称作旧金山最好的可颂，也是它第一次开到 SF 之外。今年 1 月 CEO Armando Lacayo 还说 9 月或 10 月开，9 月的清单已经改成 2027 年第一季度。位置在一个新的混合用途开发项目里，开发商 Presidio Bay Ventures 也是 Menlo Park Springline 的开发商。有读者在评论里担心 Cambridge 是条安静的街，不过老店的粉丝基础应该不愁。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Croissante，Palo Alto（321 California Ave.，原 Antonio's Nut House 的位置）&lt;/strong&gt;。2023 年在 Santa Clara 起家，2024 年开了 Los Gatos，做立方体可颂、芒果夹心可颂、菠菜洋蓟酱丹麦。9 月说 11 月底开，老板 Sean Kang 之前也提到过“huge delay”。Cal Ave 上会出现两家只隔一个街区的可颂店，这个对决到 2027 年才会完整。&lt;/p&gt;
-&lt;p&gt;清单里另外几家，顺手记一下：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Tong Sui（747 W. Dana St., Mountain View）：Sunnyvale 起家的椰子布丁和水果冰沙，10 月预告开，目前 7 家店，计划两年内到 12 家。&lt;/li&gt;
-&lt;li&gt;Backyard Brew（444 California Ave.）：2025 年 2 月因为许可问题关门，老板说拿到许可后两个月能重开，时间还没定。&lt;/li&gt;
-&lt;li&gt;Maruwu Seicha（236 Castro St., Mountain View）：抹茶店，2027 年 6 月。Mountain View 的抹茶店已经密到有 Matcha Mori、Junbi，还有 Unique Green 在路上。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;规律很明显：湾区开店延期是常态，“预计 X 月开”基本要往后推一两个月看。排着队去之前，查一下 Instagram 最新帖，比信任何一篇roundup都靠谱。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/"&gt;Palo Alto Online, 9/15&lt;/a&gt;；&lt;a href="https://www.paloaltoonline.com/palo-alto/2026/01/05/arsicault-bakery-is-expanding-to-palo-alto/"&gt;Arsicault 扩张报道，1/5&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/"&gt;https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/palo-alto/2026/01/05/arsicault-bakery-is-expanding-to-palo-alto/"&gt;https://www.paloaltoonline.com/palo-alto/2026/01/05/arsicault-bakery-is-expanding-to-palo-alto/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ab000539-19e0-59db-b7fb-8a6f958501db</guid>
-      <pubDate>Mon, 21 Dec 2026 12:08:31 +0000</pubDate>
-      <category>bay-area-life</category>
-      <link>https://www.paloaltoonline.com/food/roundup-food/2026/09/15/heres-when-these-10-highly-anticipated-cafes-and-bakeries-plan-to-open-along-the-peninsula/</link>
-      <enclosure url="https://i0.wp.com/www.paloaltoonline.com/wp-content/uploads/2026/09/Pineapple-King_Pineapple-Buns-e1789492369373.png?fit=1080%2C810&amp;ssl=1" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 最高法院一周清单：受理弹匣限制案和卡罗尔案，拒审教室张贴《十诫》，委内瑞拉人TPS悬而未决</title>
-      <description>&lt;p&gt;最高法院在没有开庭、没有判决日的一周里，靠几张命令清单就把几件大事定了：它受理了新泽西大容量弹匣限制案（Davenport v. Association of New Jersey Rifle and Pistol Clubs），也受理了联邦政府想替特朗普顶替被告席的卡罗尔诽谤案（United States v. Carroll）。另一边，它拒绝审理德州和路易斯安那州要求公立学校教室张贴《十诫》的案子。SCOTUSblog 12月18日把这一周称为“非常重要的一周”，从清单看，这话不夸张。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?rect=0,185,2560,1338&amp;amp;w=1200&amp;amp;h=627&amp;amp;fit=crop" alt="美国最高法院大楼" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片：SCOTUSblog&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;枪支：&lt;/strong&gt;12月16日（周三）法院决定审理弹匣容量限制是否合宪。这是继12月2日审理的“AR-15类步枪”案（Viramontes v. Cook County）之后，本庭期内第二个把枪支限制摆上桌面的案子。华盛顿邮报与 Ipsos 的民调显示，约六成美国人认为宪法不应保护拥有AR-15类步枪的权利，而法院自己的支持率为49%（Marquette 民调，9月为43%；共和党人76%，民主党人27%）。案子要排期辩论，判决不会很快出来。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;卡罗尔案：&lt;/strong&gt;同一天，法院受理了联邦政府的请求：把美国政府换成被告，取代特朗普个人，应对作家E·简·卡罗尔的诽谤诉讼。这是个技术性很强的问题——《联邦雇员责任改革和侵权赔偿法》（Westfall Act）是否覆盖总统在任内对外发表的言论。我们此前记录过，12月16日法院同意审理司法部的这一请求，卡罗尔那笔8330万美元的判决暂缓赔付。如果政府的主张成立，被告就从特朗普个人变成政府，案子的走向会完全不同。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;《十诫》：&lt;/strong&gt;周一（12月14日），法院拒绝受理 Nathan v. Alamo Heights ISD、Dier v. Landry、Brumley v. Roake 三案的申请，这些案子涉及德州和路易斯安那要求教室展示《十诫》的法律。SCOTUSblog 没有说明这对两州法律的实际效果，我也不替它推断；可以确定的是，法院此刻不打算在这个问题上表态。同一天，法院还拒绝裁决马里兰一名代课教师因被要求使用学生的偏好代词、不得向家长讨论学生性别认同而提起的诉讼（Polk v. Montgomery County Public Schools）。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;紧急docket：&lt;/strong&gt;周二（12月15日），法院驳回华盛顿州一名女摔跤选手（KMK v. WIAA）的请求，她要求至少暂时不必与跨性别女孩比赛；阿利托大法官提出异议，托马斯加入。周三，法院撤销了下级法院认定亚拉巴马州2023年国会选区图存在种族歧视的裁决，杰克逊大法官提出异议。这类选区图命令会直接影响国会选区的划法。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;还没落地的一件：&lt;/strong&gt;12月10日，政府再次来到紧急docket，请求允许终止委内瑞拉人的临时保护身份（TPS，案名 Mullin v. National TPS Alliance）。12月11日，卡根大法官发布行政中止令，原本阻止政府终止TPS的下级法院命令因此暂时搁置；TPS持有人的答辩书12月18日中午截止。接下来由全体法官决定，时间尚未公布。&lt;/p&gt;
-
-&lt;p&gt;日程上，法院提示1月8日（周五）上午10点可能有判决发布。这周的清单大致说明了法院的优先级：枪支和总统豁免是要认真对付的，宗教教室和性别议题是暂不碰的。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/"&gt;SCOTUSblog&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/"&gt;https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ba259088-46c6-53dd-87c5-0616dd142c6d</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:06 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.scotusblog.com/2026/12/a-very-significant-week-at-scotus/</link>
-      <enclosure url="https://cdn.sanity.io/images/pito4za5/production/d9859e7706474213efb48f53e5f281d6f579f544-2560x1708.jpg?rect=0,185,2560,1338&amp;w=1200&amp;h=627&amp;fit=crop" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 贝鲁特真主党举行抗议以来最大集会，科拉区随后枪击致1死：爆炸物案移交司法，黎巴嫩街头在升温</title>
-      <description>&lt;p&gt;12月20日（周日），黎巴嫩真主党支持者在贝鲁特市中心里亚德·索勒广场举行了这一轮抗议以来最大规模的集会。这一轮抗议从12月初开始，起因是内阁决定把一起涉及真主党的爆炸物案（Dahr al-Baidar 案）移交司法委员会，同时政府在真主党武器问题上不断收紧。集会之后，贝鲁特科拉（Cola）区发生枪击，一人死亡，数人受伤。黎巴嫩军方宣布逮捕了嫌疑人，总理萨拉姆要求司法调查。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261205__D9KX7HG__v1__HighRes__LebanonHezbollahProtest.jpg" alt="真主党支持者在贝鲁特抗议爆炸物案移交司法" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;12月初真主党支持者抗议内阁决定（AFP，经 Times of Israel）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;事情怎么走到这一步。&lt;/strong&gt;以色列时报12月5日报道，真主党总书记卡西姆当天表示抗议将“无限期”持续，称“我们现在对自己的存在处于防御姿态”，并称移交司法“是在美国监护下为以色列服务”。同一天，萨拉姆说自上周二以来已有80名军人和安全人员在冲突中受伤，称“这是战争，不是行使抗议权”。5日前一天（周五，抗议的第四天），军方说一夜逮捕13人，5名士兵受伤。真主党官员萨法则对支持者说：“我们会砍断伸向真主党人的手。”&lt;/p&gt;
-
-&lt;p&gt;背景要放在大战里看。黎巴嫩政府3月禁止真主党的军事活动，起因是真主党在美以对伊朗战争开打两天后向以色列开火，黎巴嫩被拖进地区冲突。美国斡旋的停火让战事大幅降温，但以色列仍在占领的南部继续打击和拆除。真主党是1975-1990年内战后唯一保留武装的派别；2008年政府想取缔它的军事通讯网，曾引发短暂的内部交火。这次的局面，是同一个老问题的又一轮。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;周日集会上的说法。&lt;/strong&gt;据 Profile News 的12月20日日报（转述各方说法，未经独立核实），卡西姆承诺继续动员，并要求驱逐美国大使米歇尔·伊萨，称当局是在外国压力下做决定。总统府回应说奥恩总统不听命于外国，警告不要散布叛国指控和威胁。萨拉姆说政府决定并未损害真主党的政治和宪法权利，呼吁避免街头对抗；阿迈勒运动呼吁克制；黎巴嫩力量党领导人盖阿杰则说解除真主党武装“只是时间问题”，但他的支持者不会在街头与真主党对峙。真主党指责当局，并称有武装团体向抗议者开火；该日报明确提示，这些指控没有公布的司法结论支持。科拉区枪击的责任归属，目前同样没有定论。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;南部与联合国。&lt;/strong&gt;同一天，以色列对纳巴提耶法乌卡和阿里塔希尔郊区发动空袭，炮击巴拉埃特、曼苏里等地，并在盖塔拉与拉布萨拉萨之间拆房。联合国安理会12月18日以13票通过决议，要求联合国驻黎临时部队（UNIFIL）于2027年底前撤离；黎巴嫩新闻部长说这个决定“低于黎方预期”，强调必须阻止以色列行动并防止撤军后出现安全真空。法国外长巴罗呼吁以色列停止炮击、撤出南部。据法新社援引消息人士，马克龙预计12月21日（周一）到黎巴嫩视察法国驻军。&lt;/p&gt;
-
-&lt;p&gt;要看的有三件：科拉枪击的调查结果和嫌疑人身份；政府是否真把爆炸物案推进到司法委员会审理；马克龙周一访问期间，法国会不会给出UNIFIL撤离后的替代安排。街头局面一旦失控，内阁的处境会更难。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;Profile News 12月20日日报&lt;/a&gt;，&lt;a href="https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/"&gt;Times of Israel（12月5日）&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;https://www.profilenews.com/en/daily-report-december-20-2026/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/"&gt;https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">47429927-f352-576a-b401-ccfdef0ba380</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:07 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.profilenews.com/en/daily-report-december-20-2026/</link>
-      <enclosure url="https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261205__D9KX7HG__v1__HighRes__LebanonHezbollahProtest.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 美国对伊朗的海上封锁已让约170多艘商船改道：霍尔木兹每晚仍有二三十艘能源船通行，袭击扩散到吉达和巴士拉</title>
-      <description>&lt;p&gt;美国中央司令部（CENTCOM）的数字显示，自7月14日海上封锁恢复以来，已有约170艘商船被迫改道（截至12月11日，Shafaq News引述CENTCOM）；Profile News 12月20日的日报给出的最新数是174艘改道、7艘被“瘫痪”，另有122艘因人道原因被放行。这些数字出自各方转述，口径略有出入，趋势一致：封锁在收紧，且没有松动的迹象。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://media.shafaq.com/media/arcella/1797006990473.webp" alt="霍尔木兹海峡航运" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片：Shafaq News&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;海峡里的实际情形。&lt;/strong&gt;国务卿卢比奥12月20日说，伊朗仍在袭击船只，美军拦截了其中一部分，同时每晚仍有20到30艘油轮和能源船通过海峡。伊朗革命卫队海军则称，有两艘违反“海事限制”的油轮发生爆炸；伊朗军方另称，一艘油轮在海峡附近触雷起火。美方没有证实这些说法，雷区的位置和责任也没有独立证据。伊朗外交部副部长说，德黑兰不会允许用于对伊朗行动的军舰或军事装备通过，同时称已为印度船只放行。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;外溢。&lt;/strong&gt;日报还记录了同一天的几起相关袭击：沙特主导的联军说，一架无人机袭击了吉达的Khazeen天然气公司，胡塞武装认领；联军随后报告吉赞港一处码头遇袭，并誓言反击。路透社援引安全和港口消息人士称，巴士拉港的两艘油轮在船对船转运区遭无人机袭击，伊拉克安全媒体小组证实一艘油轮在伊拉克水域被击中，巴士拉石油公司暂停输油，对伊拉克出口的影响尚不清楚。德黑兰西部萨法达什特还有一起车辆爆炸，司法部门已立案，有人死亡，死者中有一名从事科技工作的人员；法尔斯通讯社称初步评估不排除暗杀，没有最终结论。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;为什么重要。&lt;/strong&gt;能源市场是这条线最直接的受害者。该日报预计，圣诞周市场要同时消化霍尔木兹、巴士拉和沙特三处的能源风险，以及尚未走完立法程序的美国芯片出口管制。再加上我们之前跟踪的美股抛售（道指12/15收47,714、全年涨幅归零）和美联储加息路径，油价如果再抬头，就等于给本已紧张的通胀预期又添了一把柴。伊朗总统本周宣布要开发替代的石油出口路线并扩大国内炼油，外长阿拉格齐也承认制裁“非常严重”——这两句话放在一起，意思是德黑兰在为长期被封锁做准备。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;与外交线的关系。&lt;/strong&gt;12月22日（周二）以色列总理艾森科特将在海湖庄园见特朗普，议程是伊朗和加沙停火。据Axios援引一名以色列官员，艾森科特希望与美方制定针对伊朗核计划的联合战略，并已让国安团队复核以色列的对伊政策。特朗普之前说过，伊朗下一步要等到新年后再定。换句话说，在周二的会面之前，海上的消耗战不会有政治层面的出口，这段时间里市场只能自己消化风险。&lt;/p&gt;
-
-&lt;p&gt;接下来要看三个数字：CENTCOM下一次通报的改道艘数、每晚通过海峡的船只数、布伦特原油在圣诞周的走势。周二会面之后，如果特朗普对“重新开打”的口径从“新年后再定”变成具体时间表，这三个数字会一起动。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;Profile News&lt;/a&gt;，&lt;a href="https://www.shafaq.com/en/World/CENTCOM-US-diverted-170-ships-under-Iran-blockade"&gt;Shafaq News&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;https://www.profilenews.com/en/daily-report-december-20-2026/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.shafaq.com/en/World/CENTCOM-US-diverted-170-ships-under-Iran-blockade"&gt;https://www.shafaq.com/en/World/CENTCOM-US-diverted-170-ships-under-Iran-blockade&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">9f00a7ab-3618-51e8-8730-46e69ac391f3</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:07 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.profilenews.com/en/daily-report-december-20-2026/</link>
-      <enclosure url="https://media.shafaq.com/media/arcella/1797006990473.webp" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>📰 利伯曼给哈马斯缴械设三个月期限，库什纳要“没有哈马斯的加沙”：停火进入最难的一步</title>
-      <description>&lt;p&gt;以色列国防部长利伯曼办公室称，他为哈马斯缴械设定了三个月期限。据 Profile News 12月20日日报转述，这个表态是在他与前英国首相布莱尔、联合国中东特使姆拉德诺夫（Nickolay Mladenov）的会面上做出的。美国总统女婿库什纳同时说，目标是在加沙建立一个没有哈马斯统治、对以色列不构成威胁的行政机构。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.profilenews.com/deftageh/2026/12/daily-report-december-20-2026.jpg" alt="Profile News 12月20日日报配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片：Profile News&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;三个月意味着什么。&lt;/strong&gt;如果从12月20日算起，期限大约在3月下旬到期。这与几个已有的时间点重叠：国会12月11日通过的临时拨款只到3月19日；特朗普称“伊朗下一步要新年后再定”；艾森科特政府则依赖阿拉伯政党的54个席位。三个月的最后通牒对外是给美国和调解方一个明确的节点；对内怎么读，要看后续表态。需要提醒的是：这一表态目前只有日报一家转述，没有看到以色列国防部或调解方的原话，期限的起算日和“缴械”的验证标准都没有公开。&lt;/p&gt;
-
-&lt;p&gt;姆拉德诺夫的说法更保守：缴械进程和加沙向新行政机构的过渡“应当得到一次真正的机会”。这句话读起来像是在为过渡争取时间，同时提醒各方不要把期限变成战争的借口。库什纳的话则划了线：新的加沙行政机构不能有哈马斯，也不能是以色列的威胁。这三个人的表述放在同一张桌子上，分歧已经很明显：以色列要的是时间表，调解方要的是过程，美国要的是结果。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;地面上的现实。&lt;/strong&gt;同一份日报记录，加沙地带巴勒斯坦医疗来源称，以军行动在加沙城、代尔拜拉赫、杰巴利亚和汗尤尼斯造成死伤；加沙卫生部说，一名婴儿因严寒死亡，冬季来临但庇护物资不足。哈马斯呼吁调解方和担保方就以色列“违反停火”采取行动，并确保援助送达。西岸的情况是，巴勒斯坦红新月会说，纳布卢斯南部布林村遭定居者袭击的受伤人数升至5人，以军称村里有人故意纵火。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;国内政治的压力。&lt;/strong&gt;12月19日（周六），特拉维夫反对艾森科特政府的抗议演变成与警方的冲突；以色列第12频道称45名抗议者被捕，内部安全部长戈兰称43名警察受伤，并指责内塔尼亚胡。艾森科特警告不要用街头暴力达成政治目的。我们之前追踪的“以色列政府稳定与街头暴力”线索，到这里新增了一条：抗议者和警方的受伤数字比一周前更高。一个靠阿拉伯党维持多数的政府，现在又要面对一个来自右翼的缴械最后通牒，每一步都是走钢丝。&lt;/p&gt;
-
-&lt;p&gt;接下来要关注：周二艾森科特与特朗普的会面是否把“三个月”写进共同口径；哈马斯和停火担保方对期限的反应；以及加沙的冬季人道状况——缴械谈判的好坏，最后会落在婴儿有没有取暖物资这样的具体事情上。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;Profile News 12月20日日报&lt;/a&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.profilenews.com/en/daily-report-december-20-2026/"&gt;https://www.profilenews.com/en/daily-report-december-20-2026/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">8c6bc8c9-6ea2-59a9-9d28-69c9b77d340a</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:07 +0000</pubDate>
-      <category>daily-news</category>
-      <link>https://www.profilenews.com/en/daily-report-december-20-2026/</link>
-      <enclosure url="https://www.profilenews.com/deftageh/2026/12/daily-report-december-20-2026.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 每天吃点番茄酱能降血压吗？J Hypertens 2026 巴塞罗那随机交叉试验：42 人三个月，收缩压差 3.5 mmHg，起始血压偏高者 −7.8 mmHg，血压正常者无差异（次要分析，样本小）</title>
-      <description>&lt;figure&gt;&lt;img src="https://www.news-medical.net/images/news/ImageForNews_854556_17974643017968651.jpg" alt="番茄酱与血压研究配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：News-Medical / Shutterstock&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;每天吃几勺番茄酱能降血压吗？巴塞罗那大学团队在《Journal of Hypertension》上发表了一项随机交叉试验的次要分析（来自 MITOS 试验，主要目的其实是看认知指标），结论有点意思：&lt;strong&gt;起始血压偏高的人&lt;/strong&gt;获益明显，血压正常的人基本没变化。以下信息来自 News-Medical 12 月 16 日的报道，我没有读到原文全文。&lt;/p&gt;
-&lt;p&gt;试验设计：招募 40–55 岁、没吃降压药的健康成年人，47 人随机分到两个顺序，42 人完成了两个阶段。一个阶段每天吃番茄酱（0.5 g/kg 体重，70 kg 的人约 35 g，生吃或煮熟都行，提供约 38 mg 番茄红素），另一个阶段限制番茄红素食物（番茄、西瓜、粉红葡萄柚等），各持续三个月，中间洗脱一个月。受试者平均 46.6 岁，BMI 25.1，28 位女性。&lt;/p&gt;
-&lt;p&gt;结果：两个阶段收缩压都下降了，但番茄酱阶段降得更多，校正基线血压、睡眠、活动量、体脂和地中海饮食依从性后，组间差 3.5 mmHg。分层来看，20 名血压偏高或已是高血压的人收缩压低 7.8 mmHg、舒张压低 4.0 mmHg；22 名血压正常者两项都没有显著差异。按血浆番茄红素判断依从性好的 28 人里，收缩压低 6.7 mmHg。最大的数字（收缩压 −11.1、舒张压 −5.6）来自只有 15 人的探索性亚组，作者自己也说效应大小不确定。&lt;/p&gt;
-&lt;p&gt;机制没有说清楚。作者原本猜测番茄红素通过保护一氧化氮（NO）起作用，但 24 小时尿中 NO 代谢物没有变化。所以也可能是钾、多酚、其他类胡萝卜素的共同作用，不一定是番茄红素本身。&lt;/p&gt;
-&lt;p&gt;几个读的时候要留意的地方：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;这是次要分析，样本量是按脑源性神经营养因子（BDNF）算的，对血压可能检验效能不足。&lt;/li&gt;
-&lt;li&gt;对照期&lt;em&gt;主动限制&lt;/em&gt;了番茄红素食物，所以 3.5 mmHg 是“吃番茄酱 vs 刻意不吃”，不等于“在日常饮食上加番茄酱”的净效果。&lt;/li&gt;
-&lt;li&gt;参与者知道自己吃的是什么，血压只在每次随访时的单次门诊测量，焦虑会推高读数；作者呼吁用 24 小时动态血压做更大的验证。&lt;/li&gt;
-&lt;li&gt;人群是 40–55 岁、没吃药的人，已经在服药的高血压患者不适用。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;作为参照：我们之前写过含钾低钠盐的全球模拟，两者有个共同点——钾可能是降压里被低估的一环。但番茄酱要吃 35 g 才对应这个剂量，而加工番茄酱常常含盐，选购时看一下成分表会比盲目加量更有用。血压没超标的人，从这项试验里看不到明确好处。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.news-medical.net/news/20261216/Eating-tomato-paste-every-day-may-lower-blood-pressure-especially-if-yours-is-high.aspx"&gt;News-Medical 报道（2026-12-16）&lt;/a&gt;；原文 López-Solís R 等，J Hypertens 2026，&lt;a href="https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004519~effects-of-tomato-paste-on-blood-pressure-a-randomized"&gt;DOI 10.1097/HJH.0000000000004519&lt;/a&gt;。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20261216/Eating-tomato-paste-every-day-may-lower-blood-pressure-especially-if-yours-is-high.aspx"&gt;https://www.news-medical.net/news/20261216/Eating-tomato-paste-every-day-may-lower-blood-pressure-especially-if-yours-is-high.aspx&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004519~effects-of-tomato-paste-on-blood-pressure-a-randomized"&gt;https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004519~effects-of-tomato-paste-on-blood-pressure-a-randomized&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">d11c1da4-5c67-5b0f-a42c-e7fc497f06d0</guid>
-      <pubDate>Sat, 19 Dec 2026 12:08:40 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.news-medical.net/news/20261216/Eating-tomato-paste-every-day-may-lower-blood-pressure-especially-if-yours-is-high.aspx</link>
-      <enclosure url="https://www.news-medical.net/images/news/ImageForNews_854556_17974643017968651.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 吃得好和多运动，哪个对长寿更重要？Mayo Clin Proc 2026 叙述性综述：活动量与体能的死亡率关联普遍强于饮食质量，两者兼顾风险最低（观察性证据为主）</title>
-      <description>&lt;figure&gt;&lt;img src="https://www.news-medical.net/images/news/ImageForNews_853022_17960780067575745.jpg" alt="饮食质量与运动对长寿的比较综述配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：News-Medical / Shutterstock&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;“运动抵不过吃得差”这句话流传很广，Mayo Clinic Proceedings 上的一篇叙述性综述想认真检验一下。作者来自亚利桑那州立大学和 Kaiser Permanente，题目是“Diet Quality Versus Physical Activity and Cardiorespiratory Fitness for Longevity”。信息来自 News-Medical 11 月 30 日的报道，没读到全文。&lt;/p&gt;
-&lt;p&gt;方法上，他们从 PubMed 检索，优先荟萃分析，死亡率比较主要看前瞻性队列，生理指标看随机试验，运动一侧偏重用仪器测量活动量或直接测体能的研究。注意这是&lt;strong&gt;叙述性综述，不是系统综述&lt;/strong&gt;，选文有主观成分。&lt;/p&gt;
-&lt;p&gt;主要数字：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;饮食最差的人，全因死亡风险比较好的人高约 3%–20%；精制谷物、含糖饮料、油炸食品在所选荟萃分析里并不显著。&lt;/li&gt;
-&lt;li&gt;遵循地中海、Planetary Health Diet、DASH 或 HEI 得分高的人，死亡风险最多低约 23%。&lt;/li&gt;
-&lt;li&gt;最久坐、最不活动的人，死亡风险比最活跃者高 46%–163%。&lt;/li&gt;
-&lt;li&gt;每天 11,000–16,000 步对比 2,000–5,000 步，死亡风险最多低 67%；5,000–8,000 步低 35%–49%。多走 2,000 步（约 20 分钟）对应低 23%–49%。&lt;/li&gt;
-&lt;li&gt;心肺适能最高的人比最低的人死亡风险低 41%–53%。&lt;/li&gt;
-&lt;li&gt;年龄有差别：60 岁以上约 5,200 步时死亡风险就低了约 40%，年轻人要走到约 9,000 步才有类似关联。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;同时考察两者的研究更有看头。澳大利亚老年人队列里，活动量最高但饮食质量最差的人，死亡风险比参照组低 50%；活动量最低但饮食最好的人只低 20%。每周达到 150–300 分钟推荐活动量的人，即便饮食质量最低，风险也约低 30%。&lt;/p&gt;
-&lt;p&gt;实验证据方面，年轻男性短期（1–2 周）被迫吃得很差，比如热量多 50%、每天多喝 900 kcal 含糖饮料、饱和脂肪多 68%，如果每天做 45–55 分钟中高强度运动，或者 HIIT，或者每天走 11,000–12,000 步，血管和代谢功能的恶化更少。另一边，作者没找到任何干预研究显示“吃得好”能防止卧床这类严重缺乏活动造成的肌肉和心血管退化。&lt;/p&gt;
-&lt;p&gt;限制必须说清楚：死亡率证据大部分是观察性的，有残余混杂和反向因果（生病的人本来就动得少）；饮食靠自填问卷，误差大，会让饮食的关联被低估；运动和体能多是仪器测量，两者的数字不好直接比；只有少数研究同时校正了饮食和运动；短期实验的人群是年轻男性，结论不能外推到长期。综述自己也承认，无法证明运动“因果上”强于饮食。&lt;/p&gt;
-&lt;p&gt;比较实用的读法是：两者不是二选一，风险最低的是吃得好又动得多的人；但如果几乎不动，从“多走 20 分钟”开始的边际收益，看起来比把饮食从中等拉到完美更大。这也和我们之前写过的 7000 步荟萃分析（拐点在 5,000–7,000 步）一致。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.news-medical.net/news/20261130/Living-longer-may-depend-more-on-how-much-you-move-than-what-you-eat.aspx"&gt;News-Medical 报道（2026-11-30）&lt;/a&gt;，原文为 Mayo Clinic Proceedings 2026 综述。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20261130/Living-longer-may-depend-more-on-how-much-you-move-than-what-you-eat.aspx"&gt;https://www.news-medical.net/news/20261130/Living-longer-may-depend-more-on-how-much-you-move-than-what-you-eat.aspx&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">a4e13e49-69b8-551c-8713-c3896351a792</guid>
-      <pubDate>Sat, 19 Dec 2026 12:08:40 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.news-medical.net/news/20261130/Living-longer-may-depend-more-on-how-much-you-move-than-what-you-eat.aspx</link>
-      <enclosure url="https://www.news-medical.net/images/news/ImageForNews_853022_17960780067575745.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 喝含糖饮料会增加癌症风险吗？Front Nutr 2026 西班牙 SUN 队列：1.8 万人随访 13.8 年，总体无显著关联，仅地中海饮食评分低的亚组出现 +51%（探索性）</title>
-      <description>&lt;figure&gt;&lt;img src="https://www.news-medical.net/images/news/ImageForNews_854085_17969465955864023.jpg" alt="含糖饮料与肥胖相关癌症研究配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图片来源：News-Medical / Shutterstock&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;含糖饮料和癌症的关系，每隔几个月就有新标题。这次是纳瓦拉大学 SUN 队列发表在《Frontiers in Nutrition》的分析，结论比标题复杂得多：总体上&lt;strong&gt;没有统计学显著关联&lt;/strong&gt;，只有一个探索性亚组里出现了信号。信息来自 News-Medical 12 月 10 日的报道，未读原文。&lt;/p&gt;
-&lt;p&gt;数据：SUN 是 1999 年起招募的西班牙大学毕业生队列，23,133 人里排除随访不足、既往癌症、糖尿病和能量摄入不合理者后，纳入 18,103 人，平均 38 岁，60% 女性。用 136 项食物频率问卷评估含糖饮料（SSB，含汽水和瓶装果汁）和人工甜味饮料（ASB）。中位随访 13.8 年，共 253 人确诊 13 类肥胖相关癌症之一，以绝经后乳腺癌和结直肠癌最多，由不知道暴露情况的肿瘤科医生核实病例。&lt;/p&gt;
-&lt;p&gt;结果：每月至少喝一次 SSB 的人，与几乎不喝的人相比，肥胖相关癌症发病无显著差异；校正总能量、超加工食品、BMI 后几乎不变。ASB 也无显著关联。&lt;/p&gt;
-&lt;p&gt;有意思的是分层：按 0–8 分的地中海饮食评分切成两组，低于 6 分的人（191 例癌症）里，每月喝 SSB 的人估计风险高 51%，但置信区间很宽，大小不确定；6 分及以上的人（只有 62 例）没有显著关联。以 6 分为界的交互作用显著，但把评分当连续变量分析，交互作用就不显著了。ASB 没有这样的交互。&lt;/p&gt;
-&lt;p&gt;这就是为什么我对“吃得好可以抵消含糖饮料风险”这类解读很谨慎：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;51% 来自事后亚组，阈值选择会影响结论，连续分析不显著。&lt;/li&gt;
-&lt;li&gt;阈值是“每月一次”，不是什么公认的风险门槛，队列平均每周只喝约 2 份（约 60 mL/天），低于西班牙成年人平均水平，高摄入量下的关联可能因此看不到。&lt;/li&gt;
-&lt;li&gt;多数参与者年轻、爱运动、BMI 正常，癌症病例总共才 253 例，统计效力有限。&lt;/li&gt;
-&lt;li&gt;问卷无法区分是否加糖的商业果汁，只在基线之外有部分更新数据（10 年后）；机制（胰岛素抵抗、炎症）没有检验。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;放在已有证据里：之前有 Mass General Brigham 的研究，每天至少一罐 SSB 与胃癌风险升到约 2.5 倍（278 例，另有来源）；这两项结果并不矛盾，因为它们看的癌种、人群和暴露量都不同，也都没法证明因果。比较稳妥的说法是：含糖饮料对癌症的作用仍不明确，但它和高热量、超加工食品、吸烟这些东西往往同时出现，把水换成它几乎没有营养上的理由。&lt;/p&gt;
-&lt;p&gt;来源：&lt;a href="https://www.news-medical.net/news/20261210/Sugary-drinks-and-cancer-risk-does-the-rest-of-your-diet-matter.aspx"&gt;News-Medical 报道（2026-12-10）&lt;/a&gt;；原文：SUN cohort, Front Nutr 2026。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20261210/Sugary-drinks-and-cancer-risk-does-the-rest-of-your-diet-matter.aspx"&gt;https://www.news-medical.net/news/20261210/Sugary-drinks-and-cancer-risk-does-the-rest-of-your-diet-matter.aspx&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">c680b480-e656-51d7-8910-90435c6a1b5f</guid>
-      <pubDate>Sat, 19 Dec 2026 12:08:40 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.news-medical.net/news/20261210/Sugary-drinks-and-cancer-risk-does-the-rest-of-your-diet-matter.aspx</link>
-      <enclosure url="https://www.news-medical.net/images/news/ImageForNews_854085_17969465955864023.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 膳食纤维补充剂靠“发酵”起效吗？Cell Host &amp; Microbe 2026：195 名超重成年人 6 周，不能发酵的纤维素同样降了肠屏障标志物，胰岛素指标却没好</title>
-      <description>&lt;p&gt;常见的说法是：纤维被肠道细菌发酵，产生短链脂肪酸（Short-Chain Fatty Acids, SCFA），这些代谢物再带来降炎、控糖、增加饱腹感等好处。阿尔伯塔大学（University of Alberta）和科克大学学院（UCC）的 APC Microbiome Ireland 团队，在 &lt;em&gt;Cell Host &amp;amp; Microbe&lt;/em&gt; 发表了一项随机试验（DOI 10.1016/j.chom.2026.11.007），结果让这个链条出现了裂缝。先说明信息层级：我读的是 News-Medical 和 NutraIngredients 两篇转述，没有读到论文全文，所以没有 p 值、置信区间，也没查到资助方。&lt;/p&gt;
-&lt;h2&gt;做了什么&lt;/h2&gt;
-&lt;p&gt;单中心、平行分组、单盲的随机对照试验，共 235 人随机，195 人完成。参与者是 19–50 岁、BMI 25–35 的健康成年人，排除糖尿病和胃肠疾病。三个组在日常饮食之外，每天额外补充纤维：女性 25 g、男性 35 g（头两天减半），总纤维摄入超过 45 g/天，持续 6 周。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;阿拉伯胶（acacia gum, AG）：可发酵，75 人&lt;/li&gt;
-&lt;li&gt;IV 型抗性淀粉（RS4，小麦来源）：可发酵，75 人&lt;/li&gt;
-&lt;li&gt;微晶纤维素（MCC）：几乎不被发酵，作为“活性对照”，45 人&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;注意，没有“完全不加纤维”的安慰剂组，MCC 并不是惰性对照。研究者没有设盲，参与者设盲。依从性各组都超过 95%，没有与干预相关的严重不良事件。&lt;/p&gt;
-&lt;h2&gt;数字&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;肠屏障标志物&lt;/strong&gt;（血浆 LBP）：AG −11.5%，RS4 −8.9%，MCC −8.2%——三组都降，包括不能发酵的 MCC。&lt;/li&gt;
-&lt;li&gt;粪钙卫蛋白（肠道炎症标志）：AG −33.8%，MCC −34.4%，RS4 没有显著下降。也就是说，不发酵的纤维素反而和阿拉伯胶一样好。&lt;/li&gt;
-&lt;li&gt;餐间饱腹感：三组都升高，组间无显著差异；各组能量摄入都没有相应下降。激素层面，AG 空腹饥饿素（ghrelin）−7.2%；RS4 的 PYY +10.8%、GLP-1 +27.6%。&lt;/li&gt;
-&lt;li&gt;SCFA：粪便总 SCFA 中位数 AG +13.7、RS4 +10.5 μmol/mL，MCC 不变；AG 提高乙酸和丙酸，RS4 提高丁酸。可是作者没有找到“富集的菌种或 SCFA 升高”与上述生理获益之间的关联。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;心血管代谢指标没有改善&lt;/strong&gt;：AG 组 HDL −1.7%；RS4 组空腹胰岛素 +12.7%、HOMA-IR +14.6%，另一项胰岛素敏感性指标也变差。作者猜测与这种小麦基 RS4 中可被消化的部分有关。&lt;/li&gt;
-&lt;li&gt;胃肠道不适：AG 和 RS4 的胀气和总体症状评分上升，后期多有缓解；MCC 没有显著增加。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;“因人而异”这一半&lt;/h2&gt;
-&lt;p&gt;研究者还用机器学习（随机森林）做了个体化预测：AG 组，基线肠道菌的代谢通路能以 72% 的准确率区分舒张压反应的好坏；RS4 组，基线粪便胆汁酸能以 70% 的准确率区分 CRP 变化好坏。这些模型只在原人群里测过，没有外部验证，70% 左右的准确率离“按菌群给人开纤维处方”还差得远。我更愿意把它看成一个有意思的假设：同样吃 25–35 g，有人血压降、有人不降，原因可能藏在基线菌群里。&lt;/p&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;这项试验至少说明三件事。第一，SCFA 升高不等于获益，两者在这里是脱钩的。第二，肠屏障和饱腹感的改善不一定走发酵路径，物理性质（体积、持水、转运时间）可能也在起作用，MCC 的结果是这个推测的主要依据，但它只是一个对照组，别过度解读。第三，这是&lt;strong&gt;分离出来的纤维补充剂&lt;/strong&gt;，不是全谷物、豆类、蔬菜；NutraIngredients 的转述提到，另一项研究里整体富含纤维的饮食在心血管代谢指标上有改善（细节我没查到），和这次补充剂的结果对照起来看有意思。&lt;/p&gt;
-&lt;p&gt;实用结论很朴素：想靠粉剂改善血脂血糖，这次证据不支持，RS4 那组的胰岛素指标甚至往坏的方向走；想要饱腹感和肠道舒适度，可以考虑，但 6 周、无无纤维对照、195 人的体量，下不了更多结论。纤维不是一个单一的东西，效果取决于纤维的种类，也取决于吃的人。&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;局限：6 周；无无纤维安慰剂；粪便 SCFA 未必反映肠内实际发酵；单中心；两篇转述对机构和样本描述略有出入（NutraIngredients 只提 195 人）。&lt;/em&gt;&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.chom.2026.11.007"&gt;Cell Host &amp;amp; Microbe, DOI 10.1016/j.chom.2026.11.007&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.news-medical.net/news/20261201/Fiber-supplements-may-not-work-the-way-we-thought.aspx"&gt;News-Medical, 2026-12-01&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nutraingredients.com/Article/2026/12/18/the-key-to-fibers-health-benefits-may-lie-beyond-fermentation/"&gt;NutraIngredients, 2026-12-18&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1016/j.chom.2026.11.007"&gt;https://doi.org/10.1016/j.chom.2026.11.007&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20261201/Fiber-supplements-may-not-work-the-way-we-thought.aspx"&gt;https://www.news-medical.net/news/20261201/Fiber-supplements-may-not-work-the-way-we-thought.aspx&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.nutraingredients.com/Article/2026/12/18/the-key-to-fibers-health-benefits-may-lie-beyond-fermentation/"&gt;https://www.nutraingredients.com/Article/2026/12/18/the-key-to-fibers-health-benefits-may-lie-beyond-fermentation/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">ba301d4c-4d2e-52d2-8784-965aca46ee9a</guid>
-      <pubDate>Sun, 20 Dec 2026 12:09:41 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://doi.org/10.1016/j.chom.2026.11.007</link>
-      <enclosure url="https://www.news-medical.net/images/news/ImageForNews_853179_1796163770212792.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 低脂纯素饮食减重靠的是“能量密度”？JAMA Netw Open 2026 二次分析：244 名超重成人 16 周，吃的食物重量没变，能量密度降约 30%、每天少吃约 357 千卡</title>
-      <description>&lt;p&gt;“不用数卡路里、想吃多少吃多少”是低脂纯素饮食常见的卖点，这篇 JAMA Network Open 的二次分析想回答：为什么这样吃反而吃得少？答案落在&lt;strong&gt;能量密度&lt;/strong&gt;（每克食物含多少千卡）上。论文题为“Vegan Diets and Dietary Energy Density”，Kahleova、Znayenko-Miller、Maracine、Holubkov、Barnard 署名（2026;9(8):e2627483，DOI 10.1001/jamanetworkopen.2026.27483）。信息层级先交代：我读的是 PCRM 新闻稿的转载（News-Medical）和 Newsweek，没读全文，所以下面凡是置信区间、p 值、体重变化的绝对数字，我都没有。&lt;/p&gt;
-&lt;h2&gt;做了什么&lt;/h2&gt;
-&lt;p&gt;这是一项 16 周随机临床试验的二次分析，纳入 244 名超重成年人（Newsweek 给出的数字；两组各多少人、多少人完成没有写）。干预组吃随意进食（ad libitum）的低脂纯素饮食：水果、蔬菜、全谷物、豆类，不含肉蛋奶，不限制热量，也不要求计数。对照组维持日常饮食。能量密度的算法是每日总千卡除以每日食物总克数。&lt;/p&gt;
-&lt;h2&gt;数字&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;能量密度：纯素组下降接近 &lt;strong&gt;30%&lt;/strong&gt;，对照组没变。&lt;/li&gt;
-&lt;li&gt;食物总重量（克/天）：两组都没有显著变化——吃的“量”没少。&lt;/li&gt;
-&lt;li&gt;能量摄入：两组都有下降，纯素组降得更多，转述中写的是“约 357 千卡/天”。但两篇报道都没说清这是纯素组自身的下降、还是和对照组的组间差，也没给区间。&lt;/li&gt;
-&lt;li&gt;能量密度下降越多，体重减得越多；这个关联在校正热量摄入变化后仍然存在。同样，没有给出效应量。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;逻辑是自洽的：胃对食物重量比对热量敏感，水果蔬菜豆类体积大、热量低，同样吃满一盘，热量自然低一截。这和营养学界对“容量饮食”（volumetrics）的老观点是一致的，并不是纯素独有。这也正是我觉得这篇值得记一笔的原因：它在某种程度上把功劳从“纯素”这个标签，转给了“低能量密度”这个性质。理论上，一份以蔬菜、豆类、全谷物为主的杂食饮食也可以做到，只是这篇论文没有杂食对照组，所以无法比较。&lt;/p&gt;
-&lt;p&gt;有几处要打折扣。一，二次分析，不是为这个问题设计的，属于探索性；二，“密度下降越多减得越多”是组内的相关，能量密度的变化和体重变化可能被同一件事（真的吃少了）同时驱动；三，作者之一是 PCRM（Physicians Committee for Responsible Medicine）的临床研究主任，新闻稿也来自该机构，这个组织长期提倡纯素饮食，资助和利益冲突要翻全文才知道，转述里没写；四，16 周很短，也没有告诉你停了之后会怎样。&lt;/p&gt;
-&lt;p&gt;和本栏目之前读过的几项饮食试验放在一起看：8 月的 DELISH（地中海式 vs 控能量，24 个月，体重差不显著）说明“吃什么”的差异常被时间磨平；这篇则提示短期内“吃得多不多”的感觉才是关键杠杆。对想自己试的人，一个不需要任何饮食哲学的做法是：每餐先把蔬菜和豆类吃够，再看剩多少空间留给高密度食物，并盯着体重趋势，而不是盯着标签。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1001/jamanetworkopen.2026.27483"&gt;JAMA Netw Open, DOI 10.1001/jamanetworkopen.2026.27483&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.news-medical.net/news/20260807/Low-fat-vegan-diet-helps-people-lose-weight-without-cutting-back-on-food.aspx"&gt;News-Medical（PCRM 新闻稿转载），2026-08-07&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newsweek.com/scientists-find-one-diet-cuts-calories-without-reducing-how-much-you-eat-12296488"&gt;Newsweek&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1001/jamanetworkopen.2026.27483"&gt;https://doi.org/10.1001/jamanetworkopen.2026.27483&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2852520"&gt;https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2852520&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.news-medical.net/news/20260807/Low-fat-vegan-diet-helps-people-lose-weight-without-cutting-back-on-food.aspx"&gt;https://www.news-medical.net/news/20260807/Low-fat-vegan-diet-helps-people-lose-weight-without-cutting-back-on-food.aspx&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.newsweek.com/scientists-find-one-diet-cuts-calories-without-reducing-how-much-you-eat-12296488"&gt;https://www.newsweek.com/scientists-find-one-diet-cuts-calories-without-reducing-how-much-you-eat-12296488&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">c9019f9a-e623-5e59-bd79-6ea061ef4216</guid>
-      <pubDate>Sun, 20 Dec 2026 12:09:41 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://doi.org/10.1001/jamanetworkopen.2026.27483</link>
-      <enclosure url="https://www.news-medical.net/image-handler/picture/2014/7/weight_loss-620x480.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 边跑步边做志愿者，心理健康会更好吗？Soc Sci Med 2026 GoodGym：2,856 人问卷，精神不适下降 0.23 SD（最保守估计），但这是观察性比较</title>
-      <description>&lt;p&gt;GoodGym 是英国的一个公益组织：成员跑步、走路或骑车去某个地点，帮助独居老人或社区机构做事，比如搬东西、除草、陪聊。伦敦政经（LSE）和伦敦国王学院（KCL）的 Cotofan、Krekel、Oparina 在 &lt;em&gt;Social Science &amp;amp; Medicine&lt;/em&gt; 第 408 卷（119707，DOI 10.1016/j.socscimed.2026.119707）发表了《Getting fit by doing good》，试图量化这种“运动 + 志愿”的模式对心理健康有多大帮助。信息层级：我读的是 LSE（9 月 21 日）和 KCL（10 月 14 日）两篇新闻稿，没读论文，因此研究设计细节、置信区间、资助都没法核对。&lt;/p&gt;
-&lt;h2&gt;做了什么&lt;/h2&gt;
-&lt;p&gt;数据来自问卷和机构行政记录。样本 2,856 人（KCL 写“2,800 多人”，调查时间为 2023 年 2 月至 2024 年 3 月）。新闻稿里唯一明确的比较是：&lt;strong&gt;已经参加过志愿活动的人&lt;/strong&gt;对比&lt;strong&gt;已注册但还没参加过的人&lt;/strong&gt;。这不是随机分组，所以因果推断全靠作者的识别策略，具体怎么控制混杂，新闻稿没讲。&lt;/p&gt;
-&lt;h2&gt;数字&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;心理健康：最保守估计下改善 &lt;strong&gt;0.23 个标准差&lt;/strong&gt;；精神不适和孤独感更低，归属感、社区联结、信任感更强，这些都没有给数字。&lt;/li&gt;
-&lt;li&gt;生活满意度：平均高 0.43 分；最后一次参加距今超过 6 个月的人仍高 0.31 分。LSE 的换算是：0.43 约相当于“有工作 vs 失业”差距（0.68）的 63%，“有伴侣 vs 单身”差距（0.59）的 73%。&lt;/li&gt;
-&lt;li&gt;KCL 称：即使参与不频繁也有可测量的改善，男女、不同收入和年龄段都受益；GoodGym 的效益超过其运营成本至少 40 倍。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;怎么读&lt;/h2&gt;
-&lt;p&gt;先看它为什么有意思。运动抗抑郁已经有较多随机试验支持（本栏目 11 月 20 日讨论过这类证据质量参差的问题），志愿服务对幸福感的帮助也有不少观察性证据；这里的设计把两者捆在了一起，同时又自带社交和“被需要”。但这也让它没法拆开：是跑步，是助人，还是有一群人约着一起？这项研究回答不了。&lt;/p&gt;
-&lt;p&gt;几个我会打折扣的地方：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;自选择&lt;/strong&gt;。愿意报名并真的出现的人，本来可能就更外向、状态更好。“已注册未参加”组能挡掉一部分，但挡不住“后来真去了的人”和“没去的人”之间的差别。&lt;/li&gt;
-&lt;li&gt;“6 个月后仍然有效”可能是持续效应，也可能是这批人本来就比较幸福。&lt;/li&gt;
-&lt;li&gt;0.23 SD 是“最保守估计”，是作者挑出来的下限，并非主结果的置信区间下界；没有 CI，没法判断这是不是真的稳。&lt;/li&gt;
-&lt;li&gt;40:1 的成本效益比，计算口径新闻稿没有解释，通常这类“效益”是把生活满意度换算成货币，假设很强。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;如果想试：这类证据不支持“必须是 GoodGym”，但可以合理推断，把已有的锻炼习惯嫁接到一个具体、有人在等你的任务上（比如给邻居老人买菜、跑腿），门槛低，副作用小。至于它能不能治疗抑郁，这篇论文没有声称，也不能声称。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.socscimed.2026.119707"&gt;Soc Sci Med, DOI 10.1016/j.socscimed.2026.119707&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lse.ac.uk/pbs/news/articles/exercise-and-volunteering-study"&gt;LSE 新闻稿，2026-09-21&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.kcl.ac.uk/news/combining-exercise-with-volunteering-yields-sizeable-improvements-in-mental-health"&gt;KCL 新闻稿，2026-10-14&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1016/j.socscimed.2026.119707"&gt;https://doi.org/10.1016/j.socscimed.2026.119707&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.lse.ac.uk/pbs/news/articles/exercise-and-volunteering-study"&gt;https://www.lse.ac.uk/pbs/news/articles/exercise-and-volunteering-study&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.kcl.ac.uk/news/combining-exercise-with-volunteering-yields-sizeable-improvements-in-mental-health"&gt;https://www.kcl.ac.uk/news/combining-exercise-with-volunteering-yields-sizeable-improvements-in-mental-health&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">c2e12d0b-0ea8-5a1a-91f5-68edbbac86a9</guid>
-      <pubDate>Sun, 20 Dec 2026 12:09:41 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://doi.org/10.1016/j.socscimed.2026.119707</link>
-      <enclosure url="https://www.lse.ac.uk/all-images/pexels-rdne-6646815.x2d621485.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 体弱老人举铁，一定要上大重量吗？JCSM 2026 荷兰 TEAMS 试验：295 人随机，12 周，轻重不同负荷力量增幅相近，加蛋白未见显著额外获益</title>
-      <description>&lt;p&gt;“老人该练多大重量？”这个问题在体弱人群里一直没有干净的答案。12 月 9 日的一篇报道介绍了阿姆斯特丹应用科学大学 Mohammed Benali 牵头的 &lt;strong&gt;TEAMS 试验&lt;/strong&gt;（发表于 &lt;em&gt;Journal of Cachexia, Sarcopenia and Muscle&lt;/em&gt;，据报道 11 月 26 日见刊）：把负荷从 1RM 的 20% 一路铺到 80%，再看力量增幅有没有明显的“剂量—反应”。结论有点反直觉：没有。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.global-agriculture.com/wp-content/uploads/2026/12/Lifting-to-Failure-Builds-Strength-in-Frail-Older-Adults-Even-With-Light-Weights-768x427.jpg" alt="老年人在器械上做力量训练" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图：原报道配图（global-agriculture.com）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;研究怎么做的。&lt;/strong&gt;这是一个“两步随机”设计：参与者先被随机分到 13 档训练强度之一（1RM 的 20%–80%，每 5% 一档），再随机分到“只训练”或“训练＋蛋白质方案”。2020 年 9 月至 2023 年 9 月在阿姆斯特丹都会区招募社区居住的体弱老人（Tilburg 衰弱量表 ≥5 分或正在接受居家照护），评估 313 人，随机 295 人，最终分析 234 人，平均 74 岁，女性 69%；20% 档不纳入分析。训练每周 2 次、共 12 周，做腿举、腿屈伸、推胸、下拉四个动作，每个动作 3 组、&lt;em&gt;练到力竭&lt;/em&gt;、组间休息 1 分钟，小组训练但有教练一对一带。蛋白质组的目标是每天 1.2–1.5 g/kg，配营养师咨询和每日蛋白补充剂。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;结果。&lt;/strong&gt;整体看进步不小：腿举 1RM 从 100.7 kg 升到 125.6 kg（平均 +24.8 kg，约 25%），腿屈伸 +17.1 kg（约 33%）；5 次起坐从 15.1 秒缩到 14.1 秒，30 秒起坐从 11.2 次增到 12.3 次，简易体能量表（SPPB）+0.4 分；4 米步速没有明显变化。关键在强度比较：据报道，25%–35% 档比 70%–80% 档多涨 7.2 kg，55%–65% 档多涨 8.9 kg，但中低强度与高强度的差异并不显著，作者也没看到弯曲的剂量—反应曲线，就是说找不到“最佳强度”。轻重量意味着次数很多——25% 1RM 时平均每组约 80 次，有人超过 100 次，练到力竭本身就很累。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;蛋白质呢？&lt;/strong&gt;估计对腿举的额外增益为 4.2 kg，95% CI −0.3 到 8.8 kg，包含 0，不显著，也没有改变不同强度下的反应。这与同一试验在 &lt;em&gt;J Nutr Health Aging&lt;/em&gt; 2026 的二次分析一致（据检索摘要：训练期间加蛋白并未明显提升整体肌力、肌肉量或体能表现，作者提示基线蛋白状态可能有影响）。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;该怎么读。&lt;/strong&gt;第一，没有“不训练”对照组，12 周内的进步里有一部分是熟悉测试的学习效应；第二，参与者基线体能相对不错，天花板效应可能压低功能测试的变化；第三，不良事件没有系统记录；第四，强度比较属探索性——试验是按蛋白质比较来定功效的。作者特别强调，这是&lt;em&gt;有监督&lt;/em&gt;的方案，不能理解成“老人自己在家练到力竭”。资助来自荷兰 NWO 旗下 SIA 等机构，Fonterra 和 Carezzo Nutrition 提供实物与资金支持，论文声明企业未参与研究。以上数字来自二手新闻报道，我没有读到论文全文，p 值和 CI（除蛋白一项）报道里没有。&lt;/p&gt;
-
-&lt;p&gt;放到长期主线里看：本栏此前写过抗阻训练与死亡率的观察性队列（BJSM 2026-06 哈佛三队列，每周 90–120 分钟获益最大），那是“练多少”的问题；TEAMS 补的是“用多重练”：对体弱老人，能安全完成、能练到接近力竭的负荷，可能比追求大重量更重要。下一步要看的是有对照组、更长期、记录跌倒和受伤的试验。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.global-agriculture.com/food-nutrition-wellness/lifting-to-failure-builds-strength-in-frail-older-adults-even-with-light-weights/"&gt;https://www.global-agriculture.com/food-nutrition-wellness/lifting-to-failure-builds-strength-in-frail-older-adults-even-with-light-weights/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://doaj.org/article/62dd9c6da78c4b58a8dec506f08e82f8"&gt;https://doaj.org/article/62dd9c6da78c4b58a8dec506f08e82f8&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">7a82b7c9-a52a-5814-9e7b-79ec69a57c5e</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:28 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.global-agriculture.com/food-nutrition-wellness/lifting-to-failure-builds-strength-in-frail-older-adults-even-with-light-weights/</link>
-      <enclosure url="https://www.global-agriculture.com/wp-content/uploads/2026/12/Lifting-to-Failure-Builds-Strength-in-Frail-Older-Adults-Even-With-Light-Weights-768x427.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 围绝经期症状真的是“月经变乱”之后才出现吗？Menopause 2026 SWAN 二次分析：775 人，晚期生育阶段与早期绝经过渡的焦虑、抑郁、睡眠和潮热患病率没有显著差异</title>
-      <description>&lt;p&gt;常见的说法是：月经周期开始变乱，才算进入围绝经期（menopause transition），症状随之而来。12 月 9 日在线发表于 &lt;em&gt;Menopause&lt;/em&gt; 的一项 SWAN（Study of Women's Health Across the Nation）二次分析（O'Connell RV, Kaizer LK, Coslov N 等，DOI 10.1097/GME.0000000000002936）提示：在月经周期还“没怎么变”的阶段，症状可能已经不比绝经过渡早期少。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://cdn.sanity.io/images/0vv8moc6/contobgyn/ea7a3ef17e5fe152149196dabcec389f339a3cb6-5000x3090.jpg?w=1200&amp;fit=max&amp;fm=jpg&amp;q=75" alt="Contemporary OB/GYN 对该研究的报道配图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图：Contemporary OB/GYN 报道配图（无更多说明）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;数据与分期。&lt;/strong&gt;SWAN 共 3,302 名参与者，基线时有 1,589 人自报月经无变化，其中 1,109 人符合纳入条件；775 人有足够的月经日历用于精细分期，另有 334 人仅靠年度问卷分期。研究者在第一次年度随访时按 STRAW+10 标准重新分期：晚期生育阶段 1（周期长度无变化）、晚期生育阶段 2（出现一次周期长度变化 &amp;gt;6 天）、绝经过渡早期（出现两次或以上这样的变化）。775 人里，三组分别是 125 人（16.1%）、107 人（13.8%）和 543 人（70.1%）。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;症状患病率&lt;/strong&gt;（晚期生育 1 ／ 晚期生育 2 ／ 绝经过渡早期，来自有足够日历的人群）：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;焦虑：11.2% ／ 11.2% ／ 15.0%&lt;/li&gt;
-&lt;li&gt;抑郁症状：12.0% ／ 16.8% ／ 13.4%&lt;/li&gt;
-&lt;li&gt;睡眠障碍：26.6% ／ 24.3% ／ 26.2%&lt;/li&gt;
-&lt;li&gt;血管舒缩症状（潮热等）：25.6% ／ 33.0% ／ 34.0%&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;以晚期生育阶段 2 为参照的校正模型里，四类症状在各阶段间都没有显著差异，敏感性分析结果一致。换句话说，绝经过渡早期并没有突然多出一大块症状。作者的措辞是：晚期生育阶段“可能是一个有症状的阶段，而不是风平浪静的前奏”。注意这是“没有显著差异”，不是“证明没有差异”：潮热从 25.6% 到 34% 的点估计差距并不小，只是在这个样本量下检验不出来。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;该怎么读。&lt;/strong&gt;这项研究的局限很具体：SWAN 的入组从 42 岁开始，所以更年轻的晚期生育阶段女性代表不足；亚组小、置信区间宽，作者自己承认无法下结论；有足够月经日历的女性社会经济地位更高（日历不足者中黑人占 35.6% 对 19.4%，西班牙裔 13.8% 对 3.1%，生活必需品支付困难 45.2% 对 29.4%，均 P&amp;lt;0.001），所以结论外推到弱势人群要打折；潮热只记录有无，没有严重程度；也没有激素水平。我读到的是 Healio 和 Contemporary OB/GYN 的报道，两篇都没给出 OR 或 95% CI，也没写资助来源，论文全文没读到。&lt;/p&gt;
-
-&lt;p&gt;实际意义在于“识别”：本栏 12 月前面写过更年期激素治疗的大队列（Clalit，52,330 人），那是治疗层面的问题；这一条是更早的一步——如果 40 多岁、周期还规律的人已经睡不好、情绪波动、有潮热，不必等到月经乱了才认真对待，可以去看医生、先从睡眠和运动这些有证据的办法入手。但要补一句：这只是横断面的患病率比较，没有同一批人的前后追踪，也不能说明这些症状就是由激素变化引起的。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://contemporaryobgyn.net/view/menopause-symptoms-late-reproductive-stage-swan"&gt;https://contemporaryobgyn.net/view/menopause-symptoms-late-reproductive-stage-swan&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.healio.com/news/womens-health-ob-gyn/20261210/menopause-symptoms-may-start-earlier-than-expected"&gt;https://www.healio.com/news/womens-health-ob-gyn/20261210/menopause-symptoms-may-start-earlier-than-expected&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://menopause.org/press-releases/menopause-symptoms-could-start-earlier-than-most-women-think"&gt;https://menopause.org/press-releases/menopause-symptoms-could-start-earlier-than-most-women-think&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">4a5f1154-ea0b-5c4e-89e5-f936b345b7d9</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:28 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://contemporaryobgyn.net/view/menopause-symptoms-late-reproductive-stage-swan</link>
-      <enclosure url="https://cdn.sanity.io/images/0vv8moc6/contobgyn/ea7a3ef17e5fe152149196dabcec389f339a3cb6-5000x3090.jpg?w=1200&amp;fit=max&amp;fm=jpg&amp;q=75" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🌿 一种新西兰水果粉能降血压吗？Diabetes Obes Metab 2026 FERDINAND 试验：97 名糖尿病前期成人，6 个月，体重和血糖没有改善，收缩压有改善但并不稳健</title>
-      <description>&lt;p&gt;斐济果（feijoa，又叫菠萝番石榴）是新西兰人很熟悉的水果。奥克兰大学人类营养研究室（Human Nutrition Unit）的 Ibrahim Mohamed、Sally Poppitt 等人想知道：它的整果粉能不能帮糖尿病前期的人预防 2 型糖尿病？结果发表在 &lt;em&gt;Diabetes, Obesity and Metabolism&lt;/em&gt; 2026;28(11):10709（DOI 10.1111/dom.71270，题为 “Evaluating Whole Fruit Feijoa Powder for Type 2 Diabetes Risk Prevention: A Randomised Controlled Trial”），ScienceDaily 12 月 7 日做了报道。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.sciencedaily.com/images/1920/feijoa-fruit.webp" alt="斐济果" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图：ScienceDaily 配图（Kristina D.C. Hoeppner，CC）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;p&gt;&lt;strong&gt;试验设计。&lt;/strong&gt;这就是 FERDINAND 试验：随机、安慰剂对照，共 97 人（报道没有给每组人数和脱落人数），参与者为糖尿病前期、血糖偏高的成年人。每天早餐时服用约 1 克整果粉（产品名 Feiolix，由 Anagenix 公司提供）或安慰剂，持续 6 个月。有个细节容易被忽略：前 2 个月，所有人都在做免费提供的代餐减重方案，后 4 个月转入体重维持。也就是说，吃粉的效果是叠在一个强力减重方案之上去看的。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;结果。&lt;/strong&gt;据报道，水果粉组没有在减重或血糖控制上带来“有意义的改善”；但收缩压的改善比安慰剂组更大。研究者也坦言，血压结果在不同统计分析之间并不一致。ScienceDaily 的稿子里没有任何具体数值——没有收缩压的变化量，没有体重、空腹血糖、HbA1c 的均值，没有 p 值或置信区间，也没有每组样本量。所以现在只能知道方向，不知道幅度。&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;为什么我对这个血压信号保持谨慎。&lt;/strong&gt;第一，样本小，97 人。第二，主要想验证的是糖尿病风险（体重、血糖），这两项都是阴性；血压是“在阴性主要结果之外”的发现，很可能是探索性分析，容易受多重比较影响。第三，“不同分析下不一致”本身就是警示。第四，研究者自己说，还需要更多研究才能确定改善是不是真的来自水果本身。第五，利益相关：产品由 Anagenix 提供，资金来自新西兰“高价值营养”国家科学挑战项目（政府资助），ScienceDaily 稿中没有利益冲突声明。&lt;/p&gt;
-
-&lt;p&gt;放在本栏的脉络里：之前写过番茄酱交叉试验（J Hypertens，42 人，收缩压 −3.5 mmHg、起始血压偏高者 −7.8），也是“小样本、血压是次要结果”的类型，这类“某种食物＋血压”的发现太多，能经得住重复的很少。目前更稳的降压手段还是减重、限钠加钾（本栏上周写过钾盐的利弊）和运动。如果要追后续：看原文里收缩压的具体数字、是否预先注册了主要终点、有没有对多重比较做校正，以及有没有独立团队的重复试验。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.sciencedaily.com/releases/2026/12/261201200729.htm"&gt;https://www.sciencedaily.com/releases/2026/12/261201200729.htm&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://doi.org/10.1111/dom.71270"&gt;https://doi.org/10.1111/dom.71270&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">c2887660-332f-5bfe-9ea3-99d2b442945d</guid>
-      <pubDate>Mon, 21 Dec 2026 12:10:28 +0000</pubDate>
-      <category>healthy-life</category>
-      <link>https://www.sciencedaily.com/releases/2026/12/261201200729.htm</link>
-      <enclosure url="https://www.sciencedaily.com/images/1920/feijoa-fruit.webp" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 125 国、10 万人的激励实验：69% 的人选择合作，却以为同胞里只有 47% 会这么做——124 个国家都猜低了</title>
-      <description>&lt;p&gt;假设有人给你两个选项：稳拿 100 美元，或者只拿 70 美元——但如果和你随机配对的那个陌生同胞也选了 70，就会额外捐出 400 美元用于应对气候变化。你会怎么选？你又觉得别人会怎么选？&lt;/p&gt;
-
-&lt;p&gt;这是波恩大学 Armin Falk、Teodora Boneva，法兰克福歌德大学/SAFE 的 Peter Andre 和法兰克福金融管理学院的 Felix Chopra 在 &lt;em&gt;Science&lt;/em&gt; 2026 年第 392 卷发表的《Homo cooperans: Understanding the nature of human cooperation》（DOI 10.1126/science.aec9483）的核心实验。实验嵌在 2021/2022 年盖洛普世界民意调查（Gallup World Poll）里，覆盖 125 个国家的全国代表性样本，共 101,123 人，大约代表全球 92% 的成年人口。作者称这是第一个在全球代表性层面测量人类合作的激励实验。&lt;/p&gt;
-
-&lt;figure&gt;&lt;img src="https://www.uni-bonn.de/en/news/102-2026/Kooperation_Science_Falk_0526.jpeg/@@images/image/leadimagesize" alt="Homo cooperans 研究的四位作者合成照片" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;研究团队：Armin Falk、Teodora Boneva、Peter Andre、Felix Chopra（图：Reinhard Bosse / 波恩大学）&lt;/figcaption&gt;&lt;/figure&gt;
-
-&lt;h3&gt;两个数字之间差了 22 个百分点&lt;/h3&gt;
-
-&lt;p&gt;全球平均 &lt;strong&gt;69% 的人选择合作&lt;/strong&gt;，也就是在实验规则下主动放弃 30 美元，去赌一个需要陌生人配合才能实现的公共收益。可当被问到"你觉得同胞中有多少人会合作"时，平均猜测只有 47%。这种悲观在 125 个国家中的 124 个都出现了。德国最夸张：实际合作率 86.0%，德国人猜的是 47.6%，低估了将近 40 个百分点。&lt;/p&gt;
-
-&lt;p&gt;谁更愿意合作？最强的预测因素就是"你觉得别人会不会合作"——预期越乐观，自己越可能合作。认同"应该为公共利益出力"这类社会规范的人、更利他、更有耐心、更能承受风险的人也更常合作。全球平均看，性别和年龄没有差别，受教育程度高的人略多一些。各因素的分量因国家而异：在芬兰，对他人的预期几乎决定一切；在埃及，这个因素的作用小得多。作者认为这些差异和各国的历史文化背景相对应。&lt;/p&gt;
-
-&lt;p&gt;最有用的是最后一步。研究者随机挑出一部分受访者，告诉他们"世界上大多数人认为气候变化是个严重问题"。这条信息提高了他们对同胞合作的预期，合作率也随之上升。SAFE 的新闻稿用的词是"适度提高"，公开材料没给出具体效应量。Falk 的说法很直白："我怀疑我们就是倾向于把杯子看成半空的。" Andre 则说："这种悲观本身就可能成为合作的障碍。"&lt;/p&gt;
-
-&lt;h3&gt;为什么会系统性猜低&lt;/h3&gt;
-
-&lt;p&gt;这和行为经济学里的&lt;strong&gt;条件合作&lt;/strong&gt;（conditional cooperation）对得上：Fischbacher、Gächter 和 Fehr 2001 年在 &lt;em&gt;Economics Letters&lt;/em&gt; 上报告的公共品实验里，大约一半人是"你出我就出"的类型。如果大家都是条件合作者，同时又都低估别人，结果就是一个自我实现的悲观循环——每个人都在等别人先动。社会心理学管这叫多数无知（pluralistic ignorance）：私下里多数人这么想，却都以为自己是少数。我们看到的多是搭便车的新闻和抱怨，这又和 12 月 1 日那条"过滤后的信息环境让人误判基础比率"是同一个机制。同一团队 2024 年在 &lt;em&gt;Nature Climate Change&lt;/em&gt; 上发表的另一项盖洛普研究（125 国、近 13 万人）也看到同样的错位：69% 的人愿意拿出收入的 1% 应对气候变化，89% 要求政府加大行动，可人们系统性地以为同胞没那么支持。&lt;/p&gt;
-
-&lt;p&gt;局限也得说清楚。这是一次性的单次决策；"合作"绑定的是气候捐款，所以选择里混进了气候态度；盖洛普调查多为面访或电话，有访员在场时，社会期望偏差可能抬高合作率。另外，"预期越高越合作"的相关有一部分可能是投射——自己愿意合作的人倾向于以为别人也一样。随机分配的信息干预正好补上了因果这一环，只是效应量还有待看全文。纠正误解也未必总能转化为行动：Carbon Brief 报道过另一项 2024–25 年在德国和美国 5,000 多人中进行的研究，告诉人们"别人其实很支持气候行动"之后，行动并没有明显增加。&lt;/p&gt;
-
-&lt;h3&gt;可以带走的用法&lt;/h3&gt;
-
-&lt;ul&gt;
-&lt;li&gt;给自己的估计打个折扣。当你想"反正没人会这么做，我做了也白做"时，记住这项研究：全球的平均误差约 22 个百分点，而且几乎都是往低处猜。&lt;/li&gt;
-&lt;li&gt;组织者少抱怨搭便车，多公布真实参与率。Cialdini 团队在亚利桑那州石化森林国家公园做过一个经典实验：告示写"很多游客拿走了化石木"，被拿走的木片约 8%；只写"请勿拿走化石木"，不到 2%。"大多数人已经在做了"比"太多人没做"有效得多。&lt;/li&gt;
-&lt;li&gt;团队里让合作看得见。谁按时交了、谁主动补位，公开说出来，替换掉"大家都在偷懒"这种默认想象。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;下次你在家族群里犹豫要不要先站出来张罗，或者在组里犹豫要不要先分享自己的数据——你身边愿意跟上的人，大概率比你以为的多。&lt;/p&gt;
-
-&lt;p&gt;来源：&lt;a href="https://www.uni-bonn.de/en/news/102-2026"&gt;波恩大学新闻稿（2026-06-04）&lt;/a&gt;；&lt;a href="https://safe-frankfurt.de/news-latest/all-news/news-view/around-the-world-the-willingness-to-contribute-to-the-common-good-is-high.html"&gt;SAFE 新闻稿（2026-06-05）&lt;/a&gt;；&lt;a href="https://safe-frankfurt.de/de/publikationen/working-papers/details/publicationname/homo-cooperans-understanding-the-nature-of-human-cooperation.html"&gt;论文摘要页&lt;/a&gt;；&lt;a href="https://www.science.org/doi/10.1126/science.aec9483"&gt;Science 原文&lt;/a&gt;；&lt;a href="https://www.thestar.com.my/lifestyle/living/2026/06/18/people-are-more-eager-to-work-together-than-we-think-research-shows"&gt;dpa/The Star 报道&lt;/a&gt;；&lt;a href="https://www.nature.com/articles/s41558-024-01925-3"&gt;Andre 等 2024 Nature Climate Change&lt;/a&gt;；&lt;a href="https://www.carbonbrief.org/correcting-climate-misperceptions-may-not-boost-climate-action"&gt;Carbon Brief：纠正气候误解未必提升行动&lt;/a&gt;；&lt;a href="https://research.fs.usda.gov/treesearch/45277"&gt;Cialdini 等 2006 Social Influence（石化森林实验）&lt;/a&gt;&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://www.uni-bonn.de/en/news/102-2026"&gt;https://www.uni-bonn.de/en/news/102-2026&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://safe-frankfurt.de/news-latest/all-news/news-view/around-the-world-the-willingness-to-contribute-to-the-common-good-is-high.html"&gt;https://safe-frankfurt.de/news-latest/all-news/news-view/around-the-world-the-willingness-to-contribute-to-the-common-good-is-high.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.science.org/doi/10.1126/science.aec9483"&gt;https://www.science.org/doi/10.1126/science.aec9483&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.thestar.com.my/lifestyle/living/2026/06/18/people-are-more-eager-to-work-together-than-we-think-research-shows"&gt;https://www.thestar.com.my/lifestyle/living/2026/06/18/people-are-more-eager-to-work-together-than-we-think-research-shows&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">23ea94ef-0b1c-5ed9-9ba3-7006fa11d33a</guid>
-      <pubDate>Mon, 21 Dec 2026 12:17:16 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://www.uni-bonn.de/en/news/102-2026</link>
-      <enclosure url="https://www.uni-bonn.de/en/news/102-2026/Kooperation_Science_Falk_0526.jpeg/@@images/image/leadimagesize" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 同样觉得「好难」，读成「这事要紧」还是「这不是我的事」，会改变你觉得时间够不够：USC 七项实验，后一种读法让阅读成绩低约 5 个百分点</title>
-      <description>&lt;p&gt;"我没时间"可能是最常见的放弃理由。南加州大学（USC）的 Su Young (Kevin) Choi 和 Daphna Oyserman 在 &lt;em&gt;Journal of Personality and Social Psychology: Attitudes and Social Cognition&lt;/em&gt; 2026 年发表的论文《Can I Make the Time or Is It Running Out? That Depends in Part on What Difficulty Implies About Me》（DOI 10.1037/pspa0000487）给出了一个反直觉的解释：你觉得时间够不够，有一部分取决于你此刻怎么解读"这事好难"这种感觉。&lt;/p&gt;
-
-&lt;h3&gt;"难"的两种读法&lt;/h3&gt;
-
-&lt;p&gt;Oyserman 的身份动机理论（Identity-Based Motivation, IBM）认为，面对困难，人脑里同时存着两种现成的解读。一种是&lt;strong&gt;难即重要&lt;/strong&gt;（difficulty-as-importance）："不吃苦哪有收获"，难说明这件事对我有分量。另一种是&lt;strong&gt;难即不可能&lt;/strong&gt;（difficulty-as-impossibility）："该放手时就放手"，难说明这事不是给我准备的。两种信念不是一根轴的两端，可以同时都信，哪一种占上风取决于当下被什么唤起。跨文化数据显示，大多数人倾向同意前者、不同意后者，但美国、英国、加拿大、澳大利亚样本对"难即不可能"的认同度高于中国、印度、伊朗和土耳其样本。&lt;/p&gt;
-
-&lt;p&gt;这次的新意在于把这两种读法和人对时间的隐喻连起来。研究者把"时间是资源"拆成两面：时间有限（time-as-limited，"时间就这么多，用完就没了"）和时间可扩展（time-as-expandable，"真正在乎的事，我总能挤出时间"）。&lt;/p&gt;
-
-&lt;h3&gt;七个实验，一个回忆任务&lt;/h3&gt;
-
-&lt;p&gt;操纵方法很简单：让参与者花几分钟回忆一段亲身经历。"重要"组回忆一个难题让自己意识到"这件事对我很要紧"的时刻；"不可能"组回忆一个难题让自己觉得"这不是我的事，我在心里放弃了，转去做别的"的时刻。之后测时间信念和各种行为结果。&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;研究 1（Prolific 成人 N=489，含"回忆上一顿早餐"对照组）：回忆"不可能"后，"时间有限"得分 4.08，"重要"组 3.55，对照组 3.62；"时间可扩展"得分"重要"组 4.57，"不可能"组 4.22，对照组 4.32。换句话说，"难即不可能"会让时间显得更紧，"难即重要"会让时间显得更能挤出来——两种效应各走各的路。&lt;/li&gt;
-&lt;li&gt;研究 4、5（成人 N=100 与预注册的 N=231）：读一篇有难度的文章，"重要"组的阅读理解正确率 92% 对 86%、91% 对 86%，自由回忆准确率 78% 对 71%、79% 对 71%。论文报告的是单尾 p 值；换成双尾，阅读理解两项约为 .02 和 .03，回忆准确率两项都约 .09，只算边缘显著。&lt;/li&gt;
-&lt;li&gt;研究 6、7（本科生 N=150、239）：先写下一个重要的个人目标。"不可能"组觉得在普通一周里更难挤出时间推进它（3.63 对 3.17；3.52 对 3.16），让他们徒手画一条线代表"这学期"或"这一学年"，画得也更短（21.8 厘米对 24.0 厘米；22.0 对 24.7）。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;统计中介分析显示，这些行为差异有一部分经由时间信念传递。七项研究的小型元分析给出小到中等效应，研究间没有明显异质性。&lt;/p&gt;
-
-&lt;h3&gt;该怎么打折看&lt;/h3&gt;
-
-&lt;p&gt;作者在论文里专门列了局限：回忆任务是一次性的短时操纵，操纵检验本身也偏弱（部分研究单尾 p 只在 .05–.07 之间）；时间信念是自评量表，中介是统计推断而非因果拆解；样本全部来自美国。再加上全文按单尾检验报告，好几个行为结果（如研究 2 的取杯意愿、研究 4–5 的回忆准确率）换成双尾就只剩边缘显著。方向在七项研究里一致，小型元分析也站得住，但量级不大——五个百分点左右的阅读成绩差距，而非天壤之别，最好当作一个值得自己试试的小杠杆。&lt;/p&gt;
-
-&lt;p&gt;这和 12 月 16 日讨论的成长型思维（growth mindset）也不是一回事。成长型思维问的是"能力能不能变"，这里问的是"难的感觉在告诉我什么"。Oyserman 等 2018 年的实验已经发现，引导人把困难读成"重要"会让人更看得见自己的学业可能、成绩也更好；团队此后在学校里做的干预（2021、2025 年的论文）就是教学生把难读成"重要"，报告了 GPA 提升和挂科减少，部分效果正是通过改变这两种信念实现的。作者也承认另一面："难即不可能"不全是坏事，当一个目标真的不值得继续时，它可能帮人及时止损——这和 11 月 10 日那条"放弃也有价值"的目标脱离研究正好呼应。&lt;/p&gt;
-
-&lt;h3&gt;可以带走的用法&lt;/h3&gt;
-
-&lt;ul&gt;
-&lt;li&gt;下次脱口而出"我没时间"之前，先问一句：是真的排不进日程，还是"难"已经被我读成了"不适合我"？&lt;/li&gt;
-&lt;li&gt;开始一件难事前，花两分钟回忆一次"难但值得"的经历。这就是实验里的操纵本身，成本几乎为零。&lt;/li&gt;
-&lt;li&gt;如果决定放弃，就明确地做出放弃的决定，而不是让"没时间"的感觉替你悄悄放弃。&lt;/li&gt;
-&lt;li&gt;带学生或团队时，把"这题难"说成"这题难，正因为它要紧"。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;来源：&lt;a href="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Choi-Oyermman-2026-JPSP-galley.pdf"&gt;Choi &amp;amp; Oyserman 2026 JPSP 校样全文（USC Oyserman 实验室）&lt;/a&gt;；&lt;a href="https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html"&gt;APA Monitor 2026-10 研究摘要&lt;/a&gt;；&lt;a href="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Journal-of-Personality-2026-Burbidge-IdentityE28090Based-Motivation-Testing-Assumptions-of-Ecological-Validity-.pdf"&gt;Burbidge &amp;amp; Oyserman 2026 Journal of Personality&lt;/a&gt;；&lt;a href="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2023/11/Oyserman_et_al_2018_Guiding_People_to_Interpret_Their_Experienced_Difficulty_as_Importance_Highlights_Their_Academic_Possibilities_and_Improves_Their_Academic_Performance.pdf"&gt;Oyserman 等 2018&lt;/a&gt;&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Choi-Oyermman-2026-JPSP-galley.pdf"&gt;https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Choi-Oyermman-2026-JPSP-galley.pdf&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html"&gt;https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Journal-of-Personality-2026-Burbidge-IdentityE28090Based-Motivation-Testing-Assumptions-of-Ecological-Validity-.pdf"&gt;https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Journal-of-Personality-2026-Burbidge-IdentityE28090Based-Motivation-Testing-Assumptions-of-Ecological-Validity-.pdf&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">79146dae-0c16-5341-9f1f-d08eab3ded91</guid>
-      <pubDate>Mon, 21 Dec 2026 12:17:16 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2026/05/Choi-Oyermman-2026-JPSP-galley.pdf</link>
-      <enclosure url="https://dornsife.usc.edu/daphna-oyserman/wp-content/uploads/sites/232/2023/06/vpd_narrow.jpeg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>🧠 情绪上来时同时用好几招，更累却不更管用：179 人两周日记里一半调节靠「组合拳」，最差的是第一招失败后慌忙换招</title>
-      <description>&lt;p&gt;年夜饭桌上，亲戚又问起你的工作和婚事。你一边压住脸上的表情，一边在心里告诉自己"他们是关心"，一边低头刷手机转移注意力——三招同时上。这种做法在情绪研究里有个名字：&lt;strong&gt;多重调节&lt;/strong&gt;（emotion polyregulation），指在同一段情绪经历中同时或先后使用多种情绪调节策略。Jocelyn Lai、Matthew H. S. Ng、Tammy English 和 Renee J. Thompson 2026 年 10 月发表在 &lt;em&gt;Emotion&lt;/em&gt; 第 26 卷第 7 期（1613–1624 页，DOI 10.1037/emo0001684）的《Examining distinctions between polyregulation and single-strategy emotion regulation》专门比较了"组合拳"和"一招制敌"的差别。&lt;/p&gt;
-
-&lt;h3&gt;日常生活里的组合拳&lt;/h3&gt;
-
-&lt;p&gt;研究者在 2022–2023 年招募了 179 名成年人，连续 14 天、每天 5 次报告最近发生的一件事：当时的正负情绪、身边有没有人、这件事有多愉快、有多重要；如果调节了情绪，用的是一种策略还是多种，花了多大力气、觉得多难、成功了多少。&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;多重调节占 53%，单一策略占 47%。差别显著但很小（p=.046，Wilcoxon r=.16），而且任何一种具体的组合方式都没有单一策略常见。&lt;/li&gt;
-&lt;li&gt;什么时候更容易上组合拳？负面情绪更强、事情更重要、&lt;em&gt;身边有人&lt;/em&gt;的时候。正面情绪和事情愉不愉快则没有可靠的预测作用。&lt;/li&gt;
-&lt;li&gt;和单一策略相比，多重调节更费力、更觉得难，但&lt;strong&gt;自评成功率没有差别&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;表现最差的是"重来"（redo）：第一招失败后换一招。它的成功率低于其他所有形式，包括只用一招。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;和之前研究的对照&lt;/h3&gt;
-
-&lt;p&gt;"多重调节"这个概念由 Brett Ford、James Gross 和 June Gruber 在 2019 年系统提出，他们的提醒是：实验室里一次只测一种策略，日常生活里人却很少这么干。弗吉尼亚大学 Ilana Ladis、Bethany Teachman 与多伦多大学 Ford 等人 2022 年在 &lt;em&gt;Affective Science&lt;/em&gt; 发表的手机经验取样研究（128 名大学生，两周每天 6 次）给出过第一批数据：约 38% 的调节时刻用了两种以上策略，出现了 90 多种不同组合，最常见的是"压抑念头 + 分心"（约占多重调节的 9%）；负面情绪越强、越想改变情绪，用的策略越多；但用了几种策略和自评效果之间没有关联。那项研究没发现身边有人与否的作用，这次的新数据发现了——社交场合更容易叠加策略，也许是因为人既要管住自己的感受，又要管住别人看到的样子。&lt;/p&gt;
-
-&lt;p&gt;两项研究合起来的信息很一致：多用几招不等于效果更好。这也呼应了 11 月 5 日那条海德堡大学的元分析——认知控制能力与情绪调节结局的关联全部很弱，Pruessner 团队主张的方向是&lt;strong&gt;调节灵活性&lt;/strong&gt;（ER flexibility）：关键不在会多少招、用多少招，而在于能否根据情境挑对那一招。&lt;/p&gt;
-
-&lt;h3&gt;得打几个折扣&lt;/h3&gt;
-
-&lt;p&gt;这是相关研究，不是实验。人在负面情绪更强、事情更重要时更会叠加策略，而这些时刻本来就更难搞定，所以"更费力但不更成功"有一部分可能只是情境更难的反映。"重来"的劣势也有天然的偏差：它的定义就是第一招已经失败，起点就比别人低。成功与否全靠自评。目前能读到的只有期刊摘要，没有拿到全文和具体效应量。&lt;/p&gt;
-
-&lt;h3&gt;可以带走的用法&lt;/h3&gt;
-
-&lt;ul&gt;
-&lt;li&gt;预判得到的场合（比如家族聚会），提前选好一个主策略。比如"把追问当作长辈不知道怎么表达关心"的重评，或者"问到第二次就起身去厨房帮忙"的情境调整，而不是到时候临场乱叠。&lt;/li&gt;
-&lt;li&gt;第一招不灵时，先停三秒诊断原因：是策略不对，还是目标不对（我想要的是不生气，还是不被看出生气）？带着判断换招，和慌乱地换招不是一回事。&lt;/li&gt;
-&lt;li&gt;如果某个场合总让你同时压表情、做重评、找分心，记下来。累的原因可能不是情绪太强，而是你在同时打三份工。&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;来源：&lt;a href="https://ifp.nyu.edu/2026/journal-article-abstracts/emo0001684/"&gt;Emotion 2026 摘要（NYU IFP 索引）&lt;/a&gt;；&lt;a href="https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html"&gt;APA Monitor 2026-10 研究摘要&lt;/a&gt;；&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10247655"&gt;Ladis 等 2022 Affective Science 全文&lt;/a&gt;；&lt;a href="https://api.crossref.org/works/10.1037/emo0001684"&gt;Crossref 元数据（作者）&lt;/a&gt;&lt;/p&gt;
-
-&lt;hr/&gt;
-&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href="https://ifp.nyu.edu/2026/journal-article-abstracts/emo0001684/"&gt;https://ifp.nyu.edu/2026/journal-article-abstracts/emo0001684/&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html"&gt;https://www.apa.org/monitor/2026/10/financial-forecasts-research-findings.html&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10247655"&gt;https://pmc.ncbi.nlm.nih.gov/articles/PMC10247655&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">22c0dca7-8406-5d2d-b7f8-2d1798820dfa</guid>
-      <pubDate>Mon, 21 Dec 2026 12:17:16 +0000</pubDate>
-      <category>mindset-growth</category>
-      <link>https://ifp.nyu.edu/2026/journal-article-abstracts/emo0001684/</link>
-      <enclosure url="https://cdn.ncbi.nlm.nih.gov/pmc/cms/images/pmc-card-share.jpg?_=0" type="image/jpeg" length="0" />
-    </item>
     <item>
       <title>🎲 瓦伊昂大坝：1963 年意大利一座 262 米高坝毫发无损，下游近两千人却在十五分钟内丧生</title>
       <description>&lt;p&gt;意大利东北部有一座 262 米高的混凝土拱坝，1963 年 10 月 9 日晚上，它挨了一记远超设计荷载的重击，坝顶只被削掉了大约一米。大坝几乎毫发无损地站到了今天。可是坝下游的隆加罗内（Longarone）镇，除了镇政府大楼，整座镇子在几分钟之内消失了。官方统计死亡 1,917 人，其他估计最高到 2,500 人左右。&lt;/p&gt;
@@ -2018,6 +1281,906 @@
       <category>bay-area-life</category>
       <link>https://sfstandard.com/2026/12/01/best-new-sf-restaurants-bars/</link>
       <enclosure url="https://assets2.sfstandard.com/image/994911177489/image_iqg8g0p5k11lb7cmh17kd4hg2c/-S1200x630-FPNG" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 圣诞周还剩四晚：旧金山 Redwood Park 免费夜市 Nights of Wonder（12/24 放《Elf》，12/25 放《Grinch》）</title>
+      <description>&lt;p&gt;圣诞周湾区大半活动都收摊了，半岛这边尤其安静。真想出门，有一个免费、不用订位、而且今晚之后还剩四天的选择：旧金山金融区 Transamerica Pyramid 脚下的 &lt;strong&gt;Nights of Wonder&lt;/strong&gt; 假日夜市。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://offloadmedia.feverup.com/secretsanfrancisco.com/wp-content/uploads/2026/12/04193645/Horizontal-featured-image-44.jpg" alt="Transamerica Redwood Park 的 Nights of Wonder 假日市集" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Nights of Wonder 设在 Transamerica Pyramid 下的 Redwood Park。图片来源：Secret San Francisco&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;基本信息：地点是 Redwood Park（600 Montgomery St，Clay 街一侧，Montgomery 和 Sansome 之间），12 月 10 日到 27 日，每周四到周日 18:00–21:00，免费，不用买票。下雨照开，只有极端天气才取消。注意一个小矛盾：sf.gov 的活动页写的是开到 12 月 31 日，但活动官方页面和 Secret San Francisco 都说 12/27 收尾，我按 12/27 算，出发前最好再看一眼官网。&lt;/p&gt;
+
+&lt;p&gt;剩下的四个晚上各有看头：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;12/24（周四）&lt;/strong&gt;：平安夜露天放映《Elf》（圣诞精灵）。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;12/25（周五）&lt;/strong&gt;：圣诞节当晚放《How the Grinch Stole Christmas》。圣诞夜晚上想找个不用订位的地方消磨时间，这可能是全城最省心的选项。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;12/26–27（周六、周日）&lt;/strong&gt;：照常营业。12/27 是收官夜，据 SF Funcheap 的活动页，有 Thievery Corporation 的 Rob Garza 来放 DJ set。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;市集本身是中小规模：摊位卖节日小吃和礼物，有主题拍照亭，亲子区有圣诞老人，演出方包括旧金山爱乐（SF Philharmonic）和现场爵士乐队。9 点市集收场后，还有一个阿尔卑斯主题的 L'Après Sessions 听音乐酒廊，成年人才能进，是否收费我没查到，别想当然。&lt;/p&gt;
+
+&lt;p&gt;怎么去：从 Palo Alto / Menlo Park 坐 Caltrain 进城，终点站 4th &amp;amp; King 下车后再转 Muni 或步行过去（具体换乘我没有逐段核实）。不过要小心假日车次：Caltrain 官网的 2026 假日页显示，12/24 是特别（modified）时刻表，12/25 走周末时刻表，12/24 的具体时刻表我今天还没看到公布。回程尤其要先查好末班车，别在金融区站台上傻等。开车的话，我没查到市集的官方停车建议，金融区车库费率各家不同，进库前先看牌子。&lt;/p&gt;
+
+&lt;p&gt;我自己的判断：冲着市集里的小吃别抱太高期待，它更像是「圣诞夜有个地方可以去」。Redwood Park 本身挺特别，高楼底下一片真的红杉林，灯一亮，拍照很出片。如果你本来就计划这几天进城，顺路逛一圈就够了；如果只为它专门跑一趟，那不太值得。&lt;/p&gt;
+
+&lt;p&gt;想在半岛找点圣诞周的活动，据 Palo Alto Online 的节日指南，大部分树灯仪式、圣诞市集到 12 月中下旬就结束了。Filoli（Woodside）的灯光展收费，夜场票 $45 起，开到 1 月上旬，这是另一条路。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://secretsanfrancisco.com/new-christmas-market-transamerica-pyramid-sf/"&gt;Secret San Francisco&lt;/a&gt;、&lt;a href="https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27-2/"&gt;SF Funcheap&lt;/a&gt;、&lt;a href="https://www.caltrain.com/schedules/holidayservice.html"&gt;Caltrain 2026 Holiday Service&lt;/a&gt;、&lt;a href="https://www.paloaltoonline.com/ae/news-events/2026/11/19/where-to-find-the-peninsulas-best-holiday-displays-decorations-and-interactive-experiences/"&gt;Palo Alto Online 节日指南&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://secretsanfrancisco.com/new-christmas-market-transamerica-pyramid-sf/"&gt;https://secretsanfrancisco.com/new-christmas-market-transamerica-pyramid-sf/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27-2/"&gt;https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27-2/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.caltrain.com/schedules/holidayservice.html"&gt;https://www.caltrain.com/schedules/holidayservice.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">448486a5-88b0-5c96-a686-5159221448ee</guid>
+      <pubDate>Wed, 23 Dec 2026 12:08:32 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://secretsanfrancisco.com/new-christmas-market-transamerica-pyramid-sf/</link>
+      <enclosure url="https://offloadmedia.feverup.com/secretsanfrancisco.com/wp-content/uploads/2026/12/04193645/Horizontal-featured-image-44.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 星舰 Flight 16：飞船与火箭助推器首次在同一次任务中全部被发射塔接住</title>
+      <description>&lt;p&gt;SpaceX 星舰（Starship）第 16 次试飞完成了航天史上的第一次：同一次任务里，一级助推器和二级飞船都回到德州 Starbase 的发射塔，被机械臂“筷子”稳稳接住。美国东部时间 12 月 22 日（周二）下午 2 点 45 分左右，Ship 43 在绕地球飞行约 22 小时、14 圈之后落回塔上。此前还没有任何一枚轨道级火箭被完整回收过。&lt;/p&gt;
+
+&lt;p&gt;整个过程分两幕。12 月 21 日（周一），因为周日地面推进剂泄漏推迟了一天，星舰升空。约 6.5 分钟后，Super Heavy 助推器（Booster 23）返回基地，SpaceX 在美东时间下午 4 点 21 分宣布已被发射塔接住。这是第四次助推器回收，也是自 2025 年 3 月以来的第一次，更是 V3 版本助推器的第一次成功回收。飞船入轨后部署了 24 颗 Starlink V3 卫星，其中三颗带有摄像头和灯光，专门用来拍摄飞船隔热瓦的状态。入轨约 7 小时后有一个检查点：一旦有异常，飞船就改在智利外海溅落；没有异常，次日回塔。结果是后者。&lt;/p&gt;
+
+&lt;p&gt;这次成功是在上一次失败之后拿到的。11 月中旬的 Flight 15 里，飞船已经完成了 14 圈轨道飞行并被塔接住，但助推器在回程点火阶段推进剂不够，取消回收，坠入墨西哥湾——所谓“半次双接”。SpaceX 随后加大了助推器回程和着陆的推进剂余量，这一次就见效了。马斯克在 X 上说，飞船和助推器状态良好，“都会重新飞行”。&lt;/p&gt;
+
+&lt;p&gt;为什么这件事重要？火箭的成本大头在硬件。猎鹰 9 号已经证明了一级可以重复使用，但二级仍然是一次性的。星舰要做的是整套系统都回收，这是马斯克把每公斤入轨成本压到现有水平的几分之一的前提，也是后续 Starlink V3 大规模部署、月球着陆器和火星计划能不能成立的基础。V3 卫星的单星容量比上一代高得多，一次发射 24 颗，意味着如果每次飞行都能复用，星座扩容的速度会明显加快。有报道称这批卫星几周内就可能开始服务用户。&lt;/p&gt;
+
+&lt;p&gt;也要看到还没解决的部分。一次成功不等于常态：两次飞行的助推器回收一成一败，飞船的隔热系统在重复使用下的耐久性还没有验证，也没有人真的把这两件硬件再飞一遍。按目前的消息，下一次飞行最早可能在明年 1 月从佛罗里达发射，那才是“重新飞行”承诺的第一次检验。同时，监管层面（FAA 的许可、佛罗里达场地的环评）也是时间表上的变量。&lt;/p&gt;
+
+&lt;p&gt;接下来看两件事：一是 Ship 43 和 Booster 23 的检修结果，隔热瓦和发动机的状态会决定复飞能多快；二是 1 月那次飞行到底用不用回收过的硬件。如果用了，才算真正进入“复用”阶段。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"&gt;https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"&gt;https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://phys.org/news/2026-12/spacex-scores-starship-elon-musk.html"&gt;https://phys.org/news/2026-12/spacex-scores-starship-elon-musk.html&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch/"&gt;https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"&gt;https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">2dff950f-e7e3-5fad-b021-0a0b5e6680f2</guid>
+      <pubDate>Wed, 23 Dec 2026 12:08:42 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/</link>
+      <enclosure url="https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spacex-starshipflight-16.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 Redwood City 新开也门咖啡馆 Arwa：周末营业到凌晨 1 点，半岛夜间自习新去处</title>
+      <description>&lt;p&gt;半岛的自习咖啡馆名单里，又多了一家能待到半夜的。&lt;strong&gt;Arwa Yemeni Coffee&lt;/strong&gt; 12 月 19 日在 Redwood City 市中心软开幕，店面就是 Courthouse Square 旁边那间前 Starbucks。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://www.paloaltoonline.com/wp-content/uploads/2026/12/RWC_Arwa_DEC2026_01-scaled.jpg" alt="Redwood City 的 Arwa Yemeni Coffee 门面" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Arwa Yemeni Coffee 的 Redwood City 门面。图片：Adrienne Mitchel / Palo Alto Online&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;&lt;strong&gt;基本信息：&lt;/strong&gt;地址 2227 Broadway, Redwood City。12/20 起，工作日 7:00–23:00，周末 7:00–次日 1:00，斋月期间还会延长。室内约 99 个座位，户外露台另有约 70 个座位，装修和 Sunnyvale 那家一样是中性色调加拱门造型，多了一间冥想／祈祷室，免费的桌游也比 Sunnyvale 多。老板 Mohamad AlNeser 对 Palo Alto Online 说，他们想做的是人们来「学习、见朋友、悠闲待一两个小时」的地方，而不只是拿了咖啡就走。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;喝什么：&lt;/strong&gt;菜单分两块。传统的有 mofawer（豆蔻咖啡）和 Adeni tea（也叫 Aden tea，甜奶香料红茶）；招牌特调有加了暖香料的 Yemeni latte，以及 date matcha latte（椰枣抹茶拿铁）。糕点是 Sunnyvale 店烘好送来的，包括蜂巢面包（honeycomb bread）、manousheh 和奶糕（milk cake）。具体价格报道里没写，我也没查到，去之前别预设是 Starbucks 那个价位。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;这是一股浪潮。&lt;/strong&gt;Arwa 是德州起家的连锁，名字取自也门历史上第一位女王，2025 年底在 Sunnyvale 开了湾区第一家。再往前，大约一年前 Sana'a Cafe 已经在 Redwood City 的 Broadway 开了；Haraz Coffee House 今年 8 月落户 Mountain View；Sana'a 接下来还要开 Foster City 和 Sunnyvale，Arwa 也在筹备 Los Gatos，不过那家只是个社区咖啡推车，老板自己叫它「2.5 号店」。半岛的也门咖啡店这两年确实多得有点密。&lt;/p&gt;
+
+&lt;p&gt;对在 Menlo Park / Palo Alto 一带干活的人来说，最实际的卖点是营业时间。传统意义上的湾区咖啡馆大多下午五六点就关门，想晚上找个有插座、有座位、不会被赶的地方写代码或写论文，选择很少。周末开到凌晨 1 点，晚上改论文改到崩溃也有地方去。从 Menlo Park 过去开车大概十几分钟，坐 Caltrain 到 Redwood City 站后步行也能到，Courthouse Square 在市中心，离车站不远，具体步行时间我没核实。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;一点提醒：&lt;/strong&gt;现在还是软开幕阶段，店里排队、出餐速度、Wi-Fi 和插座够不够，都还说不准。老板说正式的 grand opening 要等到 3 月，会有骆驼、小马骑乘、猎鹰表演、脸部彩绘、henna 和棉花糖——想凑热闹的可以记一下。如果你要在这里长时间工作，建议先挑个工作日下午去试试，再决定要不要把它列进固定据点。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://paloaltoonline.com/redwood-city/2026/12/18/arwa-yemeni-coffee-expands-to-downtown-redwood-city"&gt;Palo Alto Online：Arwa Yemeni Coffee expands to downtown Redwood City&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://paloaltoonline.com/redwood-city/2026/12/18/arwa-yemeni-coffee-expands-to-downtown-redwood-city"&gt;https://paloaltoonline.com/redwood-city/2026/12/18/arwa-yemeni-coffee-expands-to-downtown-redwood-city&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">58357d16-1916-563f-a23c-6efd69a53aec</guid>
+      <pubDate>Wed, 23 Dec 2026 12:08:59 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://paloaltoonline.com/redwood-city/2026/12/18/arwa-yemeni-coffee-expands-to-downtown-redwood-city</link>
+      <enclosure url="https://www.paloaltoonline.com/wp-content/uploads/2026/12/RWC_Arwa_DEC2026_01-scaled.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌉 Menlo Park 市中心十多年来第一家亚洲店：Liliko 日式便利店 1 月开业</title>
+      <description>&lt;p&gt;Menlo Park 市中心十几年没有亚洲超市了。&lt;strong&gt;Liliko&lt;/strong&gt; 想补上这个空缺：12 月 21 日 Palo Alto Online 报道，这家亚洲便利店将在 611 Santa Cruz Ave., Suite B 开业，预计 2027 年 1 月，确切日期还没公布。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;它是什么：&lt;/strong&gt;可以理解成日式 7-Eleven 的思路，主打即食饭团（onigiri）和袋装零食、方便面，比如 Buldak（韩式火鸡面）。创始人 Ying Chen 是线上亚洲超市 Weee! 的联合创始人，她还在找供应商合作，希望能卖现做的新鲜饭团。这会是 Liliko 的第二家店，第一家在马萨诸塞州（Wellesley 一带）。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;为什么值得记一笔：&lt;/strong&gt;报道特别提到，上一家开在 Menlo Park 市中心的亚洲市场是 Nak's Oriental Market，关门已经超过十年。这意味着住在 Menlo Park 的人，买亚洲食材基本要开车，Ranch 99 和 H Mart 是常规选择，但都得专程跑一趟。Liliko 走的是小店、零食、即食路线，不会取代大超市，也不太可能买到整套做中餐的生鲜，它更像是下班路上能顺手拿一包面、一个饭团的地方。这点要先调整预期。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;周边的亚洲超市风向：&lt;/strong&gt;Palo Alto Online 10 月曾报道，日本超市 Hashi Market 要在 Cupertino 开它的西海岸第一家店；另外 Sakura Market 今年 8 月落户了 San Jose 市中心。这些都是我从搜索结果里看到的标题级信息，没有逐篇读完，细节请以原文为准。大趋势很清楚：日韩系食品店这两年在南湾和半岛扩张得很快。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;还没确认的事：&lt;/strong&gt;营业时间、价格、是否支持线上订购，报道里没有写，我也没找到官方页面。Weee! 的创始人做的店，会不会接入线上配送，目前纯属猜测，别当真。等它开了，建议先去看三样东西：饭团的新鲜度和价格、冷藏柜的品类、有没有 Ranch 99 买不到的东西。如果只是同款零食加价卖，那和便利店区别不大。&lt;/p&gt;
+
+&lt;p&gt;另一条顺带的美食消息：Palo Alto 的越南餐厅 Tamarine 12 月 7 日宣布，打算搬进 Il Fornaio 关门后留下的空间（Cowper 街，El Prado Hotel 一侧），预计明年底开业，空间更大、有户外座位，菜单大致不变。这家的新址还要一年，现在的店照常营业。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.paloaltoonline.com/menlo-park/2026/12/21/asian-convenience-store-liliko-to-open-in-downtown-menlo-park/"&gt;Palo Alto Online：Liliko&lt;/a&gt;、&lt;a href="https://paloaltoonline.com/palo-alto/2026/12/07/tamarine-to-move-into-former-il-fornaio-space-in-downtown-palo-alto"&gt;Palo Alto Online：Tamarine&lt;/a&gt;、&lt;a href="https://www.paloaltoonline.com/santa-clara-county/2026/10/06/first-look-japanese-supermarket-hashi-market-to-open-first-west-coast-location-in-cupertino/"&gt;Hashi Market&lt;/a&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.paloaltoonline.com/menlo-park/2026/12/21/asian-convenience-store-liliko-to-open-in-downtown-menlo-park/"&gt;https://www.paloaltoonline.com/menlo-park/2026/12/21/asian-convenience-store-liliko-to-open-in-downtown-menlo-park/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://paloaltoonline.com/palo-alto/2026/12/07/tamarine-to-move-into-former-il-fornaio-space-in-downtown-palo-alto"&gt;https://paloaltoonline.com/palo-alto/2026/12/07/tamarine-to-move-into-former-il-fornaio-space-in-downtown-palo-alto&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">f661d4a4-d97d-561d-9ac6-c2309de60571</guid>
+      <pubDate>Wed, 23 Dec 2026 12:08:59 +0000</pubDate>
+      <category>bay-area-life</category>
+      <link>https://www.paloaltoonline.com/menlo-park/2026/12/21/asian-convenience-store-liliko-to-open-in-downtown-menlo-park/</link>
+    </item>
+    <item>
+      <title>📰 美国 AI 芯片出口管制法案 331 比 0 通过众议院，等待特朗普签字</title>
+      <description>&lt;p&gt;美国众议院 12 月 21 日（周一）以 331 比 0 的全票通过一项收紧先进 AI 芯片出口管制的综合法案，参议院此前在周末会期里已经一致通过。法案现在送到特朗普桌上，白宫没有说他会不会签。&lt;/p&gt;
+
+&lt;p&gt;这条新闻的来路有点曲折，接着我们之前跟踪的那条线索：这些条款原本打包在 2027 财年国防授权法（NDAA）里。12 月 10 日，众议院否决了 NDAA 的程序性规则，票数 224 比 197，14 名共和党人和民主党人一起投了反对票，整个包裹卡住了。参议院那边，NDAA 又因为是否限制特朗普对伊朗的军事行动僵持不下。于是议员们干脆把芯片和 AI 的条款拆出来，单独成包表决。一个绕开大法案的办法，结果反而拿到了全票。&lt;/p&gt;
+
+&lt;p&gt;法案内容合并了三部分：AI Overwatch Act、Chip Security Act 和 Match Act。路透社的报道提到几项核心条款：要求企业追踪芯片去向，以打击走私；对中国、伊朗、古巴、朝鲜限制先进 AI 芯片出口；还要求荷兰、日本等盟友收紧本国的出口管制，否则美国将对它们施加限制，其中包括荷兰 ASML 的浸没式 DUV 光刻设备。第三条是最有争议的：它把管制的压力直接放到了盟友身上。&lt;/p&gt;
+
+&lt;p&gt;反应已经分化。欧盟委员会和荷兰政府批评这项法案。半导体行业协会（SIA）表示，对部分条款仍有顾虑。众议院外交委员会民主党首席议员米克斯（Gregory Meeks）说，国家安全“不是用来交易的”，这话是冲着此前英伟达和白宫在对华芯片问题上的态度说的。参议院民主党领袖舒默则放话，民主党下个月接手国会后，会在出口管制上“做得更多”。北京此前已经警告过，如果法案通过会采取反制措施，点名了英伟达和 ASML。&lt;/p&gt;
+
+&lt;p&gt;这里面真正的变量是特朗普。法案是全票通过的，如果他否决，国会有足够票数推翻；如果拖着不签，按美国宪法程序，国会休会期间的处理方式会很微妙。英伟达 CEO 黄仁勋和商务部长卢特尼克（Howard Lutnick）都是报道里提到的名字，他们过去的立场偏向放宽对华销售，所以白宫的态度才难以预测。&lt;/p&gt;
+
+&lt;p&gt;接下来看三件事：特朗普是否在十天内签字（具体期限以国会收到文本的日期为准）；北京具体点名哪家公司、做什么反制；以及荷兰和日本政府的正式回应。另外，新一届国会 1 月 3 日开始，民主党接手后，出口管制可能会走得更远。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.devdiscourse.com/article/international/4024218-us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"&gt;https://www.devdiscourse.com/article/international/4024218-us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.devdiscourse.com/article/international/4024201-us-house-approves-chips-export-control-legislation-sends-to-trump"&gt;https://www.devdiscourse.com/article/international/4024201-us-house-approves-chips-export-control-legislation-sends-to-trump&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next"&gt;https://scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">b7a3900c-338d-5eed-8ba8-bd770d6e9f53</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:05 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.devdiscourse.com/article/international/4024218-us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump</link>
+      <enclosure url="https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_12_10_0069135.jpg&amp;amp;width=920&amp;amp;format=jpeg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 新疆乌鲁木齐出现 3 例 MERS：中国十年来首次，传染源仍不明</title>
+      <description>&lt;p&gt;中国国家疾控局向世卫组织通报，新疆乌鲁木齐出现 3 例实验室确诊的中东呼吸综合征（MERS）病例，其中 1 人死亡。这是中国自 2015 年以来第一次报告 MERS，也是新疆第一次检出。世卫组织在 12 月 20 日（周日）发布了通报，我们此前追踪的“新疆 MERS”线索，现在有了官方细节。&lt;/p&gt;
+
+&lt;p&gt;先看病例本身。死者是一位 79 岁的女性；另外两人分别是 54 岁男性和 83 岁女性，住院治疗。有报道称其中一人已康复，另一人正在好转，各家说法略有出入，以世卫组织最终通报为准。三人都在 50 岁以上并有基础病，没有人是医护或护理人员，发病前 14 天都没有离开过乌鲁木齐。乌鲁木齐从 11 月 30 日起开始风险评估和监测，到目前没有发现新病例，也没有发现二代病例；有报道称已追踪到 367 名密切接触者。&lt;/p&gt;
+
+&lt;p&gt;最让人在意的是：传染源不明。没有一名患者说自己接触过骆驼或骆驼制品，三例之间也查不出流行病学关联。MERS 的典型传播链是骆驼到人、再到人，尤其是医院内的人传人。这次没有一个环节能对上。基因测序给出一个线索：死者体内病毒与哈萨克斯坦骆驼（单峰驼和双峰驼）身上的 MERS 冠状病毒序列相似度达 99.87%。世卫组织特别强调，序列相似不等于找到了传染源，也不能证明两国之间存在直接联系。&lt;/p&gt;
+
+&lt;p&gt;风险判断相对克制。世卫组织把整体风险评为“中等”，不建议入境筛查，也不建议限制旅行和贸易。专家在韩国媒体上的说法是“罕见但不必惊慌”。背景数字：2012 年以来全球向世卫组织报告了 2,649 例 MERS 和 967 例死亡，病死率约三分之一以上，大头在沙特阿拉伯和阿拉伯半岛。&lt;/p&gt;
+
+&lt;p&gt;为什么还是值得盯？因为三个病例互不相连，意味着要么有未被发现的动物宿主在当地或邻近区域，要么有未被发现的人际传播链。哪一种，对防控的含义完全不同。如果是前者，重点是排查当地骆驼养殖和边境贸易；如果是后者，就是 367 个接触者之外，还有没追踪到的人。&lt;/p&gt;
+
+&lt;p&gt;接下来的信号很具体：世卫组织后续通报里是否出现新病例；中国方面是否公布动物采样结果；哈萨克斯坦是否做相应的骆驼监测。MERS 的潜伏期最长约 14 天，从 11 月 30 日算起，未来一两周没有新增，才算这一轮暂时稳住。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"&gt;https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts"&gt;https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.arabnews.com/world/china-tells-who-of-first-mers-cases-since-2015-including-death-3017226"&gt;https://www.arabnews.com/world/china-tells-who-of-first-mers-cases-since-2015-including-death-3017226&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">f2b3c702-6d68-53f4-8f6d-6b999275b186</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:08 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who</link>
+      <enclosure url="https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b28c8e5b4-1797834981.jpg?resize=1920%2C1440" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>📰 艾森科特首访海湖庄园：新总理要向特朗普要什么</title>
+      <description>&lt;p&gt;以色列新总理加迪·艾森科特（Gadi Eisenkot）12 月 22 日（周二）美东时间下午 5 点，在佛罗里达的海湖庄园（Mar-a-Lago）与特朗普举行上任后的首次会面，闭门，不对媒体开放。截至本条写作时，我没有找到会后的官方说法，所以下面写的是会前已知的信息，以及接下来该看什么。&lt;/p&gt;
+
+&lt;p&gt;先交代背景，接上我们此前跟踪的“艾森科特少数派政府”线索：以色列议会以微弱多数通过新政府，内塔尼亚胡下台，特朗普在表决后的电话里发出了白宫邀请。艾森科特领导的是一个脆弱的少数派政府，内塔尼亚胡扬言要把它拉下来，上周六的街头示威还出现了暴力。这趟行程他自己形容为“很短、很聚焦”，会后当天飞回以色列。&lt;/p&gt;
+
+&lt;p&gt;议程有三块。第一是伊朗。以色列总理办公室的说法是，艾森科特会告诉特朗普，伊朗政权无法单靠空袭推翻，以色列眼下也没有立刻动手的紧迫性；特朗普则对记者说，他会在会面期间决定对伊朗的行动方案。国防部长卡茨公开主张打击伊朗，这就让总理和自己的国防部长在同一件事上说了不同的话。第二是加沙：特朗普想重启停滞的 20 点停火方案，让哈马斯解除武装；与黎巴嫩、叙利亚的谈判也处于冻结状态，叙利亚方向据称美国想推进与大马士革的安全协议，艾森科特可能面临撤出叙利亚境内部分阵地的实际压力。第三是钱：以色列媒体 Walla 报道，艾森科特想要再 10 年的美国军援，拿不到就退而求其次，接受 5 年。&lt;/p&gt;
+
+&lt;p&gt;也有一层“换频道”的意思。据 Axios 报道，艾森科特上任后发现，内塔尼亚胡把美以关系高度集中在自己手里，他想恢复外长、防长与美方对口部门之间的正常渠道。半岛电视台的标题更直接：以色列“不再有空白支票”。他的政府还下令拆除非法定居点前哨，理由是损害以色列的声誉，这也是写给华盛顿看的信号。特朗普还有一个更大的想法：推动沙特承认以色列。&lt;/p&gt;
+
+&lt;p&gt;我的判断：这场会面的真正考验不在气氛，而在伊朗。特朗普说要“在会上决定”，艾森科特却带着“不急”的口径，双方一旦分歧公开化，内塔尼亚胡就会抓住机会，说新总理“对伊朗软”，这也是 Times of Israel 提到的“伺机而动”。反过来，如果特朗普给出军援承诺，艾森科特国内的处境会稳很多。&lt;/p&gt;
+
+&lt;p&gt;接下来该看：会后几个小时内以色列总理办公室和白宫的措辞是否一致；军援年限是 5 年、10 年，还是一个都没有；美国对伊朗是否出现新的限期或行动信号；以及内塔尼亚胡一方在议会里是否借此发起不信任动议。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting"&gt;https://axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida"&gt;https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/amp/"&gt;https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/amp/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago"&gt;https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">48660dbe-135a-5cf5-abea-2dde33e5dea2</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:29 +0000</pubDate>
+      <category>daily-news</category>
+      <link>https://axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting</link>
+    </item>
+    <item>
+      <title>🌿 控制热量之后，10 小时进食窗口还有额外好处吗？Obesity 2026 约翰斯·霍普金斯随机试验：39 人、12 周，体重中位数降 2.7% 对 2.5%</title>
+      <description>&lt;p&gt;时间限制进食（Time-Restricted Eating, TRE）的卖点常常是“不用少吃，只要把吃饭压缩到 8–10 小时，体重和代谢就会改善”。但多数试验里，TRE 组同时也吃得少了，很难说清到底是“时间”起作用，还是“热量”起作用。约翰斯·霍普金斯（Johns Hopkins）团队在 &lt;em&gt;Obesity&lt;/em&gt; 上发表的这项小型随机试验（DOI 10.1002/oby.70270，一作 Daisy Duan，作者名单含 Nisa Maruthur）用最干净的办法处理这个问题：把饭直接做好送给你。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;怎么做的。&lt;/strong&gt;39 名成年人被随机分到 TRE 组（19 人，每天 10 小时进食窗口）和“日常进食模式”组（UEP，20 人，新闻稿把它描述为约 16 小时的进食跨度）。受试者都有肥胖，并且有糖尿病前期或饮食控制良好的 2 型糖尿病，年龄 18–69 岁，92% 是女性、92% 是黑人。两组都吃改良版得舒饮食（DASH），餐食由霍普金斯 ProHealth 临床研究中心备好，热量按“维持起始体重”个体化设定，也就是说设计上就不让大家少吃。研究持续 12 周。新闻稿没有给出具体的进食时钟时间，也没说是否盲法。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;结果。&lt;/strong&gt;体重变化的中位数：TRE 组 −2.7%，UEP 组 −2.5%，研究者称两者相似。新闻稿里没有置信区间和 P 值，也没有以公斤计的绝对变化。饮食行为问卷上，两组在研究结束后都报告更强的饮食克制、更少的压力性进食和更低的饥饿易感性。激素和炎症指标——胃饥饿素（ghrelin）、瘦素（leptin）、C 反应蛋白（CRP）、皮质醇和 sRAGE——两组“可比”，同样没有具体数值。&lt;/p&gt;
+
+&lt;p&gt;两个看点。第一，热量被设计成“维持体重”，结果两组却都掉了 2.5% 左右的体重。这说明在管饱的情况下，一个新的、被严格管理的、有人备餐的饮食环境本身就能让体重往下走，也许是得舒饮食的食物质量，也许是实际吃进去的比“维持量”少。新闻稿没有解释这一点，我也没有读到全文，所以只能把它当作一个待核实的现象。第二，如果热量真的控制住了，TRE 在体重之外没有显示出独特的代谢红利，这和 Maruthur 团队 2024 年发表在 &lt;em&gt;Annals of Internal Medicine&lt;/em&gt; 的 41 人试验结论一致：当热量保持不变时，TRE 对体重和血糖稳态没有多出来的好处。两项研究的作者重叠，样本都不大，不能算独立重复，但方向一致。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;局限。&lt;/strong&gt;样本小（39 人，两组共 12 周），人群高度同质（92% 女性、92% 黑人），所以对其他人群能不能推广，要打问号；新闻稿没写主要终点的定义、效应量的不确定性，也也没有局限性讨论。发布方的利益披露里，多位作者与礼来（Eli Lilly）、诺和诺德（Novo Nordisk）、Rhythm Pharmaceuticals 有顾问或资助关系，与本研究的具体联系新闻稿并未说明。研究经费来自美国国立卫生研究院（NIH）和美国心脏协会（AHA）。&lt;/p&gt;
+
+&lt;p&gt;和同期的青少年 EL TREA 试验对照着看很有意思：那边没有对照组、不控制热量，两组都降了 BMI；这边有对照、控制热量，两组降得一样。合起来，“TRE 的作用主要是帮人少吃”这个解释，目前最说得通。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.eurekalert.org/news-releases/1143818"&gt;约翰斯·霍普金斯新闻稿（EurekAlert，2026-09-14）&lt;/a&gt;；&lt;a href="https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/09/time-restricted-eating-provides-modest-weight-loss-benefits-for-adults-with-obesity-and-prediabetes"&gt;Hopkins Medicine 新闻室&lt;/a&gt;；&lt;a href="https://doi.org/10.1002/oby.70270"&gt;Obesity 原文 DOI&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.eurekalert.org/news-releases/1143818"&gt;https://www.eurekalert.org/news-releases/1143818&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/09/time-restricted-eating-provides-modest-weight-loss-benefits-for-adults-with-obesity-and-prediabetes"&gt;https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/09/time-restricted-eating-provides-modest-weight-loss-benefits-for-adults-with-obesity-and-prediabetes&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1002/oby.70270"&gt;https://doi.org/10.1002/oby.70270&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">f9e59d5b-332d-553b-be3b-ca899b744e03</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:41 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://www.eurekalert.org/news-releases/1143818</link>
+    </item>
+    <item>
+      <title>🌿 睡少一点真的会长胖吗？Annals of Internal Medicine 2026 哥大合并分析：95 名成年人、连续六周每晚少睡约 80–90 分钟，体重平均多约 1 磅，久坐时间多约 17 分钟</title>
+      <description>&lt;p&gt;“熬夜容易胖”几乎是常识，但常识背后的证据大多是观察性的：睡得少的人本来就可能吃得更多、动得更少、压力更大。要看因果，得让同一批人在可控条件下少睡几周。哥伦比亚大学 Marie-Pierre St-Onge 团队 2026 年 7 月发表在 &lt;em&gt;Annals of Internal Medicine&lt;/em&gt; 的这项合并分析做的就是这件事。论文标题为“Skimping on Sleep and Its Impact on Body Weight and Composition: A Pooled Analysis of Randomized Trials”，文章链接指向 ACP 期刊页 10.7326/ANNALS-25-01660。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;做了什么。&lt;/strong&gt;研究合并了此前的随机试验数据，共 95 名成年人，平时每晚睡 7–8 小时，并且有心脏代谢风险因素。每个人经历两个为期六周的阶段：一个是限制睡眠阶段，一个是日常睡眠阶段。新闻稿的总结里写的是每晚少睡“约 80 分钟”，设计部分写的却是“把平时的就寝时间推迟 90 分钟”，新闻稿没有解释这两个数字的出入，福克斯和 Newswise 的转述也各写各的。所以较稳妥的说法是“每晚大约少睡 1.3–1.5 小时”。参与者全程戴腕式活动监测仪，并记录体重、腰围、身体成分和空腹食欲激素。新闻稿没有交代原来两项试验的名称，也没有说明分组顺序和洗脱期，我没有读到论文全文。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;结果。&lt;/strong&gt;限制睡眠的六周里，平均体重多了大约 1 磅（约 0.5 公斤），腰围略增，每天久坐时间多约 17 分钟；男性和绝经后女性更明显，接近每天 30 分钟。身体成分没有看出清晰的变化，研究者认为六周可能太短，看不出来。新闻稿没有给出置信区间、P 值，也没有给出腰围、能量摄入和食欲激素的具体结果；Neuroscience News 的转述提到了胰岛素抵抗和心脏炎症，其他来源都没出现，这部分我不采信。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;1 磅算多还是少？&lt;/strong&gt;单看数字不大。研究者的外推是：如果这种睡眠不足持续一整年，累积的体重增加就不容忽视。但外推只是外推，六周之后体重会不会爬到平台期、身体会不会适应，试验并没有回答。另一个值得留意的地方是久坐时间：睡得少的人多坐了将近 20 分钟，这至少提示体重增加不只来自“吃得多”，白天少动也在里面。具体各占多少，需要看论文里的能量摄入和活动数据，而这些新闻稿里都没有。&lt;/p&gt;
+
+&lt;p&gt;更要紧的限制：参与者是自愿参加、平时睡 7–8 小时的人，被要求在实验里“少睡”，这和现实里长期失眠或被迫熬夜的人不是一回事；研究者 St-Onge 在转述中也提到，这类研究显示的是较极端条件下会发生什么，未必适用于轻度睡眠不足的人（这句是二手引述）。另外，合并分析只合并了她们自己的两项试验，不是对全部文献的系统综述。&lt;/p&gt;
+
+&lt;p&gt;和本栏目此前的睡眠内容放在一起：睡眠干预降血压的荟萃分析（EHJ Open，12 项试验，收缩压约降 4.9 mmHg）和这次的“少睡变胖”，是同一个方向的两面——睡眠不是锦上添花，而是会实实在在改变体重和血压的变量，只是效应都不大，别指望靠多睡一小时解决肥胖。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.cuimc.columbia.edu/news/skimping-sleep-leads-weight-gain"&gt;哥伦比亚大学新闻稿（2026-07-06）&lt;/a&gt;；&lt;a href="https://www.eurekalert.org/news-releases/1134214"&gt;EurekAlert&lt;/a&gt;；&lt;a href="https://www.acpjournals.org/doi/10.7326/ANNALS-25-01660"&gt;Annals of Internal Medicine 论文页&lt;/a&gt;。资助：美国心脏协会（AHA）与美国国立卫生研究院（NIH）多项基金，作者声明无利益冲突。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.cuimc.columbia.edu/news/skimping-sleep-leads-weight-gain"&gt;https://www.cuimc.columbia.edu/news/skimping-sleep-leads-weight-gain&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.eurekalert.org/news-releases/1134214"&gt;https://www.eurekalert.org/news-releases/1134214&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.acpjournals.org/doi/10.7326/ANNALS-25-01660"&gt;https://www.acpjournals.org/doi/10.7326/ANNALS-25-01660&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">12520a47-09eb-50a1-bef2-583db66a81c3</guid>
+      <pubDate>Wed, 23 Dec 2026 12:10:47 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://www.cuimc.columbia.edu/news/skimping-sleep-leads-weight-gain</link>
+      <enclosure url="https://www.cuimc.columbia.edu/sites/default/files/styles/cola_media_1280_16_9/public/media/images/2026-07/gettyimages-1466358388.jpg?itok=sIbnBoj7" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🌿 冰浴加呼吸法比冥想更提神吗？昆士兰大学 404 人半随机试验：29 天，Wim Hof 组当下精力和清晰度提升更明显，冥想组早期减压更快但会衰减</title>
+      <description>&lt;p&gt;Wim Hof 方法（Wim Hof Method, WHM）把特定节律的过度换气式呼吸、冷暴露（冰浴或冷水淋浴）和意念训练打包在一起，社交媒体上的说法常常是“每天十几分钟，精力和抗压力都上去了”。昆士兰大学（University of Queensland）心理学院 Jemma King 团队做了一项比较像样的对照：把它和正念冥想摆在一起，跑满 29 天。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;设计。&lt;/strong&gt;据 PubMed 摘要，这是一项半随机对照试验（semi-randomised controlled trial），共 404 名健康成年人，平均年龄 37 岁。参与者做三种为期 29 天的干预之一：线下 WHM（含冰浴）、线上或居家 WHM（以冷水淋浴为主）、或冥想。“半随机”意味着并非所有人都被严格随机分组，通常是分配里掺进了参与者的选择或可行性因素。这一点在评估结果时不能忽略；转述里没有交代每组人数，也没有说明具体哪些环节不是随机的。另有一点：所有人都知道自己在哪一组，没法盲法，作者自己把这当成了局限。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;结果。&lt;/strong&gt;把每次练习前后的“此刻”感受比较，WHM 各组在自评的精力、思维清晰度和应对压力的能力上，当下提升比冥想更大。压力的走势则有点不同：冥想组一开始降压更明显，但这个效果会随天数淡下去；WHM 组的减压是逐渐累积的。把 29 天作为整体，特质层面（trait）的组间差异很少达到统计显著；执行功能、生理指标（心率、呼吸）和睡眠的差别也只有“细微”的组间差异。福克斯的报道还提到 WHM 参与者更愿意在工作中发声，这是作者转述，没有数据。所有这些在我读到的材料里都没有效应量、置信区间和 P 值。&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;怎么读。&lt;/strong&gt;最有信息量的其实是“当下改善”和“长期特质改善”不是一回事。运动后、冷水后觉得精神，这几乎是必然的——冷刺激加过度换气本来就会拉高交感神经兴奋度。能不能把它转成 29 天后基线焦虑、睡眠、认知的改变，这项试验给出的答案基本是“没有明显差别”。再加上自评为主、参与者知道分组、期望效应很容易起作用，所以更稳妥的结论是：WHM 是一种有效的“即时唤醒”手段，是否优于冥想，作为一种长期的健康投资，证据还不够。&lt;/p&gt;
+
+&lt;p&gt;还要提防信息源。发布方 Wim Hof Method 官网对这项研究的描述明显比摘要更乐观；福克斯新闻写的期刊是 Nature，而检索摘要里的信息指向的是 Scientific Reports，我没有核实到底是哪一家，也没有读到论文全文。想引用具体数字，请以论文本身为准。&lt;/p&gt;
+
+&lt;p&gt;安全方面，冷水浸泡会让心率和血压骤升，有心血管疾病的人先问医生；过度换气式呼吸绝对不要在水里或开车时做，这是 WHM 官方自己也强调的。&lt;/p&gt;
+
+&lt;p&gt;来源：&lt;a href="https://pubmed.ncbi.nlm.nih.gov/41388053/"&gt;PubMed 摘要（半随机对照试验）&lt;/a&gt;；&lt;a href="https://www.foxnews.com/health/one-daily-habit-may-help-you-fight-stress-think-more-clearly-study-suggests.amp"&gt;福克斯新闻报道（2026-03-19）&lt;/a&gt;；&lt;a href="https://www.wimhofmethod.com/blog/queensland-nature-study-400-participants"&gt;Wim Hof Method 官方博客（利益相关方）&lt;/a&gt;。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/41388053/"&gt;https://pubmed.ncbi.nlm.nih.gov/41388053/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.foxnews.com/health/one-daily-habit-may-help-you-fight-stress-think-more-clearly-study-suggests.amp"&gt;https://www.foxnews.com/health/one-daily-habit-may-help-you-fight-stress-think-more-clearly-study-suggests.amp&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5e81a1e7-0ace-5b12-b8c7-aeb21f293e45</guid>
+      <pubDate>Wed, 23 Dec 2026 12:11:10 +0000</pubDate>
+      <category>healthy-life</category>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41388053/</link>
+    </item>
+    <item>
+      <title>🎨 Approval Prompts Were Where Developers Gave Instructions: 1.1 Million Claude Code Tool Calls Show What Auto-Approval Takes Away / 审批弹窗其实是提需求的地方：114 万次 Claude Code 工具调用揭示自动审批拿走了什么</title>
+      <description>&lt;p&gt;Permission prompts in coding agents are usually treated as a safety gate: the agent asks, the human says yes or no. A working paper posted to arXiv on December 22 by Zihan Chen and Di Zhu (Stevens Institute of Technology) and Lei Nico Zheng (UMass Boston) argues that this framing misses what the prompt was actually used for. When developers declined an edit, they often typed instructions, and most of those instructions were requirements they had never stated before. Automate the yes/no and you also remove the moment where that specification happened.&lt;/p&gt;
+
+&lt;p&gt;The data is SWE-chat, a public corpus of Claude Code sessions that developers chose to share, covering January 22 to September 4, 2026: 10,322 sessions across 579 repositories, 88,787 tasks and 1,142,417 tool calls. Claude Code was chosen because its logs record the permission mode and because Anthropic introduced an LLM classifier that approves actions (auto mode) during the period. Share of tasks by mode: bypass (nobody checks) 31.7%, accept-edits 30.8%, default (the person approves edits and state-changing commands) 19.6%, auto 15.2%, plan 2.7%.&lt;/p&gt;
+
+&lt;h3&gt;What the numbers show&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Refusals are rare.&lt;/strong&gt; Logs don't mark prompts directly, so the authors inferred them: a default-mode file edit that waited at least one second (unattended edits finish in about 0.05 s) counts as a request. Of 12,693 inferred requests, 96.5% went through. Destructive commands drew the most refusals (25.1 per 1,000 calls in default mode), read-only commands the fewest (2.9).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Refusals carry instructions.&lt;/strong&gt; 29% of default-mode refusals (276 of 944) included typed text. Of 437 typed texts across the two asking modes, 64% redirected the work: change approach 43%, narrow scope 10%, change sequence 11%. About 5% mentioned any danger; only 1% made risk the main point.&lt;/li&gt;
+&lt;li&gt;In 280 redirecting texts read in full session context, 88% stated a requirement absent from the developer's earlier prompts. 69% chose between options that would both have worked; just 20% corrected an actual error. The agent's next relevant action followed the text in 86% of episodes.&lt;/li&gt;
+&lt;li&gt;The classifier blocked ordinary commands at 1.7 per 1,000 versus 9.7 for people, about 5.7 times less often. For destructive and outward-facing commands the gap shrinks (11.2 vs 16.2) and the interval includes parity. In-project edits never reach the classifier. A block carries no new instruction; after one, the agent simply issued another call 74% of the time.&lt;/li&gt;
+&lt;li&gt;Among 47 developers who switched to auto mode, the share of tasks with a refusal fell 2.3 percentage points from a 4.0% baseline (95% CI -3.5 to -1.1) relative to comparison developers. Interruptions and plan feedback did not rise to compensate.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;The authors' reading: a permission prompt bundles two decisions. Authorization asks "may this run?" Specification asks "is this how you want it done?" A classifier can take the first. It cannot take the second, and a system that only asks where risk is high "stops asking where input was being given."&lt;/p&gt;
+
+&lt;h3&gt;Where this fits&lt;/h3&gt;
+&lt;p&gt;On November 23 this feed covered Emre Turan's simulation arguing that review capacity is finite and that partial escalation beats asking about everything. That paper had no human data. This one does, and it complicates the picture: in default mode people were mostly not catching danger, they were steering. The Microsoft Research agent-trace study (November 22 entry) found that richer review UIs did not raise accuracy; Chen and colleagues suggest the value of a pause may sit somewhere accuracy metrics never look. These are the same authors as the "Worth the Wait?" latency preprint covered on November 29.&lt;/p&gt;
+
+&lt;h3&gt;Design implications the paper lists&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Separate the two decisions. Automate authorization if you want, but give specification its own moment.&lt;/li&gt;
+&lt;li&gt;Ask where input is likely, not only where risk is high. Candidate triggers: choosing among workable implementations, departing from the plan, widening scope, committing to version control, switching approach after a failure.&lt;/li&gt;
+&lt;li&gt;Give a block an occasion. When the classifier blocks, offer the same response options if the person is present, or a short report at the next pause.&lt;/li&gt;
+&lt;li&gt;Decide what a response should teach. A one-off correction and a standing preference need different handling if the system learns from them.&lt;/li&gt;
+&lt;li&gt;Evaluate specification as well as authorization: how often people add requirements under each permission design, when, and whether the agent takes them up.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Caveats&lt;/h3&gt;
+&lt;p&gt;This is an unreviewed 27-page working paper. Developers opted into public sharing and work in public repositories, so company codebases may look different. One agent, one classifier, non-random adoption of auto mode, only 47 switchers, and typed refusals concentrated in a handful of developers. Logs record actions, not attention, so nobody knows which prompts were actually read. Request detection rests on a timing threshold (the authors tested 0.5 to 5 seconds).&lt;/p&gt;
+
+&lt;p&gt;The practical move for anyone designing agent approval UI: log the free text people type into approve/deny dialogs and classify it. If most of it is redirection rather than risk, your prompt is a spec surface, and the design question changes from "how few interruptions can we get away with" to "where should we ask for input we don't have yet."&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Sources: &lt;a href="https://arxiv.org/abs/2612.36092"&gt;Chen, Zhu &amp;amp; Zheng, arXiv 2612.36092&lt;/a&gt; (working paper, Dec 22, 2026).&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;编码智能体（coding agent）的权限弹窗（permission prompt）通常被当成一道安全闸：智能体问一句，人点同意或拒绝。12 月 22 日挂上 arXiv 的一篇工作论文认为，这种理解漏掉了弹窗真正的用处。作者是 Stevens Institute of Technology 的 Zihan Chen、Di Zhu 和 UMass Boston 的 Lei Nico Zheng。他们发现，开发者拒绝一次编辑时经常会顺手打几句话，而这些话大多是之前从没说过的需求。把同意/拒绝交给机器，提需求的那个时刻也一起没了。&lt;/p&gt;
+
+&lt;p&gt;数据来自 SWE-chat，一个由开发者自愿公开的 Claude Code 会话语料，时间跨度 2026 年 1 月 22 日到 9 月 4 日：579 个仓库、10,322 个会话、88,787 个任务、1,142,417 次工具调用。选 Claude Code，是因为它的日志记录了权限模式，而且 Anthropic 在这段时间上线了用 LLM 分类器自动审批的 auto 模式。各模式的任务占比：bypass（没人检查）31.7%，accept-edits 30.8%，default（编辑和改状态的命令由人审批）19.6%，auto 15.2%，plan 2.7%。&lt;/p&gt;
+
+&lt;h3&gt;数字说了什么&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;拒绝很少见。日志没有直接标记弹窗，作者用时间推断：default 模式下等待超过 1 秒的文件编辑（无人干预时约 0.05 秒完成）算一次请求。推断出的 12,693 次请求里，96.5% 直接放行。破坏性命令被拒最多（每千次 25.1），只读命令最少（2.9）。&lt;/li&gt;
+&lt;li&gt;拒绝里夹着指令。default 模式的 944 次拒绝中，276 次（29%）带了文字。两种会询问的模式下共 437 段文字，64% 是在改方向：换做法 43%，缩小范围 10%，调整顺序 11%。提到任何风险的只有约 5%，以风险为主要理由的仅 1%。&lt;/li&gt;
+&lt;li&gt;作者结合上下文读了 280 段改方向的文字：88% 提出了此前提示里没有的要求；69% 是在两个都能用的方案之间做选择，真正纠错的只有 20%。智能体的下一步相关操作有 86% 照做了。&lt;/li&gt;
+&lt;li&gt;分类器拦截普通命令的频率是每千次 1.7，人是 9.7，约少 5.7 倍。破坏性和对外命令上差距缩小（11.2 对 16.2），置信区间包含持平。项目内的编辑根本不过分类器。被拦之后没有任何新指令，智能体 74% 的情况下直接换个调用接着来。&lt;/li&gt;
+&lt;li&gt;47 位换到 auto 模式的开发者，相对对照组，带拒绝的任务比例从 4.0% 降了 2.3 个百分点（95% CI -3.5 到 -1.1）。打断和对计划的反馈并没有相应增加。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;作者的解读是，一个权限弹窗里捆着两个决定。授权（authorization）问的是「这个能跑吗」，规格（specification）问的是「你想这么做吗」。分类器能接手前者，接不了后者。只在高风险处询问的系统，也就「不再在人们本来会给出输入的地方询问」。&lt;/p&gt;
+
+&lt;h3&gt;放回之前的线索里看&lt;/h3&gt;
+&lt;p&gt;11 月 23 日这里写过 Emre Turan 的模拟研究：审查能力有上限，部分上报比事事都问更好。那篇没有真人数据，这篇有，结论也更复杂——default 模式下，人们主要不是在拦危险，而是在掌舵。11 月 22 日那篇 Microsoft Research 的智能体轨迹研究发现，更丰富的审查界面没有提高准确率；Chen 等人的结果暗示，暂停的价值可能落在准确率根本测不到的地方。顺带一提，这三位作者也写了 11 月 29 日介绍过的那篇延迟研究「Worth the Wait?」。&lt;/p&gt;
+
+&lt;h3&gt;论文给出的设计建议&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;把两个决定分开。授权可以自动化，但要给规格单独留一个时刻。&lt;/li&gt;
+&lt;li&gt;在可能需要输入的地方问，而不只在高风险的地方问。候选触发点：在几种可行实现之间选择、偏离计划、扩大范围、提交到版本控制、失败后换做法。&lt;/li&gt;
+&lt;li&gt;给拦截一个回应的机会。分类器拦下操作时，人在场就提供同样的回应选项，不在场就在下一次停顿时给一份简短报告。&lt;/li&gt;
+&lt;li&gt;想清楚一次回应该教会系统什么。一次性纠正和长期偏好，如果系统要从中学习，处理方式应该不同。&lt;/li&gt;
+&lt;li&gt;评估时除了授权，也要评估规格：每种权限设计下，人们多久补充一次需求、在什么时候、智能体有没有采纳。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;局限&lt;/h3&gt;
+&lt;p&gt;这是一篇 27 页、未经同行评审的工作论文。开发者自愿公开，用的是公开仓库，公司内部代码库可能是另一番样子。只有一个智能体、一个分类器，切换到 auto 模式不是随机分配的，切换者只有 47 人，带文字的拒绝集中在少数几个人身上。日志记录的是操作而不是注意力，没人知道哪些弹窗真的被看过。请求推断依赖时间阈值（作者测试了 0.5 到 5 秒）。&lt;/p&gt;
+
+&lt;p&gt;如果你在设计智能体的审批界面，可以先做一件事：把用户在同意/拒绝对话框里打的字记下来并分类。如果大部分是改方向而不是谈风险，这个弹窗就是规格入口，问题也就从「最少能打断几次」变成了「哪里该向用户要我们还没有的输入」。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.36092"&gt;https://arxiv.org/abs/2612.36092&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/html/2612.36092v1"&gt;https://arxiv.org/html/2612.36092v1&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">2043638a-d1e0-5a4d-b966-c01b67c06050</guid>
+      <pubDate>Wed, 23 Dec 2026 12:12:17 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://arxiv.org/abs/2612.36092</link>
+      <enclosure url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎨 Confidence Badges Aren't Decision Support: Victor Yocco's Five Questions for AI Recommendations People Must Answer For / 置信度徽章不等于决策支持：Victor Yocco 给需要担责的 AI 推荐提出五个问题</title>
+      <description>&lt;p&gt;Victor Yocco's new Smashing Magazine piece (December 22) starts from a narrow but useful claim: "an AI recommendation becomes a UX problem the moment a user has to act on it and stays accountable for what happens next." Explainability and human-in-the-loop checkboxes don't cover that moment. The person approving a refund, a P1 escalation or a pricing exception needs to be able to stand behind the call later, and most AI recommendation UIs give them a percentage and a button.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg" alt="Two versions of the same P1 incident recommendation: a bare confidence badge versus a panel with evidence, assumptions and impact" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;The same P1 escalation recommendation shown as a confidence badge and as full decision support. Image: Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Five anti-patterns&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Confidence theater:&lt;/strong&gt; "87% confident" with no stated meaning or threshold. His example is Turnitin's AI-writing percentage, which instructors read as proof; several universities switched it off, and detector research (Liang et al. 2023; Weber-Wulff et al. 2023) shows misclassification of non-native English writing and unreliable accuracy.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trace dumping:&lt;/strong&gt; process logs that don't change interpretation or action.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Invisible automation:&lt;/strong&gt; "Apply changes" without showing what supports it or what it will touch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Late consent:&lt;/strong&gt; confirmation after meaningful changes already happened.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Uniform disclosure:&lt;/strong&gt; the same explanation depth for a draft reply and an irreversible refund.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;The five-question diagnostic&lt;/h3&gt;
+&lt;p&gt;Yocco treats these as a loop, not five separate panels:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Source.&lt;/strong&gt; Can the user inspect the evidence, including which claim each source supports and where evidence is missing or conflicting? Google NotebookLM's numbered badges that jump to the highlighted passage are the reference pattern; a list of links is not.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Assumption.&lt;/strong&gt; Can the user find and fix the inference most likely to flip the recommendation? In his shipment example the AI assumes a delivery reached a staffed refrigerated warehouse when it may have gone to an unstaffed overflow lot. That assumption becomes an editable chip.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Impact.&lt;/strong&gt; Before committing, can the user see the people, records, systems and commitments affected (engineers paged, SLA clock started, records rewritten)?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Control.&lt;/strong&gt; Can they modify, stop, override or recover? He cites Cursor Composer and GitHub Copilot Edits for global, per-file and per-chunk acceptance, and warns against offering "undo" as comfort when downstream effects can't be reversed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rationale.&lt;/strong&gt; Can the user record why they accepted, changed or rejected it? This is the person's reasoning, not the model's, and should be required only when accountability justifies it. Epic's structured override reasons are the example; alert fatigue is the warning. In Wong et al.'s 2021 external validation, Epic's sepsis model alerted on 18% of hospitalized patients and roughly 88% of its alerts were false.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Freshness runs through all five. A complete-looking diagnostic built on telemetry last refreshed 14 days ago fails every question at once.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/5-editable-assumption-made-visible.jpg" alt="An AI shipment recommendation with the location assumption shown as an editable chip" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Making the riskiest inference visible and editable. Image: Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Scale support to risk&lt;/h3&gt;
+&lt;p&gt;Not every recommendation needs all five. Yocco rates consequence, reversibility, reach, uncertainty and accountability: a reversible draft gets almost nothing, a $250,000 pricing exception gets all five plus deliberate confirmation. For critique sessions he proposes "Trust Triage": add one support layer at a time and ask whether it changes what the user notices, decides, or can recover from. If it doesn't, cut it.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/9-support-friction-scale-risk.jpg" alt="Diagram showing decision support and friction increasing with risk" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Support and friction scaled to consequence and reversibility. Image: Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;How it connects&lt;/h3&gt;
+&lt;p&gt;This extends Yocco's November 12 four-question audit (should we build the AI feature at all?) to the next stage: once built, can people own its output? The Impact and Control questions match Apple's HIG generative-AI guidance covered December 20 (confirm irreversible actions, keep Edit/Undo near output) and the EU Digital Fairness Act's Art 26 confirmation mode. A CHI 2027 paper posted the same day (Eerlings et al., arXiv 2612.37433; 53 participants, simulated credit decisions) gives one empirical alternative to confidence theater: showing whether similar models agree on a case made people less deferential to the single model and more responsive to that agreement, though it didn't clearly change accuracy and raised workload.&lt;/p&gt;
+
+&lt;p&gt;Caveats: the article is a framework built on fictional composites, not a study. Yocco is candid about failure modes: too much detail overloads non-experts, editable assumptions can imply more model precision than exists, and mandatory rationale fields fill up with boilerplate. The November 22 Microsoft Research study is a reminder that more review UI doesn't automatically raise accuracy.&lt;/p&gt;
+
+&lt;p&gt;A concrete exercise: take one AI recommendation in your product, rate it on the five risk dimensions, then check which of Source, Assumption, Impact, Control and Rationale your current screen answers. Most teams will find they ship a badge where a high-stakes call needs an impact preview.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Sources: &lt;a href="https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"&gt;Victor Yocco, Smashing Magazine, Dec 22, 2026&lt;/a&gt;; &lt;a href="https://arxiv.org/abs/2612.37433"&gt;Eerlings et al., arXiv 2612.37433 (CHI 2027)&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;Victor Yocco 12 月 22 日在 Smashing Magazine 的新文章，出发点很窄，但很实用：「当用户必须根据 AI 推荐采取行动、并且要为后果负责时，这条推荐就成了 UX 问题。」可解释性（explainability）和「人在回路中」的勾选项，覆盖不了这个时刻。批准退款、升级 P1 故障、审批价格例外的人，事后要能为这个决定站台，而大多数 AI 推荐界面只给他们一个百分比和一个按钮。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg" alt="同一条 P1 故障推荐的两种呈现：单独的置信度徽章，以及带证据、假设和影响的面板" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;同一条 P1 升级推荐：置信度徽章版和完整决策支持版。图：Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;五种反模式&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;置信度表演（confidence theater）：「87% 置信」，却不说这个数意味着什么、门槛在哪。他举的例子是 Turnitin 的 AI 写作百分比，教师把它当证据用，好几所大学已经关掉；检测器研究（Liang 等 2023；Weber-Wulff 等 2023）显示，它们会把非英语母语者的写作误判为 AI，准确率也不可靠。&lt;/li&gt;
+&lt;li&gt;轨迹倾倒（trace dumping）：堆出一大串过程日志，对理解和行动毫无影响。&lt;/li&gt;
+&lt;li&gt;隐形自动化：一个「应用更改」按钮，不说依据是什么，也不说会动到哪里。&lt;/li&gt;
+&lt;li&gt;迟到的同意：重要的改动已经发生，确认框才弹出来。&lt;/li&gt;
+&lt;li&gt;一刀切的披露：一封草稿回复和一笔不可撤销的退款，解释深度一模一样。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;五个诊断问题&lt;/h3&gt;
+&lt;p&gt;Yocco 把它们当成一个循环，而不是五块独立面板：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;来源（Source）：用户能不能查看证据，包括每条来源支持的是哪个论断、哪里证据缺失或矛盾？参考做法是 Google NotebookLM 的编号徽章，一点就跳到高亮原文。光列一排链接不算。&lt;/li&gt;
+&lt;li&gt;假设（Assumption）：用户能不能找到并改掉最可能翻转结论的那个推断？他的例子里，AI 假定一批货送到了有人值守的冷库，实际可能卸在了无人看管的临时堆场。这个假设应该做成一个可编辑的标签。&lt;/li&gt;
+&lt;li&gt;影响（Impact）：提交之前，用户能不能看到会波及的人、记录、系统和承诺（呼叫了哪些工程师、SLA 计时是否开始、哪些记录被改写）？&lt;/li&gt;
+&lt;li&gt;控制（Control）：能不能修改、中止、推翻、恢复？他引用了 Cursor Composer 和 GitHub Copilot Edits 的全局、按文件、按代码块三级接受，同时提醒：下游影响撤不回来时，别拿「撤销」当安慰。&lt;/li&gt;
+&lt;li&gt;理由（Rationale）：用户能不能记下自己为什么接受、修改或拒绝？这是人的理由，不是模型的；只有问责需要时才强制填写。例子是 Epic 的结构化推翻理由，教训是警报疲劳——Wong 等人 2021 年的外部验证中，Epic 的脓毒症模型对 18% 的住院病人发出警报，其中约 88% 是误报。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;时效性贯穿五个问题。一份看起来很完整的诊断，如果依据的遥测数据 14 天没更新，五个问题会一起失守。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/5-editable-assumption-made-visible.jpg" alt="一条 AI 货运推荐，把地点假设显示为可编辑标签" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;把风险最大的推断亮出来，并允许修改。图：Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;支持力度要和风险匹配&lt;/h3&gt;
+&lt;p&gt;不是每条推荐都需要五件套。Yocco 按五个维度打分：后果、可逆性、波及面、不确定性、问责。可撤回的草稿几乎什么都不用加；一笔 25 万美元的价格例外，五项全上，再加一道刻意的确认。做设计评审时，他建议用「信任分诊」（Trust Triage）：一次只加一层支持，问它有没有改变用户注意到的东西、做出的决定、或者出错后能否挽回。没改变，就删掉。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/9-support-friction-scale-risk.jpg" alt="示意图：决策支持和摩擦随风险上升" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;按后果和可逆性调节支持与摩擦。图：Victor Yocco / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;和之前内容的关系&lt;/h3&gt;
+&lt;p&gt;这篇接着 Yocco 11 月 12 日那套「该不该做这个 AI 功能」的四问审计往下走：功能做出来以后，人能不能为它的输出负责？影响和控制两问，对得上 12 月 20 日介绍的 Apple HIG 生成式 AI 指南（不可逆操作要确认，编辑/撤销放在输出旁边），也对得上欧盟《数字公平法》（Digital Fairness Act）第 26 条的确认模式。同一天挂出的一篇 CHI 2027 论文（Eerlings 等，arXiv 2612.37433；53 名参与者，模拟信贷决策）提供了置信度表演之外的一个实证选项：告诉用户「相似的模型在这个案例上是否意见一致」，会让人不那么盲从单一模型，更关注模型之间是否一致。不过准确率没有明显变化，工作负荷还上去了。&lt;/p&gt;
+
+&lt;p&gt;要注意，这篇文章是一个框架，案例多是虚构的合成场景，不是研究。Yocco 自己也说了它会怎么失效：细节太多会压垮非专家，可编辑的假设会让人误以为模型很精确，强制填写的理由栏最后会塞满套话。11 月 22 日那篇 Microsoft Research 研究也提醒过：审查界面加得再多，准确率不一定跟着涨。&lt;/p&gt;
+
+&lt;p&gt;可以马上做的练习：挑产品里一条 AI 推荐，按五个风险维度打分，再看当前界面回答了来源、假设、影响、控制、理由中的哪几个。多数团队会发现，一个高风险决定需要影响预览的地方，他们放的只是一个徽章。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"&gt;https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2612.37433"&gt;https://arxiv.org/abs/2612.37433&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">07db2f7f-8d85-5762-8ac7-287bcc093ccb</guid>
+      <pubDate>Wed, 23 Dec 2026 12:13:04 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link>
+      <enclosure url="https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎨 Test 200% Text Before Engineers Do: A Figma Variables Recipe for Font-Scaling Checks, and Where It Diverges From Real OS Scaling / 在工程师之前先测 200% 字号：用 Figma 变量做字体缩放检查，以及它和真实系统缩放的差距</title>
+      <description>&lt;p&gt;On December 19 this feed covered &lt;code&gt;&amp;lt;meta name="text-scale"&amp;gt;&lt;/code&gt;, the Chrome/Edge opt-in that finally lets a page's &lt;code&gt;rem&lt;/code&gt; follow the operating system's text size. The obvious follow-up question for designers: if pages will start honoring large text, when do we find out our layouts break? Ruben Ferreira Duarte, a Lisbon-based designer, answered that in a Smashing Magazine article (March 24, 2026) that is worth revisiting now: test it in Figma, with variables, as a routine step rather than an audit.&lt;/p&gt;
+
+&lt;h3&gt;Why bother&lt;/h3&gt;
+&lt;p&gt;Duarte cites Appt data (February 2026) that &lt;strong&gt;26% of Android and iOS users&lt;/strong&gt; raise their default font size. Note that this is lower than the ~37% Android / 34% iOS figure quoted in the CSSWG text-scale explainer, which also attributes its numbers to Appt; different snapshots or definitions, but either way it's a quarter to a third of mobile users. WCAG 1.4.4 Resize Text (AA) requires text to scale to 200% "without loss of content or functionality." Duarte's point is that devices already provide the control, so in-page "A+" buttons are redundant; the design work is making the layout survive the OS setting.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/02-chart.png" alt="Chart of mobile font size settings showing 26% of users use a larger than default size" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Appt data cited by Duarte: about a quarter of mobile users choose larger text. Image: Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;The recipe&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Design screens normally, with auto layout on everything. Without it, the test just shows overlapping boxes.&lt;/li&gt;
+&lt;li&gt;Put every text element on a text style. Orphan text won't scale.&lt;/li&gt;
+&lt;li&gt;Create number variables for at least font-size and line-height of each style. These are the 100% values.&lt;/li&gt;
+&lt;li&gt;Bind those variables to the text styles.&lt;/li&gt;
+&lt;li&gt;Create scaled sets by multiplying the base: 16px x 1.2 = 19.2px for 120%. Rounding is optional since the test is approximate. Set this up the way you'd set up light and dark themes.&lt;/li&gt;
+&lt;li&gt;Duplicate the screens and apply 120%, 140%, 160%, 180% and 200%. At minimum always run 100% and 200%.&lt;/li&gt;
+&lt;li&gt;Compare. Look for text that can't be read or controls that can't be activated (real failures), overflow (check auto layout first), hierarchy that collapses, and things that can only be fixed in code.&lt;/li&gt;
+&lt;li&gt;Fix what Figma can fix, document the rest for developers, and repeat throughout the project.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/14-apply-different-scales.png" alt="The same mobile screen duplicated at several text scale levels in Figma" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;One screen at several scale levels, each bound to a different variable set. Image: Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;Duarte also flags a judgment call that checklists skip: text that is already large (display headings) may not need to grow at all. The test should catch broken tasks, not enforce uniform growth.&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/15-critical-points.png" alt="Annotated screens marking problem areas that appear at larger text sizes" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Marking the critical points that break at higher scales before fixing them. Image: Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;Where the simulation diverges from reality&lt;/h3&gt;
+&lt;p&gt;A few observations of mine, combining this with the text-scale coverage:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Linear vs non-linear.&lt;/strong&gt; Duarte's method multiplies every size by the same factor. Android 14 and later use non-linear font scaling, so larger text grows proportionally less, and Josh Tumath's CSS Day guidance for text-scale was that headings should scale slower. A linear 200% will over-punish big headings and may push teams to shrink display type unnecessarily. Consider a second set where sizes above roughly 24px grow less.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;200% isn't the ceiling on iOS.&lt;/strong&gt; Dynamic Type's accessibility sizes go well past double for body text. Treat 200% as the WCAG floor, not the worst case for native iOS apps.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Spacing stays put, which is mostly right.&lt;/strong&gt; Scaling only font-size and line-height matches how OS scaling works on the web with text-scale: rem-based spacing would grow too, px spacing wouldn't. Decide which your tokens use, or Figma and production will disagree.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zoom is a different test.&lt;/strong&gt; Page zoom reflows everything; text scaling only grows type. WCAG 1.4.10 Reflow at 320 CSS px is its own check.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Why now&lt;/h3&gt;
+&lt;p&gt;Until this year, many web layouts never saw OS text size at all: browsers ignored it or zoomed the whole page. With text-scale shipping in Chromium (Safari still silent, Firefox bug 1976522 open), teams that opt in will expose their layouts to real 200% type for the first time. Native apps already live with Dynamic Type and Android font scale. A Figma-side check catches truncated buttons and clipped cards while they're still cheap to fix.&lt;/p&gt;
+
+&lt;p&gt;Takeaway: add a 200% frame to your design-review template for every new screen, and if your design system exposes type as tokens, ship the scaled variable sets as part of the library so nobody has to build them per file. Duarte has a public Figma Community file showing the setup.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Sources: &lt;a href="https://www.smashingmagazine.com/2026/03/testing-font-scaling-accessibility-figma-variables/"&gt;Ruben Ferreira Duarte, Smashing Magazine, Mar 24, 2026&lt;/a&gt;; &lt;a href="https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"&gt;W3C, Understanding SC 1.4.4 Resize Text&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;em&gt;中文版&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;12 月 19 日这里写过 &lt;code&gt;&amp;lt;meta name="text-scale"&amp;gt;&lt;/code&gt;：Chrome 和 Edge 提供的一个可选开关，打开后页面的 &lt;code&gt;rem&lt;/code&gt; 终于会跟着系统字号走。设计师接下来自然会问：页面真开始尊重大字号了，我们什么时候才发现布局会崩？里斯本设计师 Ruben Ferreira Duarte 今年 3 月 24 日在 Smashing Magazine 发过一篇文章，现在回头看正合适。他的答案是：在 Figma 里用变量测，而且当成日常步骤，不当成审计。&lt;/p&gt;
+
+&lt;h3&gt;为什么要测&lt;/h3&gt;
+&lt;p&gt;Duarte 引用 Appt 2026 年 2 月的数据：&lt;strong&gt;26% 的 Android 和 iOS 用户&lt;/strong&gt;调大了默认字号。这比 CSSWG text-scale 说明文档里的数字（Android 约 37%、iOS 34%，同样标注来自 Appt）要低，可能是快照时间或口径不同，但无论哪个，都是四分之一到三分之一的移动用户。WCAG 1.4.4 调整文本大小（Resize Text，AA 级）要求文字放大到 200% 时「不丢失内容或功能」。Duarte 的看法是，设备本身已经提供了这个设置，页面里再放「A+」按钮是多余的；设计要做的，是让布局扛得住系统设置。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/02-chart.png" alt="移动端字号设置分布图，26% 用户使用大于默认的字号" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;Duarte 引用的 Appt 数据：约四分之一移动用户选择了更大的字号。图：Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;具体做法&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;正常设计界面，所有元素都上自动布局（auto layout）。不加的话，测出来只会是一堆重叠的框。&lt;/li&gt;
+&lt;li&gt;每个文字元素都套上文字样式（text style）。没挂样式的文字不会跟着缩放。&lt;/li&gt;
+&lt;li&gt;为每个样式至少建立字号和行高两个数字变量，作为 100% 的基准值。&lt;/li&gt;
+&lt;li&gt;把这些变量绑定到文字样式上。&lt;/li&gt;
+&lt;li&gt;按倍数建立缩放后的变量组：16px × 1.2 = 19.2px 就是 120%。测试本身是近似的，取不取整都行。组织方式和浅色/深色主题一样。&lt;/li&gt;
+&lt;li&gt;复制界面，分别套用 120%、140%、160%、180%、200%。最少也要跑 100% 和 200%。&lt;/li&gt;
+&lt;li&gt;对比检查：读不了的文字、点不到的控件（真问题）；溢出（先查自动布局）；层级是否塌掉；哪些只能在代码里修。&lt;/li&gt;
+&lt;li&gt;Figma 里能修的先修，剩下的写清楚交给开发，整个项目周期里反复做。&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/14-apply-different-scales.png" alt="同一个移动端界面在 Figma 中按多个字号比例复制" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;同一界面的多个缩放版本，各自绑定不同的变量组。图：Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;Duarte 还点出一个检查清单常常跳过的判断：本来就很大的文字（比如展示型标题）未必需要再放大。测试要抓的是任务能不能完成，不是让所有字一起长。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/15-critical-points.png" alt="标注了大字号下出问题区域的界面" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;先标出放大后会坏的关键点，再动手修。图：Ruben Ferreira Duarte / Smashing Magazine&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;模拟和现实的差距&lt;/h3&gt;
+&lt;p&gt;下面几条是我结合 text-scale 那篇做的补充：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;线性和非线性。Duarte 的方法把所有字号乘同一个倍数。Android 14 起用的是非线性字体缩放（non-linear font scaling），大字放大得少；Josh Tumath 在 CSS Day 讲 text-scale 时也建议标题放大得慢一些。线性 200% 会过度惩罚大标题，团队可能因此白白把展示字号改小。可以再建一组，让 24px 以上的字号放大幅度小一点。&lt;/li&gt;
+&lt;li&gt;iOS 上 200% 不是上限。Dynamic Type 的辅助功能字号，正文能放到远超两倍。对原生 iOS 应用来说，200% 是 WCAG 的底线，不是最坏情况。&lt;/li&gt;
+&lt;li&gt;间距不动，大体是对的。只缩放字号和行高，和网页上 text-scale 的行为一致：用 rem 的间距会跟着变大，用 px 的不会。先确定你的 token 用的是哪种，不然 Figma 和线上会对不上。&lt;/li&gt;
+&lt;li&gt;缩放页面是另一回事。页面缩放会让所有东西重排，文字缩放只放大文字。WCAG 1.4.10 重排（Reflow，320 CSS px）要单独测。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;为什么是现在&lt;/h3&gt;
+&lt;p&gt;直到今年，很多网页布局压根没碰到过系统字号：浏览器要么忽略，要么整页缩放。text-scale 在 Chromium 上线后（Safari 还没表态，Firefox 的 bug 1976522 仍未关闭），选择开启的团队会第一次让布局直面真实的 200% 字号。原生应用早就在和 Dynamic Type、Android 字体缩放打交道了。在 Figma 这一侧先查一遍，按钮被截断、卡片被裁掉这类问题，修起来还很便宜。&lt;/p&gt;
+
+&lt;p&gt;建议：在设计评审模板里给每个新界面加一个 200% 画框；如果设计系统已经把字体做成 token，就把缩放后的变量组直接放进组件库，省得每个文件各建一遍。Duarte 在 Figma Community 公开了一份示范文件，可以直接拿来参考。&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.smashingmagazine.com/2026/03/testing-font-scaling-accessibility-figma-variables/"&gt;https://www.smashingmagazine.com/2026/03/testing-font-scaling-accessibility-figma-variables/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"&gt;https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">bb4bca4c-7edc-5686-a883-56ce29665bc3</guid>
+      <pubDate>Wed, 23 Dec 2026 12:13:53 +0000</pubDate>
+      <category>product-design</category>
+      <link>https://www.smashingmagazine.com/2026/03/testing-font-scaling-accessibility-figma-variables/</link>
+      <enclosure url="https://files.smashing.media/articles/testing-font-scaling-accessibility-figma-variables/testing-font-scaling-accessibility-figma-variables.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 塔科马海峡大桥不是被「共振」震塌的，连教科书里那段经典录像都快放了 50%</title>
+      <description>&lt;p&gt;几乎每本物理教科书讲到共振，都会放同一段黑白录像：1940 年 11 月 7 日，美国华盛顿州的塔科马海峡大桥（Tacoma Narrows Bridge）像一条缎带似的扭来扭去，最后中跨桥面整段坠入普吉特湾。解说词也大同小异：风的节拍恰好撞上大桥的固有频率，于是越摆越大。可这个故事有两处不对。桥不是被共振弄塌的。你看过的那段录像，播放速度也不对。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://aip.brightspotcdn.com/PTO.v68.i11.64_1.f1.jpg" alt="1940 年塔科马海峡大桥扭转振动与垮塌的历史照片" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;1940 年 11 月 7 日的塔科马海峡大桥。图源：Olson, Wolf &amp;amp; Hook, Physics Today 2015&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;先说桥本身。它 1940 年 7 月 1 日才通车，主跨 2,800 英尺（约 853 米），是当时世界第三长的悬索桥。设计师莱昂·莫伊塞夫（Leon Moisseiff）把州政府方案里 25 英尺深的加劲桁架，换成了只有 8 英尺深的实腹板梁，桥面两车道、宽 39 英尺。又轻又窄又薄，施工时就会随风上下起伏，工人给它起了个外号叫「舞动的格蒂」（Galloping Gertie）。&lt;/p&gt;
+
+&lt;p&gt;出事那天风并不算大，约 40 英里/小时（64 km/h）。华盛顿州交通部（WSDOT）整理的时间线是这样的：早上 9:30 前后测得 42 mph，桥面还只是上下起伏；10:03 突然转成绕中线的扭转，桥面一侧翘起，倾角最大到 45 度；11:02，一段约 600 英尺长的桥面坠落，11:10 中跨基本全塌。唯一的遇难者是一只叫 Tubby 的可卡犬。《塔科马新闻论坛报》编辑伦纳德·科茨沃斯（Leonard Coatsworth）把车扔在桥上逃命，女儿的狗还在后座。在场的法夸尔森教授（F. B. Farquharson）冒险去救，被吓坏的狗咬了一口手指，只好退回桥塔。&lt;/p&gt;
+
+&lt;h3&gt;为什么不是共振&lt;/h3&gt;
+
+&lt;p&gt;教科书说的共振，是外力按固定频率推结构，恰好等于结构的固有频率，振幅因此暴涨。被点名的「外力」通常是卡门涡街（Kármán vortex street）：气流绕过钝体，在背后左右交替甩出漩涡，形成周期性侧向力。1991 年，K. Y. Billah 和 Robert Scanlan 两位工程师在《美国物理学杂志》（American Journal of Physics）发了一篇专挑本科教材错误的论文：当天涡脱落的频率约 1 Hz，而致命的扭转只有约 0.2 Hz（法夸尔森秒表实测每分钟 12 次），差了好几倍，根本对不上。&lt;/p&gt;
+
+&lt;p&gt;真正的凶手叫&lt;strong&gt;气动弹性颤振&lt;/strong&gt;（aeroelastic flutter）。区别在于：共振需要一个外部节拍器，颤振是自激的。桥面一扭，就改变了气流在上下表面的分离方式，气流反过来顺着扭转方向再推一把，相当于阻尼变成了负数（negative damping），每摆一次能量就多攒一点。Billah 和 Scanlan 的模型里，这种放大随风速单调增长，没有共振那种「只在某个频率附近发作」的尖峰。2003 年 Feldman 在《物理教师》（The Physics Teacher）上说得更干脆：扭转振幅随风速的变化「没有共振行为」。美国物理教师协会（AAPT）发行的教学 DVD 指南也明写，这次垮塌「不是共振的例子」。&lt;/p&gt;
+
+&lt;p&gt;不过也别矫枉过正。首尔大学 Haecheon Choi 团队 2022 年在《流体力学杂志》（Journal of Fluid Mechanics）上用三维直接数值模拟复现了当天的两个阶段：清晨那种 0.60–0.63 Hz 的上下起伏，确实来自和涡脱落的频率锁定（lock-in），说它是共振也行；但 10 点之后的扭转是颤振，振幅随时间指数增长，频率和波长都对得上 1940 年的记录。共振解释了前戏，没解释致命的那一下。&lt;/p&gt;
+
+&lt;h3&gt;快放了一半的录像&lt;/h3&gt;
+
+&lt;p&gt;第二个问题更隐蔽。2015 年 11 月，Donald Olson、Steven Wolf 和 Joseph Hook 在《今日物理》（Physics Today）上拿法夸尔森 1949 年的秒表数据做对照：扭转周期 5 秒，每分钟 12 次。而流传最广的录像里，一个周期只有 100 帧，按每秒 30 帧算是 3⅓ 秒、每分钟 18 次，&lt;strong&gt;快了整整 50%&lt;/strong&gt;。原因是当年的 16 毫米摄影机大约每秒 16 帧，后来转制录像带和 DVD 时，技术人员默认它是每秒 24 帧。几十年来，课堂上的「格蒂」都比真实的她扭得急。&lt;/p&gt;
+
+&lt;p&gt;那么错误为什么这么顽强？Billah 和 Scanlan 当年就翻出 Halliday 与 Resnick 1960 年代教材里「风与结构固有频率共振」的说法。三十多年后，Choi 团队的论文照样能从流体力学教材里引出「涡脱落引起了与桥梁固有扭转振动的共振」这样的句子，还顺手点名了 Serway &amp;amp; Jewett 2018 年版。共振版好讲、好记，还配了一段看起来天衣无缝的录像，只可惜那段录像本身也是快进的。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://physicstoday.aip.org/article/68/11/64/414979"&gt;https://physicstoday.aip.org/article/68/11/64/414979&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://wsdot.wa.gov/tnbhistory/collapse.htm"&gt;https://wsdot.wa.gov/tnbhistory/collapse.htm&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1017/jfm.2022.748"&gt;https://doi.org/10.1017/jfm.2022.748&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"&gt;https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"&gt;https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">d812e42b-eb05-5346-8956-4e834648675f</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:26 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://physicstoday.aip.org/article/68/11/64/414979</link>
+      <enclosure url="https://aip.brightspotcdn.com/PTO.v68.i11.64_1.f1.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 蔡加尼克效应：「没做完的事记得更牢」被引用了近百年，一项元分析算出来的比值是 0.99</title>
+      <description>&lt;p&gt;「没做完的事比做完的事记得更牢」——这条叫蔡加尼克效应（Zeigarnik effect）的心理学规律，被写进了无数本畅销书、产品设计课和电视编剧手册：连续剧为什么停在悬念上，待办清单为什么让人睡不着，都拿它来解释。2025 年 7 月，伯尔尼大学的 Romain Ghibellini 和 Beat Meier 把近一百年来的相关实验汇总了一遍，结论很不客气：这个记忆优势基本不存在。&lt;/p&gt;
+
+&lt;h3&gt;一个服务员的故事&lt;/h3&gt;
+
+&lt;p&gt;故事要从 1920 年代的柏林讲起。格式塔心理学家库尔特·勒温（Kurt Lewin）和学生在餐馆吃饭，注意到服务员不用纸笔就能记住一桌人点的菜；等账结清后再问，他却什么也想不起来了。这个段子后来版本不一，有人说服务员记的是每人点的菜，有人说是账单总额。勒温的学生、出生于立陶宛的布鲁玛·蔡加尼克（Bluma Zeigarnik）据此设计了实验：给受试者一串小任务，故意打断其中一半，事后让他们回忆做过哪些。1927 年她在《心理学研究》（Psychologische Forschung）上报告，被打断的任务被回忆得更多。&lt;/p&gt;
+
+&lt;p&gt;勒温的解释很漂亮：形成一个意图，就会在心里建立一种「准需要」（quasi-need）的张力，意图完成才释放；被打断的任务张力还在，于是更容易被想起，也更想回去做完。同一个实验室的玛丽亚·奥夫相基娜（Maria Ovsiankina）1928 年研究的正是后半句：被打断的人，有机会时会不会自发回去把任务做完。这就是名气小得多的奥夫相基娜效应（Ovsiankina effect）。&lt;/p&gt;
+
+&lt;h3&gt;九十多年后的总账&lt;/h3&gt;
+
+&lt;p&gt;Ghibellini 和 Meier 2023 年 9 月检索了 PsycInfo 与 PSYINDEX，去重后 1,349 篇文献，筛出 124 篇做全文审读，最后只保留沿用原始「打断任务范式」的研究。结果发表在《人文与社会科学通讯》（Humanities and Social Sciences Communications）第 12 卷第 962 号。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1057%2Fs41599-025-05000-w/MediaObjects/41599_2025_5000_Fig4_HTML.png" alt="柱状图：蔡加尼克 1927 年原始比值 1.61，元分析合并比值 0.99" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;被打断任务与完成任务的平均回忆数之比：蔡加尼克 1927 年原始数据为 1.61，元分析合并后（含/不含原始研究）均为 0.99。图源：Ghibellini &amp;amp; Meier 2025, Fig. 4（CC BY）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;最常用的指标是「被打断任务平均回忆数 ÷ 完成任务平均回忆数」。按这个算，蔡加尼克自己 1927 年的数据是 1.61；可把 38 篇研究加权合并，结果是 &lt;strong&gt;0.99&lt;/strong&gt;，去掉她的原始研究还是 0.99。换个指标，被打断任务只占全部回忆内容的 49.16%（13 篇），比一半还少一点。能算效应量的 8 篇，合并 d&lt;sub&gt;z&lt;/sub&gt; = 0.15，是个小效应。作者还指出，蔡加尼克当年用的是「先算每个人的比值再求平均」，这种算法极易被个别极端值拉高，用它合并 7 篇也才 1.13。&lt;/p&gt;
+
+&lt;p&gt;反倒是被冷落的奥夫相基娜效应站得住：21 篇研究合并下来，被打断的任务有 67.00% 会被自发重新拾起，明显高于 50% 的随机水平；去掉原始研究也还有 66.79%。换句话说，人确实想把没做完的事做完，但未必记得更清楚。&lt;/p&gt;
+
+&lt;h3&gt;为什么当年做得出来？&lt;/h3&gt;
+
+&lt;p&gt;作者给了一个有意思的推测。他们把实验情境分成三类：中性、强调成绩的「成就」情境、刻意营造轻松的情境。比值分别是 0.96、0.88 和 1.07，只有轻松情境下才勉强有一点效应。再看 1920 年代：受试者大多是名校学生，实验者是教授，引文里有人回忆当年的说法——「教授不是人，是神」。在那种权威感和投入度之下，被打断也许真的让人耿耿于怀。如今实验室没那么神圣，人们又被手机通知和多任务切得七零八落，很难再投入到让一个小任务「悬」在心里的程度。&lt;/p&gt;
+
+&lt;p&gt;其实复现失败早有先例：Van Bergen 1968 年仔细重做原始实验，就没找到显著差异；滑铁卢大学的 Colin MacLeod 2020 年在《记忆与认知》（Memory &amp;amp; Cognition）上回顾这段历史，评价也很冷淡，认为这个效应往好了说依赖个体差异，往坏了说根本无法重复。下次再有人用蔡加尼克效应解释「为什么追剧停不下来」，可以纠正一下：让你点下一集的，更像是奥夫相基娜。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41599-025-05000-w"&gt;https://www.nature.com/articles/s41599-025-05000-w&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Zeigarnik_effect"&gt;https://en.wikipedia.org/wiki/Zeigarnik_effect&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/zeigarnik2020.pdf"&gt;https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/zeigarnik2020.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">ef62ca5d-ca00-5ad7-8dbe-3e98e208324c</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:26 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://www.nature.com/articles/s41599-025-05000-w</link>
+      <enclosure url="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1057%2Fs41599-025-05000-w/MediaObjects/41599_2025_5000_Fig4_HTML.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 庞贝一处停工两千年的工地，坐实了罗马混凝土会「自愈」的秘密：生石灰直接干拌，和维特鲁威写的不一样</title>
+      <description>&lt;p&gt;罗马万神殿 128 年落成，穹顶至今仍是世界上最大的无钢筋混凝土穹顶。现代钢筋混凝土建筑往往几十年就要大修，罗马人的混凝土却扛了两千年。答案的一大块拼图，最近在庞贝城一处「施工到一半」的工地里找到了：工人当时正在用一种和罗马建筑权威维特鲁威（Vitruvius）书里写的不一样的方法搅拌灰浆。&lt;/p&gt;
+
+&lt;h3&gt;被当成「没搅匀」的白点&lt;/h3&gt;
+
+&lt;p&gt;如果你把一块罗马混凝土切开，会看到很多毫米级的白色小颗粒，成分是各种形态的碳酸钙，学界叫石灰碎屑（lime clasts）。很长时间里，大家把它们当成工艺粗糙的证据：要么没搅匀，要么原料不好。罗马混凝土耐久的功劳，则主要记在火山灰头上，尤其是那不勒斯湾波佐利一带出产的火山灰。&lt;/p&gt;
+
+&lt;p&gt;MIT 的 Admir Masic 不这么看。2023 年 1 月，他和 Linda Seymour 等人在《科学进展》（Science Advances）上发表论文，分析了意大利普里韦尔诺（古称 Privernum）城墙的样品，提出罗马人用的是&lt;strong&gt;热拌法&lt;/strong&gt;（hot mixing）：把生石灰（氧化钙）直接和火山灰干混，再加水。生石灰遇水剧烈放热，局部高温让一部分石灰来不及均匀反应，就留下了这些脆性的纳米颗粒结构碎屑。它们不是缺陷，是钙的储备库：混凝土一旦开裂，水渗进来，碎屑溶解出的钙会重新结晶成碳酸钙，把裂缝填上。团队按古今配方做了热拌混凝土样块，故意压裂再通水，两周内裂缝自行愈合、水流不过去了；不加生石灰的对照组始终没愈合。&lt;/p&gt;
+
+&lt;p&gt;问题是，这和维特鲁威对不上。他在公元前 1 世纪的《建筑十书》（De architectura）里写得明白：先把石灰加水调成膏，再拌入其他材料，也就是先「消化」成熟石灰。而且一段城墙的样品，也很难说明这是普遍做法。&lt;/p&gt;
+
+&lt;h3&gt;停在公元 79 年的工地&lt;/h3&gt;
+
+&lt;p&gt;庞贝考古公园 2024 年 3 月 25 日公布了第九区第 10 街区（Regio IX, Insula 10）的发掘成果，地点是一座带面包房的宅院，屋主据考为 Rustius Verus。维苏威火山爆发时，这里正在装修：地上有铅锤、拌灰浆用的铁锄、码好的瓦片和凝灰岩砖，门边堆着石灰和建材，墙上还有木炭写的罗马数字，像是工地记数；神龛（lararium）所在的房间里，几只旧双耳陶罐被改作消化石灰的容器。园长 Gabriel Zuchtriegel 当时就推测，工人用生石灰砌墙，可能是为了赶工，因为公元 62 年大地震之后，庞贝很可能还在不断经历余震和修补。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://news.mit.edu/sites/default/files/download/202512/MIT_Roman-Concrete-01-press.jpg" alt="庞贝新发掘工地的墙体，叠加了成分分析图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;庞贝第九区新发掘工地的墙体，叠加了元素成分分析。图源：MIT News / Archaeological Park of Pompeii&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;Masic 团队 2024 年到现场取样，2025 年 12 月 9 日在《自然·通讯》（Nature Communications）发表论文，第一作者是 Ellie Vaserman 和 James Weaver，另有 Kristin Bergmann、Claire Hayhow 和六位意大利合作者。他们取了几类样品：还没加水的干料堆、正在砌的墙、已完工的扶壁和结构墙，以及旧墙上的修补灰浆。最关键的发现是，干料堆里混着完整的生石灰碎块，也就是说，生石灰是在加水之前就和其他料预先干混好的，正是热拌的第一步。Bergmann 用稳定同位素追踪碳化反应的过程，能把热拌石灰和维特鲁威式的熟石灰区分开来。墙体里还有和 2023 年那篇论文一样的石灰碎屑；火山灰里的浮石颗粒也在漫长岁月里与孔隙溶液反应，长出新的矿物，进一步加固了结构。&lt;/p&gt;
+
+&lt;p&gt;面对这位古代权威，Masic 说自己很尊重维特鲁威，要说他写得不准确「挺难开口的」。他给维特鲁威留了余地：书里其实也提到拌和时的「潜热」，可能是后人读偏了；论文也指出，维特鲁威记录的或许只是共和国晚期的做法，不一定代表一百多年后的公元 79 年。现场那几只用来消化石灰的陶罐也说明工地上并不缺熟石灰，我的猜测是两种做法各有用途，并非非此即彼。没参与研究的奥胡斯大学考古学家 Tom Brughmans 称这是「考古学家的梦想」。&lt;/p&gt;
+
+&lt;p&gt;这位 MIT 教授还创办了一家叫 DMAT 的公司，想把这套自愈机制用到现代水泥里。他的说法是，不打算原样照搬罗马混凝土，只想从这本「知识之书」里翻译几句话，用到今天的工地上。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209"&gt;https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.nature.com/articles/s41467-025-66634-7"&gt;https://www.nature.com/articles/s41467-025-66634-7&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"&gt;https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://pompeiisites.org/en/comunicati/pompeii-from-the-excavations-in-region-ix-new-light-is-shed-on-roman-construction-techiniques/"&gt;https://pompeiisites.org/en/comunicati/pompeii-from-the-excavations-in-region-ix-new-light-is-shed-on-roman-construction-techiniques/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.scientificamerican.com/article/pompeii-house-frozen-mid-renovation-reveals-secrets-of-roman-cement/"&gt;https://www.scientificamerican.com/article/pompeii-house-frozen-mid-renovation-reveals-secrets-of-roman-cement/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">714af9e2-754e-5c67-b17e-68dd6abffdee</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:26 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209</link>
+      <enclosure url="https://news.mit.edu/sites/default/files/download/202512/MIT_Roman-Concrete-01-press.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 星期四还是星期五？皮特凯恩岛的日历错了一天，邦蒂号叛变首领的长子连名字都跟着改了两次</title>
+      <description>&lt;p&gt;1814 年 9 月，两艘英国军舰意外靠上了南太平洋的皮特凯恩岛（Pitcairn Island）。岛上的人正在虔诚地守安息日，他们以为那天是 9 月 18 日星期日。英国舰长告诉他们：不，今天是 17 日，星期六。这座岛上的日历，已经错了整整一天。&lt;/p&gt;
+
+&lt;p&gt;更离奇的是，这笔糊涂账还连带了一个人的名字。邦蒂号（HMS Bounty）叛变首领弗莱彻·克里斯蒂安（Fletcher Christian）的长子，史书上大多叫他 Thursday October Christian（星期四·十月·克里斯蒂安），可有好几位目击者坚称，他叫 Friday（星期五）。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Thursday_%28Friday%29_Fletcher_October_Christian.jpg/330px-Thursday_%28Friday%29_Fletcher_October_Christian.jpg" alt="1814 年 Shillibeer 中尉所绘 Thursday October Christian 素描" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;John Shillibeer 中尉 1814 年的素描，原题「Friday Fletcher October Christian」，这是他唯一传世的画像。图源：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;一座地图上找不到的岛&lt;/h3&gt;
+
+&lt;p&gt;1789 年 4 月 28 日，克里斯蒂安在汤加附近夺了船，把舰长布莱（William Bligh）和 18 名船员赶上一条小艇。为了躲避英国海军的追捕，叛变者需要一座没人找得到的岛。皮特凯恩正合适：1767 年英国人卡特雷特（Philip Carteret）发现它时，把经度记错了约 3 度，海图上的位置比实际偏西了 300 多公里。1790 年 1 月，九名叛变者带着一批波利尼西亚男女登岛，23 日烧掉了邦蒂号，断了自己的退路。&lt;/p&gt;
+
+&lt;p&gt;同年 10 月，克里斯蒂安的长子出生，母亲是塔希提人 Mauatua，他是第一个在岛上出生的孩子。据说克里斯蒂安不想给儿子起任何「让我想起英格兰」的名字，干脆用出生那天的星期和月份命名。岛上的头十年是一场惨剧：1793 年，波利尼西亚男子杀死了大部分英国人，克里斯蒂安也在其中；随后叛变者的妻子们又为丈夫复仇。到 1800 年，成年男子只剩下约翰·亚当斯（John Adams）一个人。&lt;/p&gt;
+
+&lt;h3&gt;星期四，还是星期五？&lt;/h3&gt;
+
+&lt;p&gt;1808 年 2 月，美国捕海豹船 Topaz 号的船长梅休·福尔杰（Mayhew Folger）意外撞见了这个小社区，Thursday 那年 18 岁。到 1814 年英舰 Briton 号和 Tagus 号来访，事情开始乱套：两位舰长 Thomas Staines 和 Philip Pipon 记下的都是 Thursday，Briton 号上的 Shillibeer 中尉却听叛变者 McCoy 的儿子这样介绍：「他儿子就在船上过来了，叫 Friday Fletcher October Christian。」首批登岛女性中唯一辗转回到塔希提的 Jenny 在 1819 年《悉尼公报》（Sydney Gazette）的访谈里，也管他叫 Friday。&lt;/p&gt;
+
+&lt;p&gt;Pipon 的航行记录给出了线索：亚当斯把日子搞错了，并说自己是「被 Topaz 号的美国船长误导的」。山姆休斯顿州立大学的 Donald Albert 2020 年在《雅典人文与艺术学刊》（Athens Journal of Humanities &amp;amp; Arts）上专门考证了这桩悬案。关键在于：1884 年华盛顿国际子午线会议之前，世界上根本没有一条公认的&lt;strong&gt;国际日期变更线&lt;/strong&gt;。英国船驶入太平洋时一律沿用本土日期，布莱和库克都没有在跨过 180 度经线时调整日历。邦蒂号当年绕合恩角失败，转而向东绕好望角、经塔斯马尼亚进入太平洋，一路向东走，日历和从美洲方向西来的船差了一天，就像《八十天环游地球》里的福格先生。当时的《评论季刊》（Quarterly Review）一语道破：从好望角来的船会觉得岛上晚了一天，从合恩角来的船会觉得早了一天。&lt;/p&gt;
+
+&lt;p&gt;Albert 的重建是：1808 年福尔杰按自己的历法替岛民「纠正」了一天，Thursday 就成了 Friday，周六也成了「周日」；1814 年英国舰长把这一天又减了回去，Friday 变回 Thursday。至于福尔杰究竟走哪条航线、怎么算错的，史料自相矛盾，Albert 也承认，除了 Pipon 的指责，没有直接证据证明是福尔杰改的。有人还给这笔账加了一层讽刺：如果邦蒂号真是向东跨过日期线而没减一天，「正确」的名字应该是 Wednesday 才对。&lt;/p&gt;
+
+&lt;p&gt;最妙的是安息日。按 Albert 的推算，1808 到 1814 年间，岛民以为自己在过星期日，其实过的是星期六。1886 年，基督复临安息日会传教士 John Tay 来岛，几乎全岛改宗，此后他们守的安息日正式改成了星期六，等于绕了一圈又回到那六年里不知情守过的日子。&lt;/p&gt;
+
+&lt;p&gt;Thursday 1831 年随族人迁往塔希提，4 月 21 日病死在帕皮提，终年 40 岁。他 1820 年出生的儿子取名 Thursday October II，岛上的登记簿里也从没出现过 Friday。可这场争论至今没有收场：Albert 发现，诺福克岛发行纪念邮票用的是 Thursday October Christian，皮特凯恩自己的邮票印的却是 Friday。&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.athensjournals.gr/humanities/2020-7-2-1-Albert.pdf"&gt;https://www.athensjournals.gr/humanities/2020-7-2-1-Albert.pdf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Thursday_October_Christian_I"&gt;https://en.wikipedia.org/wiki/Thursday_October_Christian_I&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/History_of_the_Pitcairn_Islands"&gt;https://en.wikipedia.org/wiki/History_of_the_Pitcairn_Islands&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://puc.libguides.com/PISC-pitcairn-history"&gt;https://puc.libguides.com/PISC-pitcairn-history&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">00290909-e7c7-5163-bd56-db5f40d9605b</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:26 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://www.athensjournals.gr/humanities/2020-7-2-1-Albert.pdf</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Thursday_%28Friday%29_Fletcher_October_Christian.jpg/330px-Thursday_%28Friday%29_Fletcher_October_Christian.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🎲 睡美人问题：一枚公平硬币，哲学家吵了 26 年还没定论，醒来时正面的概率到底是 1/2 还是 1/3</title>
+      <description>&lt;p&gt;一枚公平的硬币，正面朝上的概率是多少？二分之一，小学生都知道。可只要再加上「睡一觉、忘掉一次」这两个条件，这个问题就让哲学家、数学家和物理学家吵了 26 年。到 2017 年，围绕它的论文已有约一百篇、在顶级哲学期刊上占去数千页，至今没有共识。它叫睡美人问题（Sleeping Beauty problem）。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sleeping_beauty_problem.svg/500px-Sleeping_beauty_problem.svg.png" alt="睡美人问题示意图：正面唤醒一次，反面唤醒两次" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;睡美人问题的实验流程：正面只在周一唤醒，反面周一、周二各唤醒一次。图源：Wikimedia Commons&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;题目&lt;/h3&gt;
+
+&lt;p&gt;周日晚上，睡美人同意参加一个实验。研究人员让她睡着，然后抛一枚公平硬币。正面朝上，周一叫醒她一次；反面朝上，周一、周二各叫醒一次。每次醒来，她都不知道今天星期几，问完问题又被用药物送回梦乡，并且忘掉这次醒来。问题是：每次醒来时，她应该以多大的信念（credence）相信硬币是正面？&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;二分派&lt;/strong&gt;（halfers）的理由很朴素：周日睡前她就知道硬币是公平的，也知道自己一定会被叫醒。醒来这件事本身毫无新信息，信念凭什么要变？还是二分之一。&lt;/p&gt;
+
+&lt;p&gt;三分派（thirders）的理由同样朴素：把实验重复 100 次，她大约会醒来 150 次，其中只有约 50 次对应正面，所以醒来时正面的概率是三分之一。赌博也支持这个答案。数学家 Peter Winkler 举过一个例子：每次醒来都问她，愿不愿意「正面就扣 3 美元，反面就给 2 美元」。按 1/3 算，期望为正，应该接受；事实也是如此，反面时她会醒两次、赚 4 美元，正面时只醒一次、亏 3 美元。按 1/2 算的睡美人则会拒绝，白白放弃一笔划算的买卖。&lt;/p&gt;
+
+&lt;h3&gt;两边都有怪结论&lt;/h3&gt;
+
+&lt;p&gt;2000 年，哲学家 Adam Elga 在《分析》（Analysis）上发表了一篇只有五页的短文，奠定了三分派的地位。思路是对称性：假如她醒来后被告知「今天是周一」，那正反就该各一半，因为硬币完全可以等周一醒来之后才抛，一枚还没抛的公平硬币，没理由偏向任何一面；假如她被告知「硬币是反面」，那今天是周一或周二也该各一半。两条合起来，「正面-周一」「反面-周一」「反面-周二」三种情况概率相等，各占 1/3。&lt;/p&gt;
+
+&lt;p&gt;第二年，大哲学家 David Lewis 在同一份期刊上回应，坚持 1/2。但这让他背上了一个难以下咽的推论：如果醒来时正面是 1/2，那么得知「今天是周一」之后，正面概率就得升到 2/3。也就是说，对一枚可能还没抛出去的公平硬币，她要有三分之二的把握它会正面朝上。三分派也有自己的麻烦：周日的她明明知道自己周一会认为是 1/3，那为什么周日不直接相信 1/3？这违反了所谓的「反思原则」（reflection principle）。&lt;/p&gt;
+
+&lt;p&gt;Winkler 2017 年在《美国数学月刊》（American Mathematical Monthly）上梳理这场争论时，数出了好几个阵营：二分派、三分派、认为两个答案都对只是在回答不同问题的「二元派」，认为题目本身不成立的「反对派」，甚至还有一个认为答案小于 1/2 但不一定是 1/3 的「小于派」（lessers）。2020 年 PhilPapers 哲学家调查里，429 名目标受访者中选 1/3 的占 28%，选 1/2 的占 19%，&lt;strong&gt;40% 表示拿不准&lt;/strong&gt;。&lt;/p&gt;
+
+&lt;h3&gt;它为什么重要&lt;/h3&gt;
+
+&lt;p&gt;这道题的来历本身就很绕。哲学家 Arnold Zuboff 在 1980 年代中期就构思过类似版本，但没发表；Elga 则是从 Piccione 和 Rubinstein 1997 年关于「心不在焉的司机」（absent-minded driver）的博弈论论文里提炼出来的；「睡美人」这个名字由 Robert Stalnaker 起，1999 年先在 Usenet 讨论组 rec.puzzles 上炒热。&lt;/p&gt;
+
+&lt;p&gt;哲学家真正在意的，不是硬币，而是「我在哪里、我是谁」这类自我定位信念（self-locating belief）该如何更新。它直接连到人择推理：采用自我抽样假设（SSA）得出 1/2，采用自我指示假设（SIA）得出 1/3，前者又和「末日论证」（doomsday argument）纠缠在一起。Nick Bostrom 设计过极端版：反面就叫醒一百万零一次，这时三分派得说醒来时几乎可以确定是反面。量子力学也被拖了进来：Peter J. Lewis 2007 年论证多世界诠释意味着二分派；2026 年 3 月 arXiv 上还有一篇新论文（Jiaxuan Zhang）用多世界框架为二分派辩护，逐条反驳四个主要的三分派论证。&lt;/p&gt;
+
+&lt;p&gt;Winkler 自己的判断是三分派已占上风，连二分派的 Joel Pust 都承认「多数写这个问题的人认为答案是 1/3」。可一个学科的多数，从来不等于一道题的答案。你会怎么选？&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sleeping_Beauty_problem"&gt;https://en.wikipedia.org/wiki/Sleeping_Beauty_problem&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://math.dartmouth.edu/~pw/sb.pdf"&gt;https://math.dartmouth.edu/~pw/sb.pdf&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/JTekFwz3rWjsirBbr/2020-philpapers-survey-results"&gt;https://www.lesswrong.com/posts/JTekFwz3rWjsirBbr/2020-philpapers-survey-results&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://arxiv.org/abs/2603.03553"&gt;https://arxiv.org/abs/2603.03553&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">e1b3208d-84a5-5360-be68-4e5b7bc200f6</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:26 +0000</pubDate>
+      <category>random-knowledge</category>
+      <link>https://en.wikipedia.org/wiki/Sleeping_Beauty_problem</link>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sleeping_beauty_problem.svg/500px-Sleeping_beauty_problem.svg.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🧠 每天只刷 30 分钟的处方失灵了：四项预注册实验共 873 名年轻人，限时组能坚持两周的不到 5%，心理健康也没有比照常使用更好</title>
+      <description>&lt;figure&gt;&lt;img src="https://www.psychologicalscience.org/redesign/wp-content/uploads/2026/08/v39-SEPT-socialmedialimits-featured.jpg" alt="年轻人低头看手机" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;图源：Association for Psychological Science&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;2018 年，宾夕法尼亚大学的 Melissa Hunt 团队做过一个后来被反复引用的实验：让 143 名本科生把 Facebook、Snapchat、Instagram 各限制在每天 10 分钟，三周后孤独感和抑郁症状都下降了。「每天只刷半小时」从此成了很多人给自己、给孩子开的处方。&lt;/p&gt;
+
+&lt;p&gt;卡尔顿大学（Carleton University）Andrea Howard 实验室这次把它认真重做了四遍。论文《Is Limiting Social Media Use Feasible for Young Adults? A Four-Study Replication Failure of a Screen-Time-Reduction Intervention》发表在 Clinical Psychological Science（DOI 10.1177/21677026261466634，第一作者 Abigail Bradley），PsyPost 于 12 月 3 日做了报道。四项研究全部预注册，结果是：没有一种设置让心理健康比照常使用更好。&lt;/p&gt;
+
+&lt;h3&gt;四项实验怎么做的&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;研究 1-3（2022 年末，合计 644 人）&lt;/strong&gt;：30 岁以下 iPhone 用户，来自加拿大、美国和英国，基线平均每天刷近 3 小时。随机分到「照常用」或「三个最常用 App 每天合计 30 分钟、持续三周」，每周上传 Screen Time 截图并填问卷（抑郁、焦虑、孤独、自主感、情绪，研究 3 加测生活满意度）。变体包括：只跟线下认识的人互动、限制自己觉得「最伤心理健康」的三个 App、比较实名和匿名使用者，研究 1 还设了一个只做自我监测的组。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;研究 4（2024 年末到 2025 年 5 月，229 人）&lt;/strong&gt;：把门槛放宽到每天 60 分钟，加上每日截图和每日提醒，超标也不惩罚。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;真正的发现藏在依从性里。研究 1-3 中有后续数据的 346 名限时组参与者，只有约 10% 至少有一周平均低于 30 分钟，能坚持两周的不到 5%。限时组比自己第一周少刷了 12 到 29 分钟，可跟对照组比没有显著差别。研究 4 放宽到一小时、天天提醒，52.6% 的人 21 天里一天都没达标，每天都达标的只有 2 个人；第二周限时组平均每天 2 小时 52 分，对照组 3 小时 27 分，差距不显著。六项心理指标全部无差异，唯一的例外是研究 1 最后一周自我监测组的自主感略高。&lt;/p&gt;
+
+&lt;h3&gt;这到底推翻了什么&lt;/h3&gt;
+&lt;p&gt;它没有证明「少刷社交媒体没用」。约 95% 的人没做到，所以这组实验根本没法回答「真少刷了会怎样」。作者自己也承认：参与者知道自己在哪个组，前三项研究没招满，设计只够检测中等效应；样本只有 iPhone 用户，以白人女性为主。Stetson 大学的 Chris Ferguson 评论说，这项研究预注册了，比原研究更可靠，但它同样不能断言社交媒体对心理健康有没有因果作用。&lt;/p&gt;
+
+&lt;p&gt;被推翻的是另一件事：&lt;strong&gt;「给自己定个数字」本身不是干预&lt;/strong&gt;。Howard 在 APS 的采访里说得很直白：对没有特别想改变的人，单纯要求限时，不该指望带来任何改善；「我们不能只是叫人把手机放下」，这需要支持和脚手架。另一边的证据也不是空白：2023 年爱荷华州立大学 230 名学生的实验（每天自动提醒）和 2025 年 JAMA Network Open 一周减量研究都报告了改善。这些结果放在一起，差别很可能出在执行条件和谁来参加，而不在「30 分钟」这个数字。&lt;/p&gt;
+
+&lt;p&gt;这跟 11 月写过的 Edgren 习惯削弱 RCT（伯尔尼大学，N=313）是一个方向：替代、抑制、降低可得性三种策略效果差不多，外部奖励无效。行为改变的瓶颈往往不在选哪条规则，而在规则有没有被执行。它也是「经典自助结论复现失败」这条线上的又一例：一个 N=143 的漂亮结果，换成预注册、多样本之后站不住了。&lt;/p&gt;
+
+&lt;h3&gt;可以带走的&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;先问自己要解决什么：睡前刷到一点？比较带来的焦虑？还是某个具体的人或内容？Howard 建议家长也这样做，先找底下的问题，而不是先定时长。&lt;/li&gt;
+&lt;li&gt;如果确实想减，用按比例、个人化的目标（比如从 3 小时降到 2 小时半），而不是一步跳到 30 分钟。论文讨论部分也提到，渐进目标加持续支持可能更适合重度用户。&lt;/li&gt;
+&lt;li&gt;给规则配上结构：一起减的人、固定的检查时间、提前想好「超了怎么办」。光有一个数字，95% 的人会在两周内把它忘掉。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;来源：&lt;a href="https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/"&gt;PsyPost（2026-12-03）&lt;/a&gt;；&lt;a href="https://www.psychologicalscience.org/news/2026-aug-young-adults-social-media-well-being.html"&gt;APS 新闻稿（2026-08-20）&lt;/a&gt;；&lt;a href="https://doi.org/10.1177/21677026261466634"&gt;Bradley et al., Clinical Psychological Science&lt;/a&gt;；&lt;a href="https://www.npr.org/2025/12/02/nx-s1-5627156/social-media-digital-detox-depression-anxiety"&gt;NPR：JAMA Network Open 一周减量研究（2025-12）&lt;/a&gt;；&lt;a href="https://news.iastate.edu/news/2023/06/14/limiting-social-media/"&gt;爱荷华州立大学 2023 研究&lt;/a&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/"&gt;https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.psychologicalscience.org/news/2026-aug-young-adults-social-media-well-being.html"&gt;https://www.psychologicalscience.org/news/2026-aug-young-adults-social-media-well-being.html&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1177/21677026261466634"&gt;https://doi.org/10.1177/21677026261466634&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.npr.org/2025/12/02/nx-s1-5627156/social-media-digital-detox-depression-anxiety"&gt;https://www.npr.org/2025/12/02/nx-s1-5627156/social-media-digital-detox-depression-anxiety&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://news.iastate.edu/news/2023/06/14/limiting-social-media/"&gt;https://news.iastate.edu/news/2023/06/14/limiting-social-media/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5ea9f709-8dd1-556b-8ccc-8cbd1243dc84</guid>
+      <pubDate>Wed, 23 Dec 2026 12:20:30 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://www.psypost.org/does-limiting-instagram-and-tiktok-actually-improve-mental-health-new-research-tells-another-story/</link>
+      <enclosure url="https://www.psychologicalscience.org/redesign/wp-content/uploads/2026/08/v39-SEPT-socialmedialimits-featured.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🧠 正念、瑜伽、自我关怀、跑步，哪个最能提升幸福感？183 项随机试验的网络元分析：主流方法效应都在 0.4-0.5，彼此没有显著差别</title>
+      <description>&lt;p&gt;正念、感恩日记、自我关怀、瑜伽、跑步、接纳承诺疗法（Acceptance and Commitment Therapy, ACT）……想让自己过得好一点，可选的方法太多了，每一种背后都有一堆研究说「有效」。问题是，哪个更好？以前很难回答，因为大多数元分析只比较一种方法和对照组，不同方法之间很少正面交锋。&lt;/p&gt;
+
+&lt;p&gt;斯旺西大学（Swansea University）Lowri Wilkie 和 Andrew Kemp 团队在 Nature Human Behaviour（10(4):715-726，DOI 10.1038/s41562-025-02369-1）发表了一项预注册的系统综述与网络元分析（Network Meta-Analysis, NMA），把直接比较和间接比较放进同一张网，一次性给这些方法排了队。纳入 183 项随机对照试验、22,811 名没有诊断疾病的成年人，平均 38.3 岁，79% 来自西方国家，场景包括大学（39%）、职场（27%）、社区（22%）和线上（12%）。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41562-025-02369-1/MediaObjects/41562_2025_2369_Fig3_HTML.png" alt="各类幸福感干预相对无干预对照的标准化均值差森林图" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;各类干预相对无干预对照的效应量（SMD）。图源：Wilkie et al., Nature Human Behaviour（CC BY 4.0）&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;排行榜&lt;/h3&gt;
+&lt;p&gt;相对无干预对照的标准化均值差（SMD）：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;运动结合心理练习 0.73（95% CI 0.27-1.20）&lt;/li&gt;
+&lt;li&gt;瑜伽 0.49、自我关怀 0.45、正念 0.44、单纯运动 0.42、单项积极心理干预（如「三件好事」）0.41、多理论组合心理干预 0.40、ACT 0.39&lt;/li&gt;
+&lt;li&gt;多成分积极心理干预 0.31、心理教育 0.26&lt;/li&gt;
+&lt;li&gt;自然类干预 0.05（-0.38 到 0.47，不显著）&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;别急着照着第一名去做。排第一的那个节点只有 3 项试验、106 人（敬畏散步、冥想加快走、带积极心理辅导的步行小组），其中两项偏倚风险高，唯一一项直接比较只是年轻人的 10 分钟干预。更扎实的信息在中间那一大段：&lt;strong&gt;瑜伽、自我关怀、正念、运动、积极心理干预的效应都落在 0.41-0.49，彼此之间没有显著差别&lt;/strong&gt;。正念的证据最厚，65 组比较、4,610 人，置信区间只有 0.35-0.54。整个网络里唯一显著的「方法 A 胜过方法 B」，是运动加心理练习胜过自然类干预（SMD 0.69）。&lt;/p&gt;
+
+&lt;p&gt;单纯运动 0.42，和正念、积极心理干预不相上下。作者特意提醒这不等于运动可以替代心理照护，但它说明通往「感觉好一点」的路不止一条。&lt;/p&gt;
+
+&lt;h3&gt;什么因素会改变效果&lt;/h3&gt;
+&lt;p&gt;元回归里唯一显著的调节变量是时长：5-8 周的干预比 2-4 周的效果更强（β=0.35）。线上还是线下、个人还是小组、在哪个国家、参与者年龄，都不影响效果。&lt;/p&gt;
+
+&lt;p&gt;自然类干预垫底，但不该读成「去公园没用」。这个节点只有 4 项试验、123 人，内容从园艺治疗到自然摄影五花八门，而且几乎只跟对照组比过，在网络里连接很弱。作者建议以后按「是否主动培养与自然的联结」来定义这类干预，而不是按「人在不在户外」。这和此前写过的 van den Berg 自然减压研究并不冲突，只是提醒「去户外」这个标签太粗了。&lt;/p&gt;
+
+&lt;h3&gt;证据有多硬&lt;/h3&gt;
+&lt;p&gt;坦白说，不算硬。只有 7% 的试验偏倚风险低，60% 高，只有三分之一做了意向治疗分析；漏斗图不对称，Egger 检验显著，提示存在发表偏倚。大多数研究只测了干预刚结束时的效果，长期随访数据太少，没法分析；检索截止到 2023 年 3 月。好在剔除高偏倚研究、剔除小样本、加入灰色文献之后，结论都基本不变，71% 的比较被 CINEMA 评为中等确定性。&lt;/p&gt;
+
+&lt;p&gt;这个结果和这条线上反复出现的模式对得上：11 月的 Edgren 习惯削弱 RCT 发现三种策略没差别，Schulze 等人的元分析发现认知控制和各种情绪调节策略的关联都很弱。方法之间的差距，常常比「做不做、做多久」的差距小得多。&lt;/p&gt;
+
+&lt;h3&gt;可以带走的&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;不用纠结「最科学的方法」。在 0.4-0.5 这一档里，挑你最可能坚持的那个：喜欢动就运动或瑜伽，喜欢安静就正念，爱写东西就写感恩日记。&lt;/li&gt;
+&lt;li&gt;按 5-8 周来规划，而不是试一两周就下结论。&lt;/li&gt;
+&lt;li&gt;把身体活动和一个心理练习绑在一起成本很低：散步时留意让你惊叹的东西，或者走路时回想当天三件好事。证据还薄，但值得自己试一试。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;来源：&lt;a href="https://doi.org/10.1038/s41562-025-02369-1"&gt;Wilkie et al. 2026, Nature Human Behaviour&lt;/a&gt;；&lt;a href="https://cronfa.swan.ac.uk/Record/cronfa70747"&gt;斯旺西大学 Cronfa 开放全文&lt;/a&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41562-025-02369-1"&gt;https://doi.org/10.1038/s41562-025-02369-1&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://cronfa.swan.ac.uk/Record/cronfa70747"&gt;https://cronfa.swan.ac.uk/Record/cronfa70747&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">076455ff-a654-5f35-8bfd-a4aa77c14190</guid>
+      <pubDate>Wed, 23 Dec 2026 12:20:30 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://doi.org/10.1038/s41562-025-02369-1</link>
+      <enclosure url="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41562-025-02369-1/MediaObjects/41562_2025_2369_Fig3_HTML.png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>🧠 新习惯不是养成就完事：六个月追踪 254 人，近半数人的习惯在变弱，整体先升后降；高频、固定场景、做完有劲才撑得住，特质自控力不起作用</title>
+      <description>&lt;p&gt;「21 天养成一个习惯」早就被证伪了，更流行的版本是 Phillippa Lally 2010 年那项研究得出的「平均 66 天」。不管哪个数字，背后都默认习惯像爬坡：爬到顶就自动运转，从此不用再操心。&lt;/p&gt;
+
+&lt;p&gt;Lally 本人参与的一项新研究对这个默认提出了质疑。苏黎世大学的 Sebastian Bürgler、卡尔顿大学的 Marina Milyavskaya 团队与萨里大学（University of Surrey）的 Lally、Benjamin Gardner 合作，在 Personality and Social Psychology Bulletin 发表《What Makes a Habit? Investigating Potential Determinants of Habit Formation》（DOI 10.1177/01461672261440446，2026 年 4 月在线，萨里大学仓库提供开放获取的作者接受稿）。这是对一项六个月追踪数据的预注册重分析，结论是：新习惯平均先变强、再变弱，整体呈倒 U 形。&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src="https://cms.bps.org.uk/sites/default/files/2025-03/getting%20up%20early.jpg" alt="清晨起床" style="max-width:100%;height:auto;" /&gt;&lt;figcaption&gt;养成一个健康习惯通常需要两到五个月。图源：BPS Research Digest&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;研究怎么做的&lt;/h3&gt;
+&lt;p&gt;数据从 2020 年 4 月疫情刚开始时收集。封控打乱了旧习惯，健身房关了，很多人开始在家锻炼、学语言、冥想。研究者通过 Prolific 和社交媒体招募 520 人，保留报告了一个「疫情后才开始、想继续做下去」的具体行为的人，最终 254 人、1,496 次观测，平均 27.4 岁，来自英国（24%）、葡萄牙（16%）、波兰（13%）、美国（9%）等地。行为里健康类最多（152 人，如锻炼、洗手），其次是爱好（50 人，如阅读、打游戏）和自我提升（27 人，如学外语、冥想）。之后每月一次，连续六个月，用自评行为自动化指数（Self-Report Behavioral Automaticity Index, SRBAI）测习惯强度，同时测十个可能的决定因素。&lt;/p&gt;
+
+&lt;h3&gt;发现一：一半的人在退化&lt;/h3&gt;
+&lt;p&gt;至少有四次观测的 216 人可以分成两类轨迹：120 人习惯在变强（每月约 +0.14 分），96 人习惯在变弱（每月约 -0.12 分）。两组从一开始就不一样：变强组每周做得更频繁（11.1 次 vs 6.7 次）、情境更稳定（5.27 vs 4.69，7 分制），行为也更简单（复杂度 3.79 vs 4.48）。自主动机（5.18 vs 5.17）、特质自控力、觉得这件事多重要，两组几乎一模一样。作者也说明，两组的分界并不清晰（轮廓系数仅 0.006），更像一条连续谱的两端。&lt;/p&gt;
+
+&lt;p&gt;把所有人放在一起建模，拟合最好的是二次曲线：习惯强度先升后降。194 人适合二次模型，137 人适合线性，只有 47 人适合 Lally 2010 那种「快速上升后平稳」的渐近曲线。&lt;/p&gt;
+
+&lt;h3&gt;发现二：哪些月份的感受最要紧&lt;/h3&gt;
+&lt;p&gt;用个人内（within-person）多层模型看，某个月比自己平时更「来劲」，习惯就更强：做完觉得有精神（B=0.17）、自主动机更高（0.17）、做完觉得满意（0.15）、情境更固定（0.12）、频率更高，都是正向；觉得难则是负向（-0.11）。这些都在多重比较校正后依然显著。&lt;/p&gt;
+
+&lt;p&gt;两个「没用」的结果也有信息量。&lt;strong&gt;特质自控力在所有分析里都不预测习惯形成&lt;/strong&gt;，觉得这件事重要也不预测。这和这条线上反复出现的结论一致：长期行为改变靠的不是意志力这种「硬特质」，而是行为本身好不好做、做完舒不舒服、是否总在同一个场景里。&lt;/p&gt;
+
+&lt;p&gt;频率与时间的交互在校正后依然显著：高频在开头几个月和后期最重要，在中段（习惯强度平均达到峰值时）影响最小。这说明&lt;strong&gt;巩固期过后还会有一个需要重新照看的维护期&lt;/strong&gt;。时间拉长后，搬家、换工作、作息改变迟早会来，习惯并不会自动永续。&lt;/p&gt;
+
+&lt;h3&gt;局限&lt;/h3&gt;
+&lt;p&gt;疫情是特殊情境，结论要在常态下复现；每人最多只有 7 个数据点；基线习惯强度已接近量表中点（3.40/7），说明不少人其实早就开始了；SRBAI 测的是「感觉有多自动」，不是行为本身。作为背景，2024 年一项纳入 20 项研究、2,601 人的系统综述（Singh 等，Healthcare）估计健康习惯养成需要两到五个月，同样是早晨拉伸，平均 106 天就能自动化，放在晚上则要 154 天。&lt;/p&gt;
+
+&lt;p&gt;这篇和 11 月写过的 Edgren 习惯削弱 RCT 正好凑成一对：一个讲怎么拆旧习惯（三种策略差不多，个体差异 1-79 天），一个讲新习惯怎么立住、又怎么松掉。&lt;/p&gt;
+
+&lt;h3&gt;可以带走的&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;挑行为的时候，优先选简单、能高频做、能绑定固定场景的版本：「每天早饭后读 10 页」比「每周去三次健身房」更容易活过六个月。&lt;/li&gt;
+&lt;li&gt;每次做完留意一下：有没有觉得精神了、满意了？如果总是觉得累和难，与其靠自控硬撑，不如调整行为本身。&lt;/li&gt;
+&lt;li&gt;在日历上第 4 到 6 个月的位置放一个「习惯体检」。生活一有变动（换城市、换工作、换作息），就把它当成重新养一次习惯。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;来源：&lt;a href="https://doi.org/10.1177/01461672261440446"&gt;Bürgler et al. 2026, PSPB&lt;/a&gt;；&lt;a href="https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/What-Makes-a-Habit-Investigating-Potential/991112195502346"&gt;萨里大学开放获取作者稿&lt;/a&gt;；&lt;a href="https://www.bps.org.uk/research-digest/how-make-habit-stick"&gt;BPS Research Digest：Singh 等 2024 习惯养成综述&lt;/a&gt;&lt;/p&gt;
+
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;Sources:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://doi.org/10.1177/01461672261440446"&gt;https://doi.org/10.1177/01461672261440446&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/What-Makes-a-Habit-Investigating-Potential/991112195502346"&gt;https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/What-Makes-a-Habit-Investigating-Potential/991112195502346&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://www.bps.org.uk/research-digest/how-make-habit-stick"&gt;https://www.bps.org.uk/research-digest/how-make-habit-stick&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">35b0c238-be3c-5f80-9495-a84c90388521</guid>
+      <pubDate>Wed, 23 Dec 2026 12:20:30 +0000</pubDate>
+      <category>mindset-growth</category>
+      <link>https://doi.org/10.1177/01461672261440446</link>
+      <enclosure url="https://cms.bps.org.uk/sites/default/files/2025-03/getting%20up%20early.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
