@@ -57,6 +57,21 @@ Replace `/PATH/TO/cc-deepfeed` with your actual project path. Make sure the `PAT
 
 **Important:** The `ExitTimeOut` (30 min) kills the job if it runs too long — this prevents hung workers from blocking indefinitely. The script manages its own dated log files (`.logs/research-YYYY-MM-DD.log`) with 7-day rotation; the `launchd-latest.*` files are only a fallback. On macOS with Homebrew, add `/opt/homebrew/bin` to the PATH for GNU `timeout`.
 
+**If the job fails on macOS**, check `.logs/launchd-latest.err` and the newest `.logs/research-*.log`:
+
+- `Operation not permitted` (exit code 126): macOS blocks background jobs from `~/Documents`, `~/Desktop` and `~/Downloads`. Keep the clone somewhere else, such as `~/cc-deepfeed`.
+- `No module named 'yaml'`, or workers can't find `python`: launchd does not use your shell's Python. Create a virtualenv and put it first in the plist's `PATH`:
+
+  ```bash
+  python3 -m venv .venv && .venv/bin/pip install pyyaml
+  ```
+
+  ```xml
+  <string>/PATH/TO/cc-deepfeed/.venv/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  ```
+
+If the Mac is asleep at the scheduled time, launchd runs the job when it wakes.
+
 Load and start:
 
 ```bash

@@ -41,6 +41,13 @@ topics:
     bilingual: zh           # optional: append translation in secondary language
     target: 3
 
+  # Optional: watch fixed sources and get an entry for every new item. Uses no LLM,
+  # so it needs no brief, depth or target. See "Watched Sources" in docs/config-reference.md.
+  # - id: openai-blog
+  #   name: "OpenAI"
+  #   sources:
+  #     - {type: feed, url: "https://openai.com/news/rss.xml"}
+
 feeds:
   - id: my-feed
     combined_feed: daily-briefings       # becomes feeds/daily-briefings.xml

@@ -42,12 +42,15 @@ with open('config.yaml') as f:
 }
 trap cleanup_publish EXIT
 
-# Parse topics from config.yaml: topic_id|target|model
+# Parse research topics from config.yaml: topic_id|target|model
+# Topics with `sources` are handled by `feed.py watch` and need no worker.
 TOPICS=$($PYTHON -c "
 import yaml
 with open('config.yaml') as f:
     config = yaml.safe_load(f)
 for t in config.get('topics', []):
+    if t.get('sources'):
+        continue
     model = t.get('model', 'opus')
     print(f\"{t['id']}|{t.get('target',0)}|{model}\")
 ")
@@ -58,6 +61,11 @@ $PYTHON feed.py init
 # Generate run ID
 RUN_ID=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 echo "=== Research cycle: $RUN_ID ==="
+echo ""
+
+# === Watched sources (no LLM) ===
+echo "--- Checking watched sources ---"
+$PYTHON feed.py watch --run-id "$RUN_ID" || echo "WARNING: some sources failed; they will be retried next run."
 echo ""
 
 spawn_workers() {
@@ -124,10 +132,14 @@ Do NOT write entries about subjects listed above unless you have genuinely new f
 echo "--- Round 1: Spawning all workers ---"
 round1_topics=()
 while IFS= read -r line; do
-    round1_topics+=("${line}|")  # empty extra_prompt
+    if [ -n "$line" ]; then
+        round1_topics+=("${line}|")  # empty extra_prompt
+    fi
 done <<< "$TOPICS"
 
-spawn_workers "round1" "${round1_topics[@]}"
+if [ ${#round1_topics[@]} -gt 0 ]; then
+    spawn_workers "round1" "${round1_topics[@]}"
+fi
 
 # === Check targets ===
 echo "--- Checking targets ---"

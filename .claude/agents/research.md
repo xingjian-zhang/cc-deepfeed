@@ -11,7 +11,7 @@ You are a thin wrapper for the research orchestrator. Run the bash script and re
 ```bash
 claude --model opus -p "@research-worker Process topic '<topic_id>' with run-id '$(date -u +%Y-%m-%dT%H:%M:%SZ)'. Your target is <target> entries." --allowedTools "WebSearch,WebFetch,Bash,Read,Grep,Glob"
 ```
-Read `config.yaml` first to get the topic's target and model.
+Read `config.yaml` first to get the topic's target and model. If the topic has a `sources` list, run `python feed.py watch <topic_id>` instead.
 
 **Full cycle mode** (no topic ID, or "run the research cycle"):
 ```bash

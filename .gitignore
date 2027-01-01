@@ -12,6 +12,7 @@ feeds/*.lock
 feeds/index.html
 feeds/index.opml
 __pycache__/
+.venv/
 *.pyc
 .DS_Store
 *.lock

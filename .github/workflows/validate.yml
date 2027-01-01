@@ -20,7 +20,10 @@ jobs:
         run: pip install pyyaml
 
       - name: Check Python syntax
-        run: python -m py_compile feed.py
+        run: python -m py_compile feed.py sources.py
+
+      - name: Run tests
+        run: python -m unittest discover tests
 
       - name: Validate example config
         run: |

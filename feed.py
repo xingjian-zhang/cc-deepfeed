@@ -9,7 +9,7 @@ import json
 import re
 import sys
 import uuid
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urlparse
@@ -41,7 +41,7 @@ def fetch_og_image(url, timeout=10):
         ]:
             match = re.search(pattern, head_html, re.IGNORECASE)
             if match:
-                img_url = match.group(1).strip()
+                img_url = html.unescape(match.group(1).strip())
                 # Basic validation: must look like a URL
                 parsed = urlparse(img_url)
                 if parsed.scheme in ("http", "https") and parsed.netloc:
@@ -89,6 +89,13 @@ def _days_ago(date_str):
 def get_feeds_for_topic(config, topic_id):
     """Return list of feed defs that subscribe to a topic."""
     return [f for f in config.get("feeds", []) if topic_id in f.get("topics", [])]
+
+
+def get_target_feeds(config, topic_id):
+    """Return all feed slugs an entry for this topic is written to, including per-topic splits."""
+    subscribers = get_feeds_for_topic(config, topic_id)
+    return [f["combined_feed"] for f in subscribers] + [
+        get_per_topic_feed_name(f["combined_feed"], topic_id) for f in subscribers if f.get("split_by_topic")]
 
 
 def get_all_feed_names(config):
@@ -211,14 +218,14 @@ def init_feed(name, description, feeds_dir, combined_feed, base_url=None, websub
     print(f"Initialized feed: {path}")
 
 
-def add_entry(feed_id, title, content_html, sources, feeds_dir, state_dir, target_feeds, run_id=None, image_url=None, emoji=None):
+def add_entry(feed_id, title, content_html, sources, feeds_dir, state_dir, target_feeds, run_id=None, image_url=None, emoji=None, guid=None):
     """Add an entry to subscriber feed XMLs and update per-topic state.
 
     target_feeds: list of combined_feed name strings (e.g., ["daily-briefings", "rachel-briefings"])
     """
     now = datetime.now(timezone.utc)
     date_str = now.strftime("%Y-%m-%d")
-    guid = make_guid(feed_id, title, date_str)
+    guid = guid or make_guid(feed_id, title, date_str)
 
     # Prepend topic emoji to title if available
     if emoji:
@@ -922,6 +929,96 @@ def generate_index_html(config, base_url):
     print(f"Generated index: {index_path}")
 
 
+# --- Source watching (no LLM) ---
+
+STALE_DAYS = 30  # after a source's first run, ignore unseen items older than this
+
+
+def _mark_seen(topic_id, state_dir, source_key, keys):
+    """Persist seen URLs/titles for a source. Kept apart from entries, which get pruned."""
+    state = load_state(topic_id, state_dir)
+    state.setdefault("watch", {}).setdefault(source_key, []).extend(keys)
+    save_state(state, state_dir / f"{topic_id}.json")
+
+
+def watch_source(topic, src, config, feeds_dir, state_dir, run_id=None, dry_run=False):
+    """Add one entry per item not seen before. Returns (added, errors)."""
+    from sources import fill_from_page, read_source
+
+    topic_id = topic["id"]
+    source_key = " ".join(filter(None, [src["type"], src.get("url"), src.get("match")]))
+    watched = load_state(topic_id, state_dir).get("watch", {})
+    seen = {key for keys in watched.values() for key in keys}
+    # The same paper or post can appear in two sources under different URLs
+    seen_elsewhere = {key for name, keys in watched.items() if name != source_key for key in keys}
+    first_run = source_key not in watched
+    backfill = topic.get("backfill_days", 14)
+    max_age = backfill if first_run else max(backfill, STALE_DAYS)
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=max_age)).date()
+
+    def skip(item):
+        """Too old, or undated on the first run, when everything is unseen."""
+        return item["date"] < cutoff if item["date"] else first_run
+
+    old, new, errors = [], [], []
+    for item in read_source(src):
+        if item["url"] in seen or item["title"].lower() in seen_elsewhere:
+            continue
+        seen.add(item["url"])
+        try:
+            if not item["title"]:
+                # Only the page has the title and date; don't fetch ones that can't be recent
+                modified = item.get("modified")
+                if (modified < cutoff) if modified else first_run:
+                    old.append(item)
+                    continue
+                fill_from_page(item)
+            (old if skip(item) else new).append(item)
+        except (OSError, ValueError) as e:
+            errors.append(f"{item['url']}: {e}")  # stays unseen, so the next run retries it
+
+    if not dry_run:
+        # Record the backlog first, so an interrupted first run doesn't flood the next one
+        _mark_seen(topic_id, state_dir, source_key, [i["url"] for i in old])
+
+    added = 0
+    for item in sorted(new, key=lambda i: str(i["date"] or "9999")):  # feeds store newest last
+        if item["title"].lower() in seen_elsewhere:
+            continue
+        title = f"[{item['label']}] {item['title']}" if item["label"] else item["title"]
+        added += 1
+        if dry_run:
+            print(f"  would add: {item['date'] or 'undated'}  {title}  {item['url']}")
+            continue
+        body = f"<p>{html.escape(item['summary'])}</p>" if item["summary"] else ""
+        if item["date"]:
+            body += f"\n<p><em>Published {item['date']}</em></p>"
+        add_entry(topic_id, title, body, [item["url"]], feeds_dir, state_dir,
+                  get_target_feeds(config, topic_id), run_id=run_id, image_url=item["image"],
+                  emoji=topic.get("emoji"), guid=make_guid(topic_id, item["url"], ""))
+        _mark_seen(topic_id, state_dir, source_key, [item["url"], item["title"].lower()])
+    return added, errors
+
+
+def watch(config, feeds_dir, state_dir, topic_id=None, run_id=None, dry_run=False):
+    """Check every topic that has `sources`. One failing source doesn't stop the others."""
+    failed = False
+    for topic in config.get("topics", []):
+        if not topic.get("sources") or topic_id not in (None, topic["id"]):
+            continue
+        for src in topic["sources"]:
+            name = f"{topic['id']} <- {src.get('url') or src['type']}"
+            try:
+                added, errors = watch_source(topic, src, config, feeds_dir, state_dir, run_id, dry_run)
+            except Exception as e:
+                added, errors = 0, [f"{type(e).__name__}: {e}"]
+            print(f"{name}: {added} new")
+            for err in errors:
+                failed = True
+                print(f"  ERROR {err}", file=sys.stderr)
+    return not failed
+
+
 def backfill_split(config, feeds_dir):
     """Copy entries from combined feeds into per-topic feeds based on <category>."""
     for feed_def in config.get("feeds", []):
@@ -1103,6 +1200,12 @@ def main():
     p_check = sub.add_parser("check-targets", help="Check if entry targets were met for a run")
     p_check.add_argument("--run-id", default=None, help="Run ID to check (default: today's entries)")
 
+    # watch
+    p_watch = sub.add_parser("watch", help="Add new items from topics that list fixed sources (no LLM)")
+    p_watch.add_argument("topic_id", nargs="?", default=None, help="Only this topic (default: all with sources)")
+    p_watch.add_argument("--run-id", default=None, help="Run identifier for rollback grouping")
+    p_watch.add_argument("--dry-run", action="store_true", help="Print new items without writing anything")
+
     # backfill-images
     sub.add_parser("backfill-images", help="Add og:image to existing entries that lack images")
 
@@ -1148,12 +1251,7 @@ def main():
     elif args.command == "add":
         sources = split_csv(args.sources)
         # Auto-resolve target feeds from config
-        subscriber_feeds = get_feeds_for_topic(config, args.feed_id)
-        target_feeds = [f["combined_feed"] for f in subscriber_feeds]
-        # Include per-topic feeds for feeds with split_by_topic
-        for f in subscriber_feeds:
-            if f.get("split_by_topic"):
-                target_feeds.append(get_per_topic_feed_name(f["combined_feed"], args.feed_id))
+        target_feeds = get_target_feeds(config, args.feed_id)
         if not target_feeds:
             print(f"Warning: no feeds subscribe to {args.feed_id}", file=sys.stderr)
         topic = get_topic(config, args.feed_id)
@@ -1174,11 +1272,7 @@ def main():
         entities = split_csv(args.entities) or None
         update_knowledge(args.feed_id, state_dir, args.brief, entities, args.threads)
     elif args.command == "rollback":
-        subscriber_feeds = get_feeds_for_topic(config, args.feed_id)
-        target_feeds = [f["combined_feed"] for f in subscriber_feeds]
-        for f in subscriber_feeds:
-            if f.get("split_by_topic"):
-                target_feeds.append(get_per_topic_feed_name(f["combined_feed"], args.feed_id))
+        target_feeds = get_target_feeds(config, args.feed_id)
         rollback_feed(args.feed_id, feeds_dir, state_dir, target_feeds)
     elif args.command == "status":
         show_status(config)
@@ -1200,6 +1294,9 @@ def main():
         generate_index_html(config, args.base_url)
     elif args.command == "check-targets":
         check_targets(config, args.run_id)
+    elif args.command == "watch":
+        if not watch(config, feeds_dir, state_dir, args.topic_id, args.run_id, args.dry_run):
+            sys.exit(1)
     elif args.command == "backfill-images":
         for combined_feed in get_all_xml_names(config):
             print(f"\nBackfilling images for {combined_feed}...")

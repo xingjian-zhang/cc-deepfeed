@@ -62,6 +62,45 @@ Each topic **must** have a matching brief file at `.claude/agents/topics/<id>.md
 
 See `.claude/agents/topics/_template.md` for the full format.
 
+### Watched Sources
+
+Research topics pick the most interesting stories, so they can miss things. If you want **every** new item from a known place, give the topic a `sources` list instead of a brief. Each cycle adds one entry per new item (title, summary or abstract, link). It uses no LLM, so `depth`, `target`, `model` and a brief file are not needed.
+
+```yaml
+topics:
+  - id: openai-blog
+    name: "OpenAI"
+    sources:
+      - {type: feed, url: "https://openai.com/news/rss.xml"}
+
+  - id: anthropic-blog
+    name: "Anthropic"
+    sources:
+      - {type: links, url: "https://www.anthropic.com/sitemap.xml", match: 'anthropic\.com/(research|institute)/(?!team/)', label: Research}
+      - {type: links, url: "https://www.anthropic.com/sitemap.xml", match: 'anthropic\.com/(news|features)/', label: News}
+      - {type: links, url: "https://transformer-circuits.pub/", match: 'transformer-circuits\.pub/20\d\d/', label: Interpretability}
+      - {type: links, url: "https://alignment.anthropic.com/", match: 'alignment\.anthropic\.com/20\d\d/', label: Alignment}
+
+  - id: bytedance-seed
+    name: "ByteDance Seed"
+    backfill_days: 365
+    sources:
+      - {type: bytedance-seed, sole_author: 'bytedance seed( team)?'}
+      - {type: feed, url: "https://export.arxiv.org/api/query?search_query=au:%22ByteDance+Seed%22&sortBy=submittedDate&sortOrder=descending&max_results=50", sole_author: 'bytedance seed( team)?'}
+```
+
+| Source field | Required | Description |
+|-------|----------|-------------|
+| `type` | yes | `feed` (RSS, Atom or an arXiv API query), `links` (a sitemap or HTML index page), or `bytedance-seed` (the team's publications page) |
+| `url` | for `feed`, `links` | What to fetch |
+| `match` | for `links` | Regex a link must match. Title, summary and date come from the linked page's meta tags |
+| `label` | no | Shown as `[label]` before the title. Defaults to the RSS item's category |
+| `sole_author` | no | Regex. Keep only papers with exactly one listed author that fully matches it, e.g. papers signed by a team instead of a list of people |
+
+`backfill_days` (topic field, default `14`) is how far back the first run goes. Later runs add anything not seen before, skipping items dated more than 30 days ago (or `backfill_days`, if longer). On the first run, links with no date are recorded but not added.
+
+Preview without writing anything: `python feed.py watch --dry-run`.
+
 ## Feeds
 
 Feeds define **who** gets what. Each feed is an RSS XML file that subscribes to one or more topics.
