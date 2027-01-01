@@ -990,7 +990,7 @@ def watch_source(topic, src, config, feeds_dir, state_dir, run_id=None, dry_run=
         if dry_run:
             print(f"  would add: {item['date'] or 'undated'}  {title}  {item['url']}")
             continue
-        body = f"<p>{html.escape(item['summary'])}</p>" if item["summary"] else ""
+        body = f"<p>{html.escape(item['summary'], quote=False)}</p>" if item["summary"] else ""
         if item["date"]:
             body += f"\n<p><em>Published {item['date']}</em></p>"
         add_entry(topic_id, title, body, [item["url"]], feeds_dir, state_dir,
